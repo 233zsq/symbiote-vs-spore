@@ -1,0 +1,40 @@
+{
+  "id": "svs:sq_s27_accept",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "sq_s27_accept",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "sq_s27_accept",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:npc_faceless"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "在我的名册里，还有一位极危险的活人——泽尔塔。他也看穿了世界折叠，却要屠尽所有断层强者把废界变成他一个人的斗兽场。他不挡你去母巢的路，但若想试一试顶尖人形强者的斤两，他就在前方等你。"
+      },
+      "choices": [
+        {
+          "choiceId": "s27_acc",
+          "text": {
+            "mode": "literal",
+            "value": "接取悬赏《名册里的狂王》"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_sq_s27_accept"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

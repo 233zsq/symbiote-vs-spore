@@ -1,0 +1,82 @@
+{
+  "id": "svs:bdlg_drg",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "异物"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5抬头。那东西的血……干净得有点瘆人。整个大陆都在长霉，只有它们不在腐败的菜单上。你想骑它上天，还是想拿它的牙磨刀？§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——古翼生命体征绑定确认。天空视角已开启，跨断层勘探效率大幅提升。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5连旧纪元天上最傲的畜生都扛不住你的刀了。把龙材带回去，红铁那疯女人准保两眼放光。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_2_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_drg"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

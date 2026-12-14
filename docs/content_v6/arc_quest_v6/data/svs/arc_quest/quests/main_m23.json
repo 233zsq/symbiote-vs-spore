@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m23",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 24,
+  "displayName": {
+    "mode": "literal",
+    "value": "M23 · 最后的守望者·亚尔特硫斯"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "亚尔特硫斯仍守着时代的尽头。拿出一路掠夺并练熟的兵刃，让旧世最锋利的剑见证后来者。 最后守望者守着旧时代的荣光。用练熟的刀剑交锋，让他承认新王已经到来。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M23 · 最后的守望者·亚尔特硫斯"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m23",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 最后的守望者·亚尔特硫斯"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

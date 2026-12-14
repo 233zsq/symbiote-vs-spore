@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_compass0_act_2",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——刚才空白吞噬扩散至本机底层扇区时，04 号驿站的缓存段差点被彻底抹除。§r\n§b本机违规调用了 80% 的备用算力将其锁死保护。——按出厂手册，这是严重资源浪费；但跟随未登记个体至今，本机开始理解“有些旧东西不该被轻易擦掉”。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "line_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_compass0_act_2"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "svs:bdlg_m07",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "异物"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5它连自己在守什么都忘了……只剩一条没撤回的命令。动手吧，给它个痛快。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "连铭牌都磨没了，却还是挥到最后一刻……这片残界里，并非所有挡路的家伙都算恶人。"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m07"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:bdlg_m04",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "镇山大王"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "镇山大王"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "站住，山脚下的泥腿子！穿过孤峰矿道却不向本王纳贡，你是活腻了，还是不把大朝的律法放在眼里？！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m04"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

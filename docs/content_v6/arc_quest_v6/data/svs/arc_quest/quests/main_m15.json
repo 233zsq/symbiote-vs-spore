@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m15",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 16,
+  "displayName": {
+    "mode": "literal",
+    "value": "M15 · 永昼之翼·苏蕾娅"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "永昼的辉光笼罩着苏蕾娅的疆域。新王不需要向一位旧神请求通行，把她的权柄从天空拉下来。 辉光女神将权柄铺向天空。折断永昼之翼，把这份耀眼的遗产带回王座。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M15 · 永昼之翼·苏蕾娅"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m15",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 永昼之翼·苏蕾娅"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

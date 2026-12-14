@@ -1,0 +1,98 @@
+{
+  "id": "svs:bond_shenmo_act_2",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "我反复读了三遍科妮莉亚的航志。她的二副在海上忘了妻子的名字，忘了港口的方位……\n执灯人，你说我脑子里这七个时代的碎片，是不是也说明——真正叫我名字的那个老家，早就跟那艘冰海沉船一样，被折进找不回来的页缝里了？"
+      },
+      "choices": [
+        {
+          "choiceId": "bond_shenmo_act_2_choice_1",
+          "text": {
+            "mode": "literal",
+            "value": "旧门牌找不回来，但现在这座村子里的每一盏灯都认得你。"
+          },
+          "nextNodeId": "reply_1"
+        },
+        {
+          "choiceId": "bond_shenmo_act_2_choice_2",
+          "text": {
+            "mode": "literal",
+            "value": "等我把腐败母巢和那道归档令掀翻，我们自己定新纪元的头一年。"
+          },
+          "nextNodeId": "reply_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "reply_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（沉默良久，把枯瘦的手掌贴在火种碑温热的石面上）§r\n……你说得对。人不能总往旧书页里找活路。那我就不找旧名字了——‘沈默’两个字，守着这盏灯挺好。"
+      },
+      "choices": [
+        {
+          "choiceId": "reply_1_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_shenmo_act_2"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "reply_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（眼里久违地燃起一点亮光）§r\n好！老头子这把骨头，一定撑到那一天！"
+      },
+      "choices": [
+        {
+          "choiceId": "reply_2_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_shenmo_act_2"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

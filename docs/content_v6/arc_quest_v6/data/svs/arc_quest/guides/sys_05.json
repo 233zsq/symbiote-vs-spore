@@ -1,0 +1,27 @@
+{
+  "id": "svs:sys_05",
+  "category": "arc_quest:basics",
+  "title": {
+    "mode": "literal",
+    "value": "系统指南 05 · 真菌残魂经济与据点补给"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "SvS v6 核心机制与防踩坑玩家指南"
+  },
+  "sortOrder": 105,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": false,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "折叠在一起的十几个亡国金币早已作废，据点里唯一通用的硬通货是【真菌残魂】。\n\n· 击杀真菌与指定敌对目标、完成竞技场日课、悬赏或武库鉴定均可稳定获取真菌残魂。\n· 据点村民提供保底交易通道：从前期匠魂材料、§6探险家指南针（制图师 15 残魂，用于定位结构）§r，到高阶工匠的三魂兑换（24 / 48 / 64 残魂），确保运气再差也有保底出路。"
+      }
+    }
+  ]
+}

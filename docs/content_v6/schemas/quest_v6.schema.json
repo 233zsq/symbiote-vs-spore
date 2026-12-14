@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://svs.local/schemas/quest_v6.schema.json",
+  "title": "SvS v6 Structured Quest IR",
+  "type": "object",
+  "required": [
+    "id",
+    "category",
+    "chapter",
+    "act",
+    "title",
+    "subtitle",
+    "summary",
+    "narrative_lines",
+    "prerequisites",
+    "prerequisite_mode",
+    "unlock_conditions",
+    "objectives",
+    "npc_dialogues",
+    "branch_options",
+    "completion_conditions",
+    "rewards",
+    "next_quests",
+    "ftb_v61_mapping",
+    "arc_quest_ir"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^v6:[a-z0-9_]+/[a-z0-9_]+/[a-z0-9_]+$" },
+    "category": {
+      "type": "string",
+      "enum": ["main", "side", "bounty", "specialization", "military", "cycle", "manual", "catalog"]
+    },
+    "chapter": { "type": "string" },
+    "act": {
+      "type": "string",
+      "enum": ["prologue", "stage_1", "stage_2", "stage_3", "stage_4", "finale", "career", "arsenal", "optional", "reference"]
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "subtitle": { "type": "string" },
+    "summary": { "type": "string", "minLength": 1 },
+    "narrative_lines": { "type": "array", "items": { "type": "string" } },
+    "optional": { "type": "boolean" },
+    "encounter_group": { "type": ["string", "null"] },
+    "boss_slot": { "type": ["string", "null"] },
+    "boss_entity": { "type": ["string", "null"] },
+    "prerequisites": { "type": "array", "items": { "type": "string" } },
+    "prerequisite_mode": { "type": "string", "enum": ["all", "any"] },
+    "unlock_conditions": {
+      "type": "object",
+      "required": ["required_quests", "required_stages", "availability", "never_gated_by_optional"],
+      "properties": {
+        "required_quests": { "type": "array", "items": { "type": "string" } },
+        "required_stages": { "type": "array", "items": { "type": "string" } },
+        "dimension": { "type": ["string", "null"] },
+        "availability": {
+          "type": "string",
+          "enum": ["wired", "designated_arena", "pending_mod_install", "pending_mechanic"]
+        },
+        "blocker_reason": { "type": ["string", "null"] },
+        "never_gated_by_optional": { "type": "boolean" }
+      }
+    },
+    "objectives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["type", "target", "count"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["kill", "advancement", "item", "structure", "bridge", "checkmark", "dialogue", "arena_challenge", "pending"]
+          },
+          "target": { "type": "string" },
+          "count": { "type": "integer", "minimum": 1 },
+          "consume": { "type": ["boolean", "null"] },
+          "bridge_key": { "type": ["string", "null"] },
+          "notes": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "npc_dialogues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["dialogue_id", "speaker_id", "trigger"],
+        "properties": {
+          "dialogue_id": { "type": "string" },
+          "speaker_id": { "type": "string" },
+          "trigger": {
+            "type": "string",
+            "enum": ["on_unlock", "on_accept", "pre_battle", "on_complete", "post_battle", "ambient"]
+          }
+        }
+      }
+    },
+    "branch_options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["option_id", "label", "sets_flag", "response_preview", "never_locks_mainline"],
+        "properties": {
+          "option_id": { "type": "string" },
+          "label": { "type": "string" },
+          "sets_flag": { "type": ["string", "null"] },
+          "response_preview": { "type": "string" },
+          "never_locks_mainline": { "type": "boolean", "const": true }
+        }
+      }
+    },
+    "completion_conditions": {
+      "type": "object",
+      "required": ["attribution_rule", "team_shared", "manual_skip_allowed"],
+      "properties": {
+        "attribution_rule": { "type": "string" },
+        "excluded_targets": { "type": "array", "items": { "type": "string" } },
+        "team_shared": { "type": "boolean" },
+        "manual_skip_allowed": { "type": "boolean" }
+      }
+    },
+    "rewards": {
+      "type": "object",
+      "required": ["personal_items", "choice_tables", "team_rewards", "xp", "gamestages", "repeatability"],
+      "properties": {
+        "personal_items": { "type": "array" },
+        "choice_tables": { "type": "array", "items": { "type": "string" } },
+        "team_rewards": { "type": "array" },
+        "xp": { "type": "integer", "minimum": 0 },
+        "gamestages": { "type": "array", "items": { "type": "string" } },
+        "repeatability": {
+          "type": "string",
+          "enum": ["first_time_only", "repeatable_cooldown_24h", "repeatable_unlimited_native", "none"]
+        }
+      }
+    },
+    "next_quests": { "type": "array", "items": { "type": "string" } },
+    "ftb_v61_mapping": {
+      "type": "object",
+      "required": ["ftb_keys", "ftb_quest_ids", "ftb_task_ids", "migration_status"],
+      "properties": {
+        "ftb_keys": { "type": "array", "items": { "type": "string" } },
+        "ftb_quest_ids": { "type": "array", "items": { "type": "string" } },
+        "ftb_task_ids": { "type": "array", "items": { "type": "string" } },
+        "migration_status": {
+          "type": "string",
+          "enum": ["direct", "realigned_v6", "migrated_main_to_bounty", "repositioned", "new_v6_node"]
+        },
+        "legacy_deps": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "arc_quest_ir": {
+      "type": "object",
+      "required": ["ir_version", "track_hud_title", "hud_priority", "auto_advance_on_kill"],
+      "properties": {
+        "ir_version": { "type": "string" },
+        "track_hud_title": { "type": "string" },
+        "hud_priority": { "type": "string", "enum": ["critical", "main", "side", "bounty", "hidden"] },
+        "marker_hint": { "type": ["string", "null"] },
+        "auto_advance_on_kill": { "type": "boolean" }
+      }
+    }
+  }
+}

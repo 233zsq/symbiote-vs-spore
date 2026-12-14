@@ -1,0 +1,61 @@
+{
+  "id": "svs:dlg_17",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_17_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_17_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "[最后的守望者·亚尔特硫斯] 你身上带着焦土的灰、冰海的寒气，还有白瞳雷霆留下的焦痕。别误会，我早知道属于我的时代早已结束——只是想在交出这片残土之前，亲手试一试后来者的剑，够不够稳。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_17_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_17_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_17_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5[异物] 这个不一样。别耍花招，正面对他拔刀。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg17_duel",
+          "text": {
+            "mode": "literal",
+            "value": "“承蒙赐教。我会用这一路磨出来的剑，请前辈过目。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_17"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

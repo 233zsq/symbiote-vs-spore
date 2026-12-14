@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m14",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 15,
+  "displayName": {
+    "mode": "literal",
+    "value": "M14 · 冥骸之主·卡玛斯"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "卡玛斯靠死亡维持王权。你要夺走他的统御遗产，让共生体的进化面对更高层次的能量。 亡骸之主用死亡维系秩序，你要以更强的征伐终结这份王权。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M14 · 冥骸之主·卡玛斯"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m14",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 冥骸之主·卡玛斯"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

@@ -1,0 +1,229 @@
+{
+  "schema_version": "v6-1.0",
+  "lore_rules": "单行氛围短句，严禁写数值、攻略步骤或虚假被动",
+  "count": 37,
+  "items": [
+    {
+      "item_id": "kubejs:spore_coin",
+      "display_name": "真菌残魂",
+      "category": "currency",
+      "lore": "&7&o从腐败手里抠出来的残余质能——残界里唯一不会过期的硬通货。&r"
+    },
+    {
+      "item_id": "kubejs:fireseed_token",
+      "display_name": "火种契印",
+      "category": "anchor",
+      "lore": "&7&o一小撮不肯熄灭的现实微光，把今天与明天牢牢钉在同一座村落里。&r"
+    },
+    {
+      "item_id": "kubejs:refined_iron_ingot",
+      "display_name": "精制铁锭",
+      "category": "material",
+      "lore": "&7&o经跨纪炉火反复锤去杂质的冷铁，勉强撑得起你在荒野挥出的第一刀。&r"
+    },
+    {
+      "item_id": "kubejs:tempered_steel_billet",
+      "display_name": "淬魔钢坯",
+      "category": "material",
+      "lore": "&7&o浸过旧世余烬与强敌骨灰的粗坯，只等铁砧赋予它名字。&r"
+    },
+    {
+      "item_id": "kubejs:abyss_ingot",
+      "display_name": "深渊合金锭",
+      "category": "material",
+      "lore": "&7&o把数个断裂纪元的重压锻进同一块金属里，连寒意都显得沉甸甸。&r"
+    },
+    {
+      "item_id": "kubejs:broken_hero_blade",
+      "display_name": "破损的英雄之刃",
+      "category": "narrative_relic",
+      "lore": "&7&o前一个已死时代的断锋；它记不住主人的名字，却还记得怎么向前挥砍。&r"
+    },
+    {
+      "item_id": "svs:concept_survey_tally",
+      "display_name": "测绘敕牌（概念位）",
+      "category": "concept_item",
+      "lore": "&7&o刻着零号频段的旧铜牌；无论身处哪层褶皱，一唤便能听见测绘仪的嘀嗒声。&r"
+    },
+    {
+      "item_id": "svs:concept_sage_seal",
+      "display_name": "齐天金身印（概念位）",
+      "category": "concept_item",
+      "lore": "&7&o那具卡住终末之轮的残躯散入天地前，留给新纪元执灯人的一缕不灭锋芒。&r"
+    },
+    {
+      "item_id": "artifacts:universal_attractor",
+      "display_name": "收藏家之记",
+      "category": "spec_mark",
+      "lore": "&7&o十几个时代终会合页，唯有刀架上的每一件，主人都叫得出来历。&r"
+    },
+    {
+      "item_id": "artifacts:obsidian_skull",
+      "display_name": "锻造师之记",
+      "category": "spec_mark",
+      "lore": "&7&o炉子不问零件来自哪一纪，只认你落下去的每一锤。&r"
+    },
+    {
+      "item_id": "relics:hunter_belt",
+      "display_name": "狩龙人之记",
+      "category": "spec_mark",
+      "lore": "&7&o它认下的是与你并肩乘风的契约，不是一张冷冰冰的收集表。&r"
+    },
+    {
+      "item_id": "artifacts:cross_necklace",
+      "display_name": "共生使之记",
+      "category": "spec_mark",
+      "lore": "&7&o走完这片折叠残界，两个不在名册上的家伙依然认得出彼此。&r"
+    },
+    {
+      "item_id": "wom:ruine",
+      "display_name": "废灭（毕业王权赏）",
+      "category": "crown_weapon",
+      "lore": "&7&o归档令已撤回——接下来的纪元，由这把刃替你开篇。&r"
+    },
+    {
+      "item_id": "cataclysm:the_incinerator",
+      "display_name": "焚世炎刃（毕业王权赏）",
+      "category": "crown_weapon",
+      "lore": "&7&o昔日用来焚尽天地的余火，如今只听新纪元执灯人调遣。&r"
+    },
+    {
+      "item_id": "slu:moonlight_sword",
+      "display_name": "暗月大剑（毕业王权赏）",
+      "category": "crown_weapon",
+      "lore": "&7&o冰冷的月光越过消散的古战场，落在依然活着的掌心里。&r"
+    },
+    {
+      "item_id": "legendarybosses:herobrine_greatsword",
+      "display_name": "Herobrine 之刃",
+      "category": "lb_t0",
+      "lore": "&7&o白瞳在无云雷暴中留下的黑曜重刃——它审判过无数过期王朝，如今向名册之外低头。&r"
+    },
+    {
+      "item_id": "legendarybosses:entity_303_scythe",
+      "display_name": "实体 303 之镰",
+      "category": "lb_t0",
+      "lore": "&7&o浸透暗红篡改信号的异质长镰；再锋利的伪造指令，也切不断握刀之人的实感。&r"
+    },
+    {
+      "item_id": "legendarybosses:entity_303_hood",
+      "display_name": "实体 303 兜帽",
+      "category": "lb_t0",
+      "lore": "&7&o残存着微弱红字杂音的旧织物，戴上它仿佛能听见机械底层仍在低鸣的余波。&r"
+    },
+    {
+      "item_id": "legendarybosses:creation_pickaxe",
+      "display_name": "创世之镐",
+      "category": "lb_t0",
+      "lore": "&7&o造界者收起归档令后留下的第一块草地之证——不是为了称霸输出，而是为了亲手重塑新纪元。&r"
+    },
+    {
+      "item_id": "monsterexpansion:rhyza_claw",
+      "display_name": "锐爪兽利爪",
+      "category": "boss_lore",
+      "lore": "&7&o属于第一残页林线的凶悍撕裂爪；它教会了你不在名册里的第一课。&r"
+    },
+    {
+      "item_id": "monsterexpansion:rakoth_carapace",
+      "display_name": "岩壳巨兽甲片",
+      "category": "boss_lore",
+      "lore": "&7&o带着三万年前沉积岩纹的厚甲，最终成了村口炮塔最硬的底座。&r"
+    },
+    {
+      "item_id": "jerotesvillage:tyrant_of_the_mountain_realm_helmet_plume",
+      "display_name": "镇山大王羽冠",
+      "category": "boss_lore",
+      "lore": "&7&o一位早已亡国的山岭军阀，至死以为外面的世界还在向他交税。&r"
+    },
+    {
+      "item_id": "jerotesvillage:serpon_credential",
+      "display_name": "蛇龙执战凭证",
+      "category": "boss_lore",
+      "lore": "&7&o盖着数千年前封边印章的冷铁牌；戒严令随着执战者一同折断。&r"
+    },
+    {
+      "item_id": "legendary_monsters:atmospheric_boots",
+      "display_name": "大气之靴",
+      "category": "boss_lore",
+      "lore": "&7&o云端巨像停机前最后余温里剥出的机关战靴。&r"
+    },
+    {
+      "item_id": "eeeabsmobs:guardian_axe",
+      "display_name": "无名守卫者战斧",
+      "category": "boss_lore",
+      "lore": "&7&o连王朝国号都风化了，这柄巨斧却依然记得站哨的姿势。&r"
+    },
+    {
+      "item_id": "aquamirae:frozen_key",
+      "display_name": "冰海沉船残钥",
+      "category": "boss_lore",
+      "lore": "&7&o向四个方向航行一百四十日也驶不出浓雾——这把钥匙打开的是残界的真相。&r"
+    },
+    {
+      "item_id": "block_factorys_bosses:knight_sword",
+      "display_name": "下界骑士大剑",
+      "category": "boss_lore",
+      "lore": "&7&o焦土边境第一道死守火线的沉重钢刃，至今仍发着微烫。&r"
+    },
+    {
+      "item_id": "irons_spellbooks:cinder_essence",
+      "display_name": "原初余烬",
+      "category": "boss_lore",
+      "lore": "&7&o曾试图烧穿大地以绝腐败的疯狂余火，如今老实留在你的刃锋里。&r"
+    },
+    {
+      "item_id": "dungeons_and_combat:oath_sword",
+      "display_name": "冥骸誓剑",
+      "category": "boss_lore",
+      "lore": "&7&o以枯骨抗拒归档的亡王之誓——活人不必变成骸骨来逃避明天。&r"
+    },
+    {
+      "item_id": "dungeons_and_combat:sunrise_sword",
+      "display_name": "破晓之剑",
+      "category": "boss_lore",
+      "lore": "&7&o再耀眼的正午，也没有资格把今天锁死在昨天。&r"
+    },
+    {
+      "item_id": "souls_like_bosses:spear_of_melkor",
+      "display_name": "Melkor 之矛",
+      "category": "boss_lore",
+      "lore": "&7&o试图切碎时间逃避归档的狂徒遗物，枪尖尚带一丝时隙冷光。&r"
+    },
+    {
+      "item_id": "cataclysm:cursium_ingot",
+      "display_name": "咒翼灵锭",
+      "category": "boss_lore",
+      "lore": "&7&o凝结了无数过期时代不甘战魂的寒铁。&r"
+    },
+    {
+      "item_id": "legendary_monsters:portal_shard",
+      "display_name": "构造体传送碎片",
+      "category": "boss_lore",
+      "lore": "&7&o拆毁自律战争主脑时迸落的晶体，背面隐约闪着一丝赤红杂讯。&r"
+    },
+    {
+      "item_id": "souls_like_bosses:dark_moon_greatsword",
+      "display_name": "暗夜大剑",
+      "category": "boss_lore",
+      "lore": "&7&o永夜囚笼崩裂后坠落的冷冽大剑，剑身映出母巢边界的第一缕微光。&r"
+    },
+    {
+      "item_id": "eeeabsmobs:ancient_drive_crystal",
+      "display_name": "界域驱动晶",
+      "category": "boss_lore",
+      "lore": "&7&o边界巨门倒塌时震落的古代核心，往前一步便是绝对空白。&r"
+    },
+    {
+      "item_id": "legendary_monsters:soul_great_sword",
+      "display_name": "魂铸大剑（S25）",
+      "category": "boss_lore",
+      "lore": "&7&o守了数百年空门的圣骑留下的佩剑，门后早已没有敌人。&r"
+    },
+    {
+      "item_id": "woc_remastered:zweiender",
+      "display_name": "终末双手剑（S27）",
+      "category": "boss_lore",
+      "lore": "&7&o妄图屠尽所有断层独霸废界的狂王之剑，如今合进了抄录者的旧史。&r"
+    }
+  ]
+}

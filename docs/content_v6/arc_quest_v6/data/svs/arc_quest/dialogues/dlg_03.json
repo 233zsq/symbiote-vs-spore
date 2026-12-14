@@ -1,0 +1,133 @@
+{
+  "id": "svs:dlg_03",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_03_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_03_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5……真吵。这片土地像十几个死掉的梦境塞在同一口棺材里，到处都是发霉的甜腻味。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_03_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_03_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_03_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5只有你挺安静。你的血里没有旧时代的锈味，这片世界的账本上也没写你的名字——跟我一样。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg03_deal",
+          "text": {
+            "mode": "literal",
+            "value": "“你钻进我身体里，是想吃掉我，还是想做笔交易？”"
+          },
+          "nextNodeId": "dlg_03_r1",
+          "actions": [
+            {
+              "type": "set_variable",
+              "key": "svs_sym_stance",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg03_dom",
+          "text": {
+            "mode": "literal",
+            "value": "“不管你是什么，待在我体内就得按我的规矩来。”"
+          },
+          "nextNodeId": "dlg_03_r2",
+          "actions": [
+            {
+              "type": "set_variable",
+              "key": "svs_sym_stance",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_03_r1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5把你吃成一具空壳，我就和外面那群长蘑菇的腐肉没两样了。那太蠢。你去猎杀挤在这片土地上的硬骨头，我替你扛住腐烂、磨尖爪牙——至于以后谁说了算，看你活到哪一天。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg03_r1_end",
+          "text": {
+            "mode": "literal",
+            "value": "回村同步零号罗盘"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_03"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_03_r2",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（视野边缘掠过一道低沉紫光）§r §5好脾气。上回试图对我立规矩的家伙，骨头早就烂进陨石坑了。希望你的刀，和你的嘴一样硬。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg03_r2_end",
+          "text": {
+            "mode": "literal",
+            "value": "收束气息，返回据点"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_03"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

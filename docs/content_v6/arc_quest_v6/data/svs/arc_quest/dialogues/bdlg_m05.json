@@ -1,0 +1,82 @@
+{
+  "id": "svs:bdlg_m05",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "蛇龙执战者"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "蛇龙执战者"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "来者止步。依古族边疆戒严第三律：凡携未知血肉异质者，就地格杀，不得越界半步。"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5嚯，鼻子比那个山里莽夫灵多了——隔着铠甲都能闻出我不在名册上。小心点，这位的兵刃极快。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5痛快。那道戒严令大概比咱们脚底下的土还老，如今总算跟着他一起闭嘴了。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_2_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m05"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

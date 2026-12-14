@@ -1,0 +1,61 @@
+{
+  "id": "svs:bdlg_m26",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "无面抄录者"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "无面抄录者"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "他早已走了。真魂去往了比这片残界遥远得多的天地，唯独这具不灭金身留在这里，替我们硬生生卡住了百年的终末之轮。\n他听不见颂词，也不会听你讲道理——能唤醒这具战躯的，只有足以与他比肩的战意。"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5……喂，搭档。白瞳让我发冷，虚无让我发慌，可眼前这具空壳子……让我全身每一根触须都在尖叫着想逃，又拼命想扑上去咬一口。§r\n§5别丢人。咱俩一路打到这儿，总得接住前辈这一棍！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m26"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

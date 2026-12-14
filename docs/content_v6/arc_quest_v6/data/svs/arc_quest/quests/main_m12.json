@@ -1,0 +1,48 @@
+{
+  "id": "svs:main_m12",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 14,
+  "displayName": {
+    "mode": "literal",
+    "value": "M12 · 提洛斯回响·原初受火者"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "你已经跨过重甲与龙焰。现在握住这场远征真正的目标，把旧纪元没能守住的火种从受火者掌中夺走。 旧纪元曾借他的火对抗天灾，却没能留下胜利。你会把火种与军团一同带到母巢面前。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M12 · 提洛斯回响·原初受火者"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m12",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 提洛斯回响·原初受火者"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_05"
+      ]
+    }
+  ],
+  "completionRewards": []
+}

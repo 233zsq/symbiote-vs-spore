@@ -1,0 +1,60 @@
+{
+  "id": "svs:main_m08",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 10,
+  "displayName": {
+    "mode": "literal",
+    "value": "M08 · 船长科妮莉亚亡灵"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "击败被困在冰海迷雾中反复绕圈的亡灵舰长，夺回记载着一百四十日诡异航线的船长航志！"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M08 · 船长科妮莉亚亡灵"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "/svs arena list 查询主世界绑定磁石坐标（自然生成禁用）"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m08",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 船长科妮莉亚亡灵"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_03"
+      ],
+      "trackingMarks": [
+        {
+          "id": "m08_site",
+          "target": {
+            "type": "custom",
+            "resolverId": "svs:cornelia_site"
+          },
+          "markerType": "QUEST_OBJECTIVE",
+          "refreshTicks": 40,
+          "maxDistance": 30000
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

@@ -1,0 +1,1196 @@
+{
+  "schema_version": "v6-1.0",
+  "total_assets": 117,
+  "generator_summary": {
+    "google_flow_nano_banana_3": 14,
+    "nano_banana_ai": 3,
+    "pillow_crop_from_ai": 5,
+    "pixel_matrix_pil": 95
+  },
+  "assets": [
+    {
+      "asset_id": "art:npc/npc_shenmo",
+      "category": "npc_portrait_full",
+      "path": "docs/content_v6/art/npcs/npc_shenmo.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "司灯人·沈默立绘与对话框头像"
+    },
+    {
+      "asset_id": "art:portrait/npc_shenmo_128",
+      "category": "npc_portrait_128",
+      "path": "docs/content_v6/art/npcs/portraits/portrait_shenmo_128.png",
+      "width": 128,
+      "height": 128,
+      "mode": "RGBA",
+      "generator": "pillow_crop_from_google_flow_nano_banana_3",
+      "usage": "司灯人·沈默立绘与对话框头像（128×128 裁切头像）"
+    },
+    {
+      "asset_id": "art:npc/npc_hongtie",
+      "category": "npc_portrait_full",
+      "path": "docs/content_v6/art/npcs/npc_hongtie.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "generator": "nano_banana_ai",
+      "usage": "红铁立绘与对话框头像"
+    },
+    {
+      "asset_id": "art:portrait/npc_hongtie_128",
+      "category": "npc_portrait_128",
+      "path": "docs/content_v6/art/npcs/portraits/portrait_hongtie_128.png",
+      "width": 128,
+      "height": 128,
+      "mode": "RGBA",
+      "generator": "pillow_crop_from_nano_banana_ai",
+      "usage": "红铁立绘与对话框头像（128×128 裁切头像）"
+    },
+    {
+      "asset_id": "art:npc/npc_compass0",
+      "category": "npc_portrait_full",
+      "path": "docs/content_v6/art/npcs/npc_compass0.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "零号罗盘立绘与测绘UI头像"
+    },
+    {
+      "asset_id": "art:portrait/npc_compass0_128",
+      "category": "npc_portrait_128",
+      "path": "docs/content_v6/art/npcs/portraits/portrait_compass0_128.png",
+      "width": 128,
+      "height": 128,
+      "mode": "RGBA",
+      "generator": "pillow_crop_from_google_flow_nano_banana_3",
+      "usage": "零号罗盘立绘与测绘UI头像（128×128 裁切头像）"
+    },
+    {
+      "asset_id": "art:npc/npc_symbiote",
+      "category": "npc_portrait_full",
+      "path": "docs/content_v6/art/npcs/npc_symbiote_entity.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "generator": "nano_banana_ai",
+      "usage": "异物意识肖像与紫金对话框头像"
+    },
+    {
+      "asset_id": "art:portrait/npc_symbiote_128",
+      "category": "npc_portrait_128",
+      "path": "docs/content_v6/art/npcs/portraits/portrait_symbiote_128.png",
+      "width": 128,
+      "height": 128,
+      "mode": "RGBA",
+      "generator": "pillow_crop_from_nano_banana_ai",
+      "usage": "异物意识肖像与紫金对话框头像（128×128 裁切头像）"
+    },
+    {
+      "asset_id": "art:npc/npc_faceless",
+      "category": "npc_portrait_full",
+      "path": "docs/content_v6/art/npcs/npc_faceless_scribe.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "无面抄录者立绘与档案头像"
+    },
+    {
+      "asset_id": "art:portrait/npc_faceless_128",
+      "category": "npc_portrait_128",
+      "path": "docs/content_v6/art/npcs/portraits/portrait_faceless_128.png",
+      "width": 128,
+      "height": 128,
+      "mode": "RGBA",
+      "generator": "pillow_crop_from_google_flow_nano_banana_3",
+      "usage": "无面抄录者立绘与档案头像（128×128 裁切头像）"
+    },
+    {
+      "asset_id": "art:bg/bg_questbook_slate",
+      "category": "ui_background",
+      "path": "docs/content_v6/art/backgrounds/bg_questbook_slate.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "任务书/图鉴主界面暗炭等高线底板"
+    },
+    {
+      "asset_id": "art:bg/bg_dialogue_standard",
+      "category": "ui_background",
+      "path": "docs/content_v6/art/backgrounds/bg_dialogue_standard.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGBA",
+      "generator": "nano_banana_ai",
+      "usage": "RPG 标准对话窗口石板铜铆边框底板"
+    },
+    {
+      "asset_id": "art:bg/bg_dialogue_symbiote",
+      "category": "ui_background",
+      "path": "docs/content_v6/art/backgrounds/bg_dialogue_symbiote.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "异物意识弹窗暗紫金裂纹底板"
+    },
+    {
+      "asset_id": "art:bg/bg_dialogue_crimson_glitch",
+      "category": "ui_background",
+      "path": "docs/content_v6/art/backgrounds/bg_dialogue_crimson_glitch.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "实体303红字劫持弹窗故障终端底板"
+    },
+    {
+      "asset_id": "art:cover/cover_pack_keyart",
+      "category": "chapter_cover",
+      "path": "docs/content_v6/art/covers/cover_pack_keyart.png",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "整合包主视觉封面"
+    },
+    {
+      "asset_id": "art:cover/cover_prologue",
+      "category": "chapter_cover",
+      "path": "docs/content_v6/art/covers/cover_prologue.png",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "序章·名册之外封面"
+    },
+    {
+      "asset_id": "art:cover/cover_stage1",
+      "category": "chapter_cover",
+      "path": "docs/content_v6/art/covers/cover_stage1.png",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "阶段Ⅰ·错位生态封面"
+    },
+    {
+      "asset_id": "art:cover/cover_stage2",
+      "category": "chapter_cover",
+      "path": "docs/content_v6/art/covers/cover_stage2.png",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "阶段Ⅱ·未熄的旧日封面"
+    },
+    {
+      "asset_id": "art:cover/cover_stage3",
+      "category": "chapter_cover",
+      "path": "docs/content_v6/art/covers/cover_stage3.png",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "阶段Ⅲ·褶皱里的神权封面"
+    },
+    {
+      "asset_id": "art:cover/cover_stage4",
+      "category": "chapter_cover",
+      "path": "docs/content_v6/art/covers/cover_stage4.png",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "阶段Ⅳ·残界裁决封面"
+    },
+    {
+      "asset_id": "art:cover/cover_finale",
+      "category": "chapter_cover",
+      "path": "docs/content_v6/art/covers/cover_finale.png",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "终章·第一块草地与界外残躯封面"
+    },
+    {
+      "asset_id": "art:cover/cover_specializations",
+      "category": "chapter_cover",
+      "path": "docs/content_v6/art/covers/cover_specializations.png",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGBA",
+      "generator": "google_flow_nano_banana_3",
+      "usage": "四大专精与万纪武库封面"
+    },
+    {
+      "asset_id": "art:banner/banner_arsenal_t0",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_arsenal_t0.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_arsenal_t0)"
+    },
+    {
+      "asset_id": "art:banner/banner_arsenal_t1",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_arsenal_t1.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_arsenal_t1)"
+    },
+    {
+      "asset_id": "art:banner/banner_arsenal_t2",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_arsenal_t2.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_arsenal_t2)"
+    },
+    {
+      "asset_id": "art:banner/banner_collector",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_collector.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_collector)"
+    },
+    {
+      "asset_id": "art:banner/banner_counterattack",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_counterattack.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_counterattack)"
+    },
+    {
+      "asset_id": "art:banner/banner_curios",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_curios.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_curios)"
+    },
+    {
+      "asset_id": "art:banner/banner_cycles",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_cycles.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_cycles)"
+    },
+    {
+      "asset_id": "art:banner/banner_departure",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_departure.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_departure)"
+    },
+    {
+      "asset_id": "art:banner/banner_dragon",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_dragon.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_dragon)"
+    },
+    {
+      "asset_id": "art:banner/banner_expedition",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_expedition.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_expedition)"
+    },
+    {
+      "asset_id": "art:banner/banner_finale",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_finale.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_finale)"
+    },
+    {
+      "asset_id": "art:banner/banner_fire",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_fire.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_fire)"
+    },
+    {
+      "asset_id": "art:banner/banner_front",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_front.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_front)"
+    },
+    {
+      "asset_id": "art:banner/banner_hunts",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_hunts.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_hunts)"
+    },
+    {
+      "asset_id": "art:banner/banner_journey",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_journey.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_journey)"
+    },
+    {
+      "asset_id": "art:banner/banner_manual",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_manual.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_manual)"
+    },
+    {
+      "asset_id": "art:banner/banner_military",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_military.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_military)"
+    },
+    {
+      "asset_id": "art:banner/banner_smith",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_smith.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_smith)"
+    },
+    {
+      "asset_id": "art:banner/banner_souls",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_souls.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_souls)"
+    },
+    {
+      "asset_id": "art:banner/banner_start",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_start.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_start)"
+    },
+    {
+      "asset_id": "art:banner/banner_symbiote",
+      "category": "ftb_chapter_banner",
+      "path": "docs/content_v6/art/covers/ftb_banners/banner_symbiote.png",
+      "width": 256,
+      "height": 48,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "FTB 章节顶部横幅 (banner_symbiote)"
+    },
+    {
+      "asset_id": "art:icon16/arena_cornelia",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/arena_cornelia.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (arena_cornelia)"
+    },
+    {
+      "asset_id": "art:icon16/arena_melkor",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/arena_melkor.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (arena_melkor)"
+    },
+    {
+      "asset_id": "art:icon16/arena_nightlord",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/arena_nightlord.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (arena_nightlord)"
+    },
+    {
+      "asset_id": "art:icon16/bounty_s25",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/bounty_s25.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (bounty_s25)"
+    },
+    {
+      "asset_id": "art:icon16/bounty_s26",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/bounty_s26.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (bounty_s26)"
+    },
+    {
+      "asset_id": "art:icon16/bounty_s27",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/bounty_s27.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (bounty_s27)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_arsenal",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_arsenal.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_arsenal)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_claw",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_claw.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_claw)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_command",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_command.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_command)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_compass",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_compass.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_compass)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_crown",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_crown.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_crown)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_dragon",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_dragon.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_dragon)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_flame",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_flame.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_flame)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_forge",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_forge.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_forge)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_fortress",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_fortress.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_fortress)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_hunt",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_hunt.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_hunt)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_orbital",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_orbital.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_orbital)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_relic",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_relic.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_relic)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_symbiote",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_symbiote.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_symbiote)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_t0",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_t0.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_t0)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_t1",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_t1.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_t1)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_t2",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_t2.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_t2)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_throne",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_throne.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_throne)"
+    },
+    {
+      "asset_id": "art:icon16/emblem_turret",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/emblem_turret.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (emblem_turret)"
+    },
+    {
+      "asset_id": "art:icon16/item_sage_seal",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/item_sage_seal.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (item_sage_seal)"
+    },
+    {
+      "asset_id": "art:icon16/item_survey_tally",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/item_survey_tally.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (item_survey_tally)"
+    },
+    {
+      "asset_id": "art:icon16/milestone_1_registry",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/milestone_1_registry.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (milestone_1_registry)"
+    },
+    {
+      "asset_id": "art:icon16/milestone_2_anchor",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/milestone_2_anchor.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (milestone_2_anchor)"
+    },
+    {
+      "asset_id": "art:icon16/milestone_3_folded",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/milestone_3_folded.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (milestone_3_folded)"
+    },
+    {
+      "asset_id": "art:icon16/milestone_4_herobrine",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/milestone_4_herobrine.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (milestone_4_herobrine)"
+    },
+    {
+      "asset_id": "art:icon16/milestone_5_archive",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/milestone_5_archive.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (milestone_5_archive)"
+    },
+    {
+      "asset_id": "art:icon16/milestone_6_sage",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/milestone_6_sage.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (milestone_6_sage)"
+    },
+    {
+      "asset_id": "art:icon16/milestone_badge",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/milestone_badge.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (milestone_badge)"
+    },
+    {
+      "asset_id": "art:icon16/spec_collector",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/spec_collector.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (spec_collector)"
+    },
+    {
+      "asset_id": "art:icon16/spec_dragon",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/spec_dragon.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (spec_dragon)"
+    },
+    {
+      "asset_id": "art:icon16/spec_smith",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/spec_smith.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (spec_smith)"
+    },
+    {
+      "asset_id": "art:icon16/spec_symbiote",
+      "category": "pixel_icon_16",
+      "path": "docs/content_v6/art/icons/16x16/spec_symbiote.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "16×16 像素徽记 (spec_symbiote)"
+    },
+    {
+      "asset_id": "art:icon32/arena_cornelia",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/arena_cornelia.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (arena_cornelia)"
+    },
+    {
+      "asset_id": "art:icon32/arena_melkor",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/arena_melkor.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (arena_melkor)"
+    },
+    {
+      "asset_id": "art:icon32/arena_nightlord",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/arena_nightlord.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (arena_nightlord)"
+    },
+    {
+      "asset_id": "art:icon32/bounty_s25",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/bounty_s25.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (bounty_s25)"
+    },
+    {
+      "asset_id": "art:icon32/bounty_s26",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/bounty_s26.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (bounty_s26)"
+    },
+    {
+      "asset_id": "art:icon32/bounty_s27",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/bounty_s27.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (bounty_s27)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_arsenal",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_arsenal.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_arsenal)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_claw",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_claw.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_claw)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_command",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_command.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_command)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_compass",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_compass.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_compass)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_crown",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_crown.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_crown)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_dragon",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_dragon.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_dragon)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_flame",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_flame.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_flame)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_forge",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_forge.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_forge)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_fortress",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_fortress.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_fortress)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_hunt",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_hunt.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_hunt)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_orbital",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_orbital.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_orbital)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_relic",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_relic.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_relic)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_symbiote",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_symbiote.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_symbiote)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_t0",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_t0.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_t0)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_t1",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_t1.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_t1)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_t2",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_t2.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_t2)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_throne",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_throne.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_throne)"
+    },
+    {
+      "asset_id": "art:icon32/emblem_turret",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/emblem_turret.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (emblem_turret)"
+    },
+    {
+      "asset_id": "art:icon32/item_sage_seal",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/item_sage_seal.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (item_sage_seal)"
+    },
+    {
+      "asset_id": "art:icon32/item_survey_tally",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/item_survey_tally.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (item_survey_tally)"
+    },
+    {
+      "asset_id": "art:icon32/milestone_1_registry",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/milestone_1_registry.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (milestone_1_registry)"
+    },
+    {
+      "asset_id": "art:icon32/milestone_2_anchor",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/milestone_2_anchor.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (milestone_2_anchor)"
+    },
+    {
+      "asset_id": "art:icon32/milestone_3_folded",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/milestone_3_folded.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (milestone_3_folded)"
+    },
+    {
+      "asset_id": "art:icon32/milestone_4_herobrine",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/milestone_4_herobrine.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (milestone_4_herobrine)"
+    },
+    {
+      "asset_id": "art:icon32/milestone_5_archive",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/milestone_5_archive.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (milestone_5_archive)"
+    },
+    {
+      "asset_id": "art:icon32/milestone_6_sage",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/milestone_6_sage.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (milestone_6_sage)"
+    },
+    {
+      "asset_id": "art:icon32/milestone_badge",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/milestone_badge.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (milestone_badge)"
+    },
+    {
+      "asset_id": "art:icon32/spec_collector",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/spec_collector.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (spec_collector)"
+    },
+    {
+      "asset_id": "art:icon32/spec_dragon",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/spec_dragon.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (spec_dragon)"
+    },
+    {
+      "asset_id": "art:icon32/spec_smith",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/spec_smith.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (spec_smith)"
+    },
+    {
+      "asset_id": "art:icon32/spec_symbiote",
+      "category": "pixel_icon_32",
+      "path": "docs/content_v6/art/icons/32x32/spec_symbiote.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "generator": "pixel_matrix_pil",
+      "usage": "32×32 高清像素徽记 (spec_symbiote)"
+    }
+  ],
+  "missing_boss_portrait_sources": [
+    {
+      "scope": "M01–M25, S01–S27",
+      "reason": "遵照《FTB任务v6重写》与《剧情与FTB施工计划》第4节铁律：Boss 头像必须使用原模组 3D 模型正面投影缩为 16×16 并加描边，严禁使用 UV 贴图充数或臆造正面头像。",
+      "currently_available_in_repo": [
+        "kubejs/assets/svs/textures/quest/boss/m26.png (大圣)",
+        "kubejs/assets/svs/textures/quest/boss/lb_herobrine.png",
+        "kubejs/assets/svs/textures/quest/boss/lb_entity_303.png",
+        "kubejs/assets/svs/textures/quest/boss/lb_null.png",
+        "kubejs/assets/svs/textures/quest/boss/lb_notch.png"
+      ],
+      "fallback_until_exported": "任务节点继续使用关联武器/战利品真实物品图标或对应阶段像素徽记。"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "svs:main_m01",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 1,
+  "displayName": {
+    "mode": "literal",
+    "value": "M01 · 锐爪兽"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "锐爪兽控制着村外的狩猎区。要塞的第一条补给路，不能向一头掠食者交税。 它靠利爪和追击统治荒野，你要从它的狩猎本能里取走第一份进化养料。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M01 · 锐爪兽"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "/svs arena list 查询主世界指定磁石场地（同时保留原生途径）"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m01",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 锐爪兽"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_09"
+      ],
+      "trackingMarks": [
+        {
+          "id": "m01_site",
+          "target": {
+            "type": "custom",
+            "resolverId": "svs:rhyza_site"
+          },
+          "markerType": "QUEST_OBJECTIVE",
+          "refreshTicks": 40,
+          "maxDistance": 30000
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

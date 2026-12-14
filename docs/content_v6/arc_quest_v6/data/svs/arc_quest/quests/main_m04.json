@@ -1,0 +1,48 @@
+{
+  "id": "svs:main_m04",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 6,
+  "displayName": {
+    "mode": "literal",
+    "value": "M04 · 镇山大王"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "矿石要从山里运回炉边。镇山大王把山岭视为自己的王土，你要让这条矿道换一面旗。 暴君把每一条矿路都当成王权的延伸。山岭的新主人，只能由正面一战决定。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M04 · 镇山大王"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m04",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 镇山大王"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_02"
+      ]
+    }
+  ],
+  "completionRewards": []
+}

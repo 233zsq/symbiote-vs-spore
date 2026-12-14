@@ -1,0 +1,40 @@
+{
+  "id": "svs:sq_s25_accept",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "sq_s25_accept",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "sq_s25_accept",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b检测到一座无法识别纪元编号的孤立圣堂断层。内部高能个体【堕落圣骑】持续守卫空门，战利品估值：高阶防护与续航军资。非主线必经，是否接取悬赏？§r"
+      },
+      "choices": [
+        {
+          "choiceId": "s25_acc",
+          "text": {
+            "mode": "literal",
+            "value": "接取悬赏《遗忘纪元的孤殿》"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_sq_s25_accept"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

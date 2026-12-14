@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m10",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 12,
+  "displayName": {
+    "mode": "literal",
+    "value": "M10 · 下界骑士·赫尔瓦"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "原初火种不在凡俗的熔炉里。通往它的焦土入口，由一位狱火重甲骑士把守。 狱火骑士守着夺火远征的第一道门。先拆开重甲，再追向门后的龙焰。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M10 · 下界骑士·赫尔瓦"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m10",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 下界骑士·赫尔瓦"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

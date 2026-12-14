@@ -1,0 +1,15 @@
+{
+  "entity.souls_like_bosses.melkor": "Melkor·抹消时间者",
+  "entity.souls_like_bosses.melkor_clock": "Melkor 时钟",
+  "entity.souls_like_bosses.melkor_fire_pillar": "烈焰火柱",
+  "entity.souls_like_bosses.melkor_fire_wave": "烈焰冲击波",
+  "entity.souls_like_bosses.nightlord": "暗夜领主",
+  "item.souls_like_bosses.dark_moon_greatsword": "暗月大剑",
+  "item.souls_like_bosses.dark_moon_greatsword.ability": "右键：召唤元素光波",
+  "item.souls_like_bosses.dark_moon_greatsword.charges": "充能：%s / %s —— 耗尽后冷却 %s 秒",
+  "item.souls_like_bosses.melkor_spawn_egg": "Melkor·抹消时间者 刷怪蛋",
+  "item.souls_like_bosses.mod_logo": "类魂首领",
+  "item.souls_like_bosses.nightlord_spawn_egg": "暗夜领主 刷怪蛋",
+  "item.souls_like_bosses.spear_of_melkor": "Melkor 之枪",
+  "itemGroup.souls_like_bosses": "类魂首领"
+}

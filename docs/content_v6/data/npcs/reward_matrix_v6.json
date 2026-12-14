@@ -1,0 +1,4064 @@
+{
+  "schema_version": "v6-1.0",
+  "principles": {
+    "personal_vs_team": "任务进度与阶段解锁按 FTB Teams 队伍共享；物品、技能书、经验与 choice 赏格按玩家个人独立领取，不按队伍只发一份导致队友空手。",
+    "first_vs_repeat": "主线里程碑、武库单件首次鉴定（T2=+1/T1=+4/T0=+12 残魂）与专精毕业仅限首次领取；日常清剿、双池召唤券（24h 首胜）与三指定场地 Boss 战利品可重复获取。",
+    "native_drop_preservation": "原模组 Boss 独有武器/防具优先由战场拾取获取，不由任务界面重复复制；已学 Epic Fight 技能书提供等值真菌残魂替代选项。",
+    "no_arbitrage": "武库鉴定不扣原物品且重复持有不累加种数；禁止把同一枚驱动核心同时折算为两次消耗；毕业 choice 以实际领取到账为准。"
+  },
+  "reward_tables": {
+    "v6_mobility": {
+      "title": "身法军资 · 任选一",
+      "entries": [
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:roll"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:step"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 4
+        }
+      ]
+    },
+    "v6_guard": {
+      "title": "格挡军资 · 任选一",
+      "entries": [
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:guard"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:impact_guard"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 4
+        }
+      ]
+    },
+    "v6_veteran": {
+      "title": "精锐技法 · 任选一",
+      "entries": [
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:parrying"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:stamina_pillager"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:endurance"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12
+        }
+      ]
+    },
+    "v6_master": {
+      "title": "王权技法 · 任选一",
+      "entries": [
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:swordmaster"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:technician"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": {
+            "id": "epicfight:skillbook",
+            "Count": 1,
+            "tag": {
+              "skill": "epicfight:hypervitality"
+            }
+          },
+          "count": 1
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24
+        }
+      ]
+    },
+    "v6_fieldgear": {
+      "title": "远征行装 · 三选一",
+      "entries": [
+        {
+          "item": "artifacts:running_shoes",
+          "count": 1
+        },
+        {
+          "item": "artifacts:umbrella",
+          "count": 1
+        },
+        {
+          "item": "artifacts:night_vision_goggles",
+          "count": 1
+        }
+      ]
+    },
+    "v6_firegear": {
+      "title": "夺火整备 · 二选一",
+      "entries": [
+        {
+          "item": "artifacts:obsidian_skull",
+          "count": 1
+        },
+        {
+          "item": "minecraft:golden_apple",
+          "count": 4
+        }
+      ]
+    },
+    "v6_elitegear": {
+      "title": "精锐军需 · 三选一",
+      "entries": [
+        {
+          "item": "artifacts:feral_claws",
+          "count": 1
+        },
+        {
+          "item": "artifacts:steadfast_spikes",
+          "count": 1
+        },
+        {
+          "item": "artifacts:panic_necklace",
+          "count": 1
+        }
+      ]
+    },
+    "v6_t2gear": {
+      "title": "T2鉴定赏 · 武装任选一",
+      "entries": [
+        {
+          "item": "simplyswords:iron_longsword",
+          "count": 1
+        },
+        {
+          "item": "simplyswords:iron_spear",
+          "count": 1
+        },
+        {
+          "item": "minecraft:iron_chestplate",
+          "count": 1
+        }
+      ]
+    },
+    "v6_t1gear": {
+      "title": "T1鉴定赏 · 军械任选一",
+      "entries": [
+        {
+          "item": "simplyswords:runic_katana",
+          "count": 1
+        },
+        {
+          "item": "simplyswords:runic_glaive",
+          "count": 1
+        },
+        {
+          "item": "minecraft:diamond_chestplate",
+          "count": 1
+        }
+      ]
+    },
+    "v6_t0gear": {
+      "title": "T0鉴定赏 · 君王军资任选一",
+      "entries": [
+        {
+          "item": "cataclysm:ignitium_ingot",
+          "count": 2
+        },
+        {
+          "item": "tconstruct:manyullyn_ingot",
+          "count": 12
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 2
+        }
+      ]
+    },
+    "v6_crownweapon": {
+      "title": "武库毕业赏 · 王权兵器任选一",
+      "entries": [
+        {
+          "item": "wom:ruine",
+          "count": 1
+        },
+        {
+          "item": "cataclysm:the_incinerator",
+          "count": 1
+        },
+        {
+          "item": "slu:moonlight_sword",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "quest_reward_entries": [
+    {
+      "v6_quest_id": "v6:main/prologue/e6_s00",
+      "ftb_key": "E6_S00",
+      "title": "名册之外 · 遗失版本",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:refined_iron_ingot",
+          "count": 3,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:cooked_beef",
+          "count": 8,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_s01",
+      "ftb_key": "E6_S01",
+      "title": "定下征途",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [
+        "svs:difficulty_three_tier"
+      ],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a01",
+      "ftb_key": "E6_A01",
+      "title": "拔剑之姿",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a02",
+      "ftb_key": "E6_A02",
+      "title": "第一把兵刃",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:iron_sword",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:shield",
+          "count": 1,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a03",
+      "ftb_key": "E6_A03",
+      "title": "收放之间",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 15,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a04",
+      "ftb_key": "E6_A04",
+      "title": "锁住猎物",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a05",
+      "ftb_key": "E6_A05",
+      "title": "身法与耐力",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a06",
+      "ftb_key": "E6_A06",
+      "title": "初试锋芒",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 5,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_mobility"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a10",
+      "ftb_key": "E6_A10",
+      "title": "坠星坡 · 名册外的回响",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a11",
+      "ftb_key": "E6_A11",
+      "title": "与异物共生 · 饥饿与克制",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a07",
+      "ftb_key": "E6_A07",
+      "title": "择地立旗",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:fireseed_token",
+          "count": 1,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_b02",
+      "ftb_key": "E6_B02",
+      "title": "手中的火种",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_b03",
+      "ftb_key": "E6_B03",
+      "title": "旗帜之下",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 25,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a08",
+      "ftb_key": "E6_A08",
+      "title": "第一笔军资",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 15,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a09",
+      "ftb_key": "E6_A09",
+      "title": "军需官的第一张清单",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_v4a_forge",
+      "ftb_key": "E6_V4A_FORGE",
+      "title": "第一座炉火",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "tconstruct:seared_melter",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "tconstruct:seared_heater",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "tconstruct:seared_faucet",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "tconstruct:seared_table",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "tconstruct:ingot_cast",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:coal",
+          "count": 16,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:raw_copper",
+          "count": 3,
+          "recipient": "personal"
+        },
+        {
+          "item": "tconstruct:part_builder",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "tconstruct:tinker_station",
+          "count": 1,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/prologue/e6_a12",
+      "ftb_key": "E6_A12",
+      "title": "序章收束 · 火种与测绘敕牌",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_guard"
+      ],
+      "xp": 50,
+      "gamestages": [
+        "svs_stage1_prologue"
+      ],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_1/e6_v6_p1_supply",
+      "ftb_key": "E6_V6_P1_SUPPLY",
+      "title": "远征要有归路",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:torch",
+          "count": 16,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_1/e6_v4_m01",
+      "ftb_key": "E6_V4_M01",
+      "title": "M01 · 猎食者的利爪 · 锐爪兽",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 68,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_1/e6_v6_after_m01",
+      "ftb_key": "E6_V6_AFTER_M01",
+      "title": "第一份猎获，三条成长线",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 4,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_1/e6_v4_m02",
+      "ftb_key": "E6_V4_M02",
+      "title": "M02 · 击碎移动山岳 · 岩壳巨兽",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 76,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_1/e6_v6_after_m02",
+      "ftb_key": "E6_V6_AFTER_M02",
+      "title": "第一套火力网的账单",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "silence_s_defense_tower:driving_core_1",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "silence_s_defense_tower:counter_1",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "silence_s_defense_tower:gloves",
+          "count": 1,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_1/e6_v4_m03",
+      "ftb_key": "E6_V4_M03",
+      "title": "M03 · 荒漠雷心 · 沙行雷虫",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 84,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_1/e6_v6_after_m03",
+      "ftb_key": "E6_V6_AFTER_M03",
+      "title": "荒野归旗，扫清试探者",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 18,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:redstone",
+          "count": 16,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m04",
+      "ftb_key": "E6_V4_M04",
+      "title": "M04 · 山岭归旗 · 镇山大王",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 92,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v6_after_m04",
+      "ftb_key": "E6_V6_AFTER_M04",
+      "title": "矿道战果转入炉边",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:blast_furnace",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 20,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m05",
+      "ftb_key": "E6_V4_M05",
+      "title": "M05 · 撕开古族封锁 · 蛇龙执战者",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 100,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v6_after_m05",
+      "ftb_key": "E6_V6_AFTER_M05",
+      "title": "破封锁，补齐防守技法",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 22,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m06",
+      "ftb_key": "E6_V4_M06",
+      "title": "M06 · 拆解旧世动力 · 云筑魔像",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 108,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v6_after_m06",
+      "ftb_key": "E6_V6_AFTER_M06",
+      "title": "动力炉归你，支出由你决定",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "silence_s_defense_tower:driving_core_3",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m07",
+      "ftb_key": "E6_V4_M07",
+      "title": "M07 · 重卫之后 · 无名守卫者",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 116,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v6_after_m07",
+      "ftb_key": "E6_V6_AFTER_M07",
+      "title": "从领主行装到守军军备",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:iron_helmet",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:iron_chestplate",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:iron_leggings",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:iron_boots",
+          "count": 1,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m08",
+      "ftb_key": "E6_V4_M08",
+      "title": "M08 · 冰海死循环 · 船长科妮莉亚",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 124,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v6_after_m08",
+      "ftb_key": "E6_V6_AFTER_M08",
+      "title": "远洋战果装入远征箱",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "silence_s_defense_tower:maintenance_station0",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 28,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m09",
+      "ftb_key": "E6_V4_M09",
+      "title": "M09 · 异端清剿 · 赤色猎手·布莱德",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 132,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_after_m09",
+      "ftb_key": "E6_V6_AFTER_M09",
+      "title": "把猎人的技法编入新军",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 30,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m10",
+      "ftb_key": "E6_V4_M10",
+      "title": "M10 · 撕开焦土防线 · 下界骑士·赫尔瓦",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 140,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_after_m10",
+      "ftb_key": "E6_V6_AFTER_M10",
+      "title": "穿过狱火门槛",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:golden_carrot",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_firegear"
+      ],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m11",
+      "ftb_key": "E6_V4_M11",
+      "title": "M11 · 狱火龙心 · 炼狱飞龙·阿什洛德",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 148,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_after_m11",
+      "ftb_key": "E6_V6_AFTER_M11",
+      "title": "龙焰之后，直取原初",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "tconstruct:manyullyn_ingot",
+          "count": 4,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 32,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m12",
+      "ftb_key": "E6_V4_M12",
+      "title": "M12 · 夺取原初之火 · 原初受火者",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 156,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_after_m12",
+      "ftb_key": "E6_V6_AFTER_M12",
+      "title": "火种入库，进入夺权战",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 40,
+          "recipient": "personal"
+        },
+        {
+          "item": "tconstruct:hepatizon_ingot",
+          "count": 4,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m14",
+      "ftb_key": "E6_V4_M14",
+      "title": "M14 · 死亡王座 · 冥骸之主·卡玛斯",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 172,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_after_m14",
+      "ftb_key": "E6_V6_AFTER_M14",
+      "title": "王魂化作下一场的底气",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 40,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m15",
+      "ftb_key": "E6_V4_M15",
+      "title": "M15 · 折断永昼之翼 · 永昼之翼·苏蕾娅",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 180,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_after_m15",
+      "ftb_key": "E6_V6_AFTER_M15",
+      "title": "永昼权柄落入武库",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "tconstruct:rose_gold_ingot",
+          "count": 8,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 40,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m16",
+      "ftb_key": "E6_V4_M16",
+      "title": "M16 · 抹消时间者 · Melkor",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 188,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_after_m16",
+      "ftb_key": "E6_V6_AFTER_M16",
+      "title": "夹缝中的旧王也已倒下",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 44,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "count": 8,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m17",
+      "ftb_key": "E6_V4_M17",
+      "title": "M17 · 吞噬旧世战魂 · 咒翼灵骸",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 196,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_after_m17",
+      "ftb_key": "E6_V6_AFTER_M17",
+      "title": "旧世已服，轮到钢铁",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:netherite_scrap",
+          "count": 4,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_elitegear"
+      ],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m18",
+      "ftb_key": "E6_V4_M18",
+      "title": "M18 · 铁穹前锋 · MechX-12",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 204,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v6_after_m18",
+      "ftb_key": "E6_V6_AFTER_M18",
+      "title": "导航战果归档",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:redstone_block",
+          "count": 8,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m20",
+      "ftb_key": "E6_V4_M20",
+      "title": "M20 · 自律主脑 · 湮灭构造体",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 220,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v6_after_m20",
+      "ftb_key": "E6_V6_AFTER_M20",
+      "title": "终端异变 · 红字覆写告警",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 80,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 1,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m22",
+      "ftb_key": "E6_V4_M22",
+      "title": "M22 · 永夜囚笼 · 暗夜领主",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 236,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v6_after_m22",
+      "ftb_key": "E6_V6_AFTER_M22",
+      "title": "永夜堡垒失守",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 60,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m23",
+      "ftb_key": "E6_V4_M23",
+      "title": "M23 · 跨越旧世剑圣 · 最后守望者·亚尔特硫斯",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 244,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v6_after_m23",
+      "ftb_key": "E6_V6_AFTER_M23",
+      "title": "旧剑已折，新王向前",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 72,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m24",
+      "ftb_key": "E6_V4_M24",
+      "title": "M24 · 打穿界域边界 · 界域戍卫",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 252,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v6_after_m24",
+      "ftb_key": "E6_V6_AFTER_M24",
+      "title": "总攻出发线",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 96,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:golden_apple",
+          "count": 4,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_1/e6_v6_sweep",
+      "ftb_key": "E6_V6_SWEEP",
+      "title": "把新刀带向菌潮",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 16,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_1/e6_v4_phase1",
+      "ftb_key": "E6_V4_PHASE1",
+      "title": "血肉筑基 · 荒野归旗",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [
+        "svs_stage2_arena"
+      ],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v6_border",
+      "ftb_key": "E6_V6_BORDER",
+      "title": "让矿道接上要塞",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:coal",
+          "count": 16,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_2/e6_v4_phase2",
+      "ftb_key": "E6_V4_PHASE2",
+      "title": "疆域割据 · 旧世军工归库",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 40,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [
+        "svs_stage3_calamity"
+      ],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_camp",
+      "ftb_key": "E6_V6_CAMP",
+      "title": "感染已爬进旧军营",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_fire_end",
+      "ftb_key": "E6_V6_FIRE_END",
+      "title": "劫火入库 · 王权仍待征服",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 32,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v6_hospital",
+      "ftb_key": "E6_V6_HOSPITAL",
+      "title": "圣堂之前，先看失守的庇护所",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:golden_carrot",
+          "count": 8,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_v4_phase3",
+      "ftb_key": "E6_V4_PHASE3",
+      "title": "里程碑 4 · 白瞳初审通过",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [
+        "svs_stage4_endgame"
+      ],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v6_logistics",
+      "ftb_key": "E6_V6_LOGISTICS",
+      "title": "给总攻留一份维修物资",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 20,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_v6_muster",
+      "ftb_key": "E6_V6_MUSTER",
+      "title": "总攻整备 · 粮、铁与火力",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/finale/e6_v4_m25",
+      "ftb_key": "E6_V4_M25",
+      "title": "M25 · 腐败母巢总攻战役",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 160,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:main/finale/e6_v4_m26",
+      "ftb_key": "E6_V4_M26",
+      "title": "M26 · 界外定海神针 · 大圣残躯",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 240,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/finale/e6_v4_crown",
+      "ftb_key": "E6_V4_CROWN",
+      "title": "终章 · 归档止息，新纪元启笔",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 320,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_3/e6_lb_herobrine_after",
+      "ftb_key": "E6_LB_HEROBRINE_AFTER",
+      "title": "白瞳散去 · 底层信标开启",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 96,
+          "recipient": "personal"
+        },
+        {
+          "item": "tconstruct:manyullyn_ingot",
+          "count": 8,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_lb_entity_303_after",
+      "ftb_key": "E6_LB_ENTITY_303_AFTER",
+      "title": "战果结算 · 赤码入侵者·实体303",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 112,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:netherite_scrap",
+          "count": 4,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_elitegear"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:main/stage_4/e6_lb_null_after",
+      "ftb_key": "E6_LB_NULL_AFTER",
+      "title": "空白退散 · 核对行装归返",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 128,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:golden_carrot",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:main/finale/e6_lb_notch_after",
+      "ftb_key": "E6_LB_NOTCH_AFTER",
+      "title": "战果结算 · 造界者·Notch",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 192,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 2,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master",
+        "v6_t0gear"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:main/stage1/saints_dragon_ecology",
+      "ftb_key": null,
+      "title": "生态篇 · 未受腐败的古翼",
+      "category": "main",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 8,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 25,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f01",
+      "ftb_key": "E6_F01",
+      "title": "炉边入门",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f02",
+      "ftb_key": "E6_F02",
+      "title": "点燃军械炉",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f03",
+      "ftb_key": "E6_F03",
+      "title": "第一锭与部件",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f04",
+      "ftb_key": "E6_F04",
+      "title": "第一件成品",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f05",
+      "ftb_key": "E6_F05",
+      "title": "钴的来路",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f06",
+      "ftb_key": "E6_F06",
+      "title": "合金初试",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 20,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f07",
+      "ftb_key": "E6_F07",
+      "title": "为用途强化",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f08",
+      "ftb_key": "E6_F08",
+      "title": "更大的工位",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f09",
+      "ftb_key": "E6_F09",
+      "title": "高温准备",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f10",
+      "ftb_key": "E6_F10",
+      "title": "玛玉灵",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 36,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f11",
+      "ftb_key": "E6_F11",
+      "title": "另一种工艺",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f12",
+      "ftb_key": "E6_F12",
+      "title": "王后史莱姆",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 40,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f13",
+      "ftb_key": "E6_F13",
+      "title": "不只是一把剑",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/smith/e6_f14",
+      "ftb_key": "E6_F14",
+      "title": "锻造师毕业",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "artifacts:obsidian_skull",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_firegear"
+      ],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j01",
+      "ftb_key": "E6_J01",
+      "title": "附着 · 天外血肉",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j02",
+      "ftb_key": "E6_J02",
+      "title": "喂食练习",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 5,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j03",
+      "ftb_key": "E6_J03",
+      "title": "愿望与压力",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 5,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j04",
+      "ftb_key": "E6_J04",
+      "title": "整合 · 血肉成甲",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 20,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j05",
+      "ftb_key": "E6_J05",
+      "title": "吞噬真菌",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j06",
+      "ftb_key": "E6_J06",
+      "title": "压力自查",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j07",
+      "ftb_key": "E6_J07",
+      "title": "合作 · 驾驭异星之力",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 36,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j08",
+      "ftb_key": "E6_J08",
+      "title": "能力先核再练",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j09",
+      "ftb_key": "E6_J09",
+      "title": "天敌与围城",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 5,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j10",
+      "ftb_key": "E6_J10",
+      "title": "主导 · 成神战甲",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j11",
+      "ftb_key": "E6_J11",
+      "title": "同伴不是模板",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 5,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/symbiote/e6_j12",
+      "ftb_key": "E6_J12",
+      "title": "共生使毕业",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "artifacts:cross_necklace",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 96,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 100,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h01",
+      "ftb_key": "E6_H01",
+      "title": "先学相处",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 5,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h02",
+      "ftb_key": "E6_H02",
+      "title": "地标不都是巢",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 5,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h03",
+      "ftb_key": "E6_H03",
+      "title": "驯服前清单",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 5,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h05",
+      "ftb_key": "E6_H05",
+      "title": "第一位战争伙伴",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 30,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h06",
+      "ftb_key": "E6_H06",
+      "title": "照顾伙伴",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h07",
+      "ftb_key": "E6_H07",
+      "title": "一枚蛋",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h08",
+      "ftb_key": "E6_H08",
+      "title": "孵化后备龙骑",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h09",
+      "ftb_key": "E6_H09",
+      "title": "龙鳞",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h10",
+      "ftb_key": "E6_H10",
+      "title": "骑乘侦察",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h11",
+      "ftb_key": "E6_H11",
+      "title": "讨伐对象",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h12",
+      "ftb_key": "E6_H12",
+      "title": "龙心合金",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h13",
+      "ftb_key": "E6_H13",
+      "title": "龙主行装",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/dragon/e6_h14",
+      "ftb_key": "E6_H14",
+      "title": "狩龙人毕业",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "relics:hunter_belt",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 100,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/military/e6_g01",
+      "ftb_key": "E6_G01",
+      "title": "第一枚驱动核心",
+      "category": "military",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:crossbow",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:barrel",
+          "count": 1,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:stone_slab",
+          "count": 2,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/military/e6_g02",
+      "ftb_key": "E6_G02",
+      "title": "第一座便携箭塔",
+      "category": "military",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:arrow",
+          "count": 32,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/military/e6_g03",
+      "ftb_key": "E6_G03",
+      "title": "核心升级工位",
+      "category": "military",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 8,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:redstone",
+          "count": 8,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/military/e6_g04",
+      "ftb_key": "E6_G04",
+      "title": "维修与携行",
+      "category": "military",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 20,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 8,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/military/e6_g05",
+      "ftb_key": "E6_G05",
+      "title": "研究台的两笔核心预算",
+      "category": "military",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 36,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/military/e6_g06",
+      "ftb_key": "E6_G06",
+      "title": "把研发变成可用资产",
+      "category": "military",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:golden_carrot",
+          "count": 12,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 32,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/military/e6_g07",
+      "ftb_key": "E6_G07",
+      "title": "为远征留一套回收工具",
+      "category": "military",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 40,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/military/e6_v6_train_veteran",
+      "ftb_key": "E6_V6_TRAIN_VETERAN",
+      "title": "精锐操练 · 为下一场多留一口耐力",
+      "category": "military",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 20,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/military/e6_v6_train_master",
+      "ftb_key": "E6_V6_TRAIN_MASTER",
+      "title": "终战操练 · 把军资变成胜算",
+      "category": "military",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s02",
+      "ftb_key": "E6_V4_S02",
+      "title": "S02 · 加斯科因·猎人与兽",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 20,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s03",
+      "ftb_key": "E6_V4_S03",
+      "title": "S03 · 钢铁守护者",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 22,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s04",
+      "ftb_key": "E6_V4_S04",
+      "title": "S04 · 霜冻巨兽",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s05",
+      "ftb_key": "E6_V4_S05",
+      "title": "S05 · 雕刻家·通臂大师",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 26,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s06",
+      "ftb_key": "E6_V4_S06",
+      "title": "S06 · 太阳鸟·乌姆武提",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 28,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s07",
+      "ftb_key": "E6_V4_S07",
+      "title": "S07 · 荒古守卫者",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 30,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s08",
+      "ftb_key": "E6_V4_S08",
+      "title": "S08 · 海妖内拉基斯",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 32,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_hunt_ignis",
+      "ftb_key": "E6_HUNT_ignis",
+      "title": "S09 · 伊格尼斯",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 34,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_hunt_scylla",
+      "ftb_key": "E6_HUNT_scylla",
+      "title": "S10 · 斯库拉",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 36,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_hunt_leviathan",
+      "ftb_key": "E6_HUNT_leviathan",
+      "title": "S11 · 利维坦",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 38,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_hunt_harbinger",
+      "ftb_key": "E6_HUNT_harbinger",
+      "title": "S12 · 先驱者",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 40,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_elitegear"
+      ],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_hunt_remnant",
+      "ftb_key": "E6_HUNT_remnant",
+      "title": "S13 · 远古遗骸",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 42,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_hunt_monstrosity",
+      "ftb_key": "E6_HUNT_monstrosity",
+      "title": "S14 · 下界合金巨兽",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 44,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_hunt_ender_guardian",
+      "ftb_key": "E6_HUNT_ender_guardian",
+      "title": "S15 · 末影守卫",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 46,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s16",
+      "ftb_key": "E6_V4_S16",
+      "title": "S16 · 暗夜巫妖",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_elitegear"
+      ],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s17",
+      "ftb_key": "E6_V4_S17",
+      "title": "S17 · 下界铁掌",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 50,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s18",
+      "ftb_key": "E6_V4_S18",
+      "title": "S18 · 黑曜巨石柱",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 52,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/hunts/e6_v4_s19",
+      "ftb_key": "E6_V4_S19",
+      "title": "S19 · 虚空之花",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 54,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 80,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/souls/e6_soul_boss_gundyr",
+      "ftb_key": "E6_SOUL_boss_gundyr",
+      "title": "S20 · 古达",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/souls/e6_soul_boss_artorias",
+      "ftb_key": "E6_SOUL_boss_artorias",
+      "title": "S21 · 狼骑亚尔特留斯",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/souls/e6_soul_boss_gael",
+      "ftb_key": "E6_SOUL_boss_gael",
+      "title": "S22 · 盖尔",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 0,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/souls/e6_v4_s23",
+      "ftb_key": "E6_V4_S23",
+      "title": "S23 · 远古战士",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/souls/e6_v4_s24",
+      "ftb_key": "E6_V4_S24",
+      "title": "S24 · 猎龙铠甲",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_c08",
+      "ftb_key": "E6_C08",
+      "title": "收纳的分量",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 10,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_c09",
+      "ftb_key": "E6_C09",
+      "title": "二轮远征钥匙",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_c10",
+      "ftb_key": "E6_C10",
+      "title": "踏入二轮",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_c11",
+      "ftb_key": "E6_C11",
+      "title": "异界立足",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_c13",
+      "ftb_key": "E6_C13",
+      "title": "追索墓穴",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_c14",
+      "ftb_key": "E6_C14",
+      "title": "沉降墓穴",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_c15",
+      "ftb_key": "E6_C15",
+      "title": "S01 · 沉降领主",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_elitegear"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_c16",
+      "ftb_key": "E6_C16",
+      "title": "携战果返航",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_d03",
+      "ftb_key": "E6_D03",
+      "title": "斩落蛮兵",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_d04",
+      "ftb_key": "E6_D04",
+      "title": "监狱侦察",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_d05",
+      "ftb_key": "E6_D05",
+      "title": "医院侦察",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_d07",
+      "ftb_key": "E6_D07",
+      "title": "深入实验室",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_d08",
+      "ftb_key": "E6_D08",
+      "title": "拔除肉丘",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/expedition/e6_d21",
+      "ftb_key": "E6_D21",
+      "title": "大教堂侦察",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/journey/e6_aid_forge",
+      "ftb_key": "E6_AID_FORGE",
+      "title": "军工增援 · 新合金投入扩张",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 16,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:redstone",
+          "count": 16,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/fire/e6_aid_armory",
+      "ftb_key": "E6_AID_ARMORY",
+      "title": "武库增援 · 精锐兵装支援夺火",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 32,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_firegear"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/front/e6_aid_dragon",
+      "ftb_key": "E6_AID_DRAGON",
+      "title": "龙骑增援 · 远征补给入库",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:golden_carrot",
+          "count": 16,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 32,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/counterattack/e6_aid_symbiote",
+      "ftb_key": "E6_AID_SYMBIOTE",
+      "title": "共生增援 · 主导战甲支援总攻",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:side/counterattack/e6_aid_turret",
+      "ftb_key": "E6_AID_TURRET",
+      "title": "要塞增援 · 研究后勤推向前线",
+      "category": "side",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 32,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t2_weapon_3",
+      "ftb_key": "E6_C_T2_weapon_3",
+      "title": "T2 · 兵器鉴定3项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 8,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_t2gear"
+      ],
+      "xp": 60,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t2_weapon_8",
+      "ftb_key": "E6_C_T2_weapon_8",
+      "title": "T2 · 兵器鉴定8项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 16,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_guard"
+      ],
+      "xp": 60,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t2_weapon_16",
+      "ftb_key": "E6_C_T2_weapon_16",
+      "title": "T2 · 兵器鉴定16项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 60,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t2_armor_3",
+      "ftb_key": "E6_C_T2_armor_3",
+      "title": "T2 · 甲胄鉴定3项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 16,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_guard"
+      ],
+      "xp": 60,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t2_armor_6",
+      "ftb_key": "E6_C_T2_armor_6",
+      "title": "T2 · 甲胄鉴定6项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 60,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t1_weapon_3",
+      "ftb_key": "E6_C_T1_weapon_3",
+      "title": "T1 · 兵器鉴定3项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_t1gear"
+      ],
+      "xp": 120,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t1_weapon_8",
+      "ftb_key": "E6_C_T1_weapon_8",
+      "title": "T1 · 兵器鉴定8项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 120,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t1_weapon_16",
+      "ftb_key": "E6_C_T1_weapon_16",
+      "title": "T1 · 兵器鉴定16项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 72,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_elitegear"
+      ],
+      "xp": 120,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t1_armor_1",
+      "ftb_key": "E6_C_T1_armor_1",
+      "title": "T1 · 甲胄鉴定1项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 24,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_t1gear"
+      ],
+      "xp": 120,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t1_armor_3",
+      "ftb_key": "E6_C_T1_armor_3",
+      "title": "T1 · 甲胄鉴定3项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_veteran"
+      ],
+      "xp": 120,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t1_armor_6",
+      "ftb_key": "E6_C_T1_armor_6",
+      "title": "T1 · 甲胄鉴定6项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 72,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_elitegear"
+      ],
+      "xp": 120,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t0_weapon_3",
+      "ftb_key": "E6_C_T0_weapon_3",
+      "title": "T0 · 兵器鉴定3项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_t0gear"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t0_weapon_8",
+      "ftb_key": "E6_C_T0_weapon_8",
+      "title": "T0 · 兵器鉴定8项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 128,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t0_weapon_16",
+      "ftb_key": "E6_C_T0_weapon_16",
+      "title": "T0 · 兵器鉴定16项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 192,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_t0gear"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t0_armor_1",
+      "ftb_key": "E6_C_T0_armor_1",
+      "title": "T0 · 甲胄鉴定1项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 64,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_t0gear"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t0_armor_2",
+      "ftb_key": "E6_C_T0_armor_2",
+      "title": "T0 · 甲胄鉴定2项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 128,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_master"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_t0_armor_3",
+      "ftb_key": "E6_C_T0_armor_3",
+      "title": "T0 · 甲胄鉴定3项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 192,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_t0gear"
+      ],
+      "xp": 240,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_armor2",
+      "ftb_key": "E6_C_ARMOR2",
+      "title": "T2 · 甲胄鉴定1项",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 8,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_t2gear"
+      ],
+      "xp": 60,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_relic_3",
+      "ftb_key": "E6_C_RELIC_3",
+      "title": "遗珍鉴定 · 3种",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 16,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_relic_8",
+      "ftb_key": "E6_C_RELIC_8",
+      "title": "遗珍鉴定 · 8种",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 32,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_fieldgear"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_relic_16",
+      "ftb_key": "E6_C_RELIC_16",
+      "title": "遗珍鉴定 · 16种",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_elitegear"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:side/collector/e6_c_final",
+      "ftb_key": "E6_C_FINAL",
+      "title": "收藏家毕业 · 武库服务王座",
+      "category": "specialization",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 160,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [
+        "v6_crownweapon",
+        "v6_master"
+      ],
+      "xp": 20,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项；毕业 choice 必须由玩家实际选择并领取到账（遵循 Q10 裁决）"
+    },
+    {
+      "v6_quest_id": "v6:bounty/repositioned_bounty/e6_v4_m13",
+      "ftb_key": "E6_V4_M13",
+      "title": "S25 · 遗忘孤殿 · 堕落圣骑",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 164,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/repositioned_bounty/e6_v6_after_m13",
+      "ftb_key": "E6_V6_AFTER_M13",
+      "title": "孤殿静默 · 圣堂防护赏格",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 36,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/repositioned_bounty/e6_v4_m19",
+      "ftb_key": "E6_V4_M19",
+      "title": "S26 · 越界自律体 · 湮灭猎影",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 212,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/repositioned_bounty/e6_v6_after_m19",
+      "ftb_key": "E6_V6_AFTER_M19",
+      "title": "猎影停机 · 火控补给回流",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:quartz",
+          "count": 32,
+          "recipient": "personal"
+        },
+        {
+          "item": "kubejs:spore_coin",
+          "count": 48,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/repositioned_bounty/e6_v4_m21",
+      "ftb_key": "E6_V4_M21",
+      "title": "S27 · 名册里的狂王 · 泽尔塔",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 228,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/repositioned_bounty/e6_v6_after_m21",
+      "ftb_key": "E6_V6_AFTER_M21",
+      "title": "狂王落败 · 名册合页",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 56,
+          "recipient": "personal"
+        },
+        {
+          "item": "minecraft:golden_carrot",
+          "count": 16,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/cycles/e6_b05",
+      "ftb_key": "E6_B05",
+      "title": "地面竞技场",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 25,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/cycles/e6_b06",
+      "ftb_key": "E6_B06",
+      "title": "斗兽场首胜",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "minecraft:diamond",
+          "count": 2,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 60,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/cycles/e6_b07",
+      "ftb_key": "E6_B07",
+      "title": "天空竞技场",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 25,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/cycles/e6_b08",
+      "ftb_key": "E6_B08",
+      "title": "天空终波",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "first_time_only",
+      "personal_items": [
+        {
+          "item": "tconstruct:cobalt_ingot",
+          "count": 1,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 50,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/cycles/dual_pool_summon_tickets",
+      "ftb_key": null,
+      "title": "悬赏双池 · 24h 首胜随机召唤券",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "repeatable_cooldown_24h",
+      "personal_items": [],
+      "choice_tables": [],
+      "xp": 40,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    },
+    {
+      "v6_quest_id": "v6:bounty/cycles/spore_cleanup_repeat",
+      "ftb_key": null,
+      "title": "循环悬赏 · 削薄菌潮前线",
+      "category": "bounty",
+      "recipient_scope": "personal_claim_with_team_progress",
+      "repeatability": "repeatable_unlimited_native",
+      "personal_items": [
+        {
+          "item": "kubejs:spore_coin",
+          "count": 12,
+          "recipient": "personal"
+        }
+      ],
+      "choice_tables": [],
+      "xp": 30,
+      "gamestages": [],
+      "anti_arbitrage_rule": "个人独立领奖 + 队伍共享任务完成防重；已学技能书可改领真菌残魂替代项"
+    }
+  ],
+  "native_and_pool_channels": [
+    {
+      "channel_id": "channel:arsenal_first_id",
+      "name": "武库全鉴单件首次鉴定赏格",
+      "recipient_scope": "personal",
+      "repeatability": "first_time_only",
+      "details": "T2 单件 1/甲胄 2；T1 单件 4/甲胄 8；T0 单件 12/甲胄 24 真菌残魂，同名不叠加。"
+    },
+    {
+      "channel_id": "channel:dual_pool_tickets",
+      "name": "日课池 + 悬赏池随机召唤券",
+      "recipient_scope": "team",
+      "repeatability": "repeatable_cooldown_24h",
+      "details": "两池独立，每队每池每滚动 24 小时首胜各奖 1 张魂系随机召唤券。"
+    },
+    {
+      "channel_id": "channel:designated_arenas",
+      "name": "三指定场地重战掉落（科妮莉亚/Melkor/暗夜领主）",
+      "recipient_scope": "personal_pickup",
+      "repeatability": "repeatable_unlimited_native",
+      "details": "主线任务开放后可无限次空手右击绑定磁石重开挑战，享受原模组 Boss 战利品掉落。"
+    },
+    {
+      "channel_id": "channel:slu_spore_kills",
+      "name": "野外真菌 & SLU 敌对精确击杀",
+      "recipient_scope": "personal",
+      "repeatability": "repeatable_unlimited_native",
+      "details": "精确致命击杀 SLU 敌对掉 1 真菌残魂；共生体狩猎状态击杀真菌享额外饥饿/耐力/信赖。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "v6-1.0",
+  "worldgen_policy": "冻结既有 worldgen；非白名单探索结构维持 StructureDensityRules 默认淡化（切比雪夫 5 区块 ≈80 格最多 1 座）。",
+  "dimensions": [
+    {
+      "dimension_id": "minecraft:overworld",
+      "name_zh": "主世界（折叠残界本体）",
+      "role": "承载全部主线（M01–M26）、四传说仪式、三座指定场地、大部分独立断层与据点围城。",
+      "density_whitelist_structures": [
+        "symbiote:meteor_crash (400-800 环带)",
+        "cataclysm:soul_black_smith / burning_arena / ruined_citadel / ancient_factory / sunken_city / cursed_pyramid / frosted_prison / acropolis",
+        "pladailyboss:colosseum_arena / skyarena:sky_arena / skyarena:ice_arena",
+        "spore:cathedral / hospital / prison / lab / military_camp",
+        "inqui:tower / underground / entrance / arena"
+      ],
+      "blacklisted_structures": [
+        "minecraft:shipwreck / shipwreck_beached / mineshaft / mineshaft_mesa",
+        "bettermineshafts 全部 13 个矿井变体"
+      ]
+    },
+    {
+      "dimension_id": "minecraft:the_nether",
+      "name_zh": "下界断层",
+      "role": "承载部分余烬与灾变/BOMD 挑战（如 S09 焰魔、S14 下界合金巨兽、S17 下界铁掌、M12 关联线索）；不设强制维度门禁。"
+    },
+    {
+      "dimension_id": "minecraft:the_end",
+      "name_zh": "末地断层",
+      "role": "承载末地独立断层（S15 末影守卫、S18 黑曜巨石柱）；不设强制维度门禁。"
+    },
+    {
+      "dimension_id": "jerotesvillage:second_round_world",
+      "name_zh": "二轮天空（独立异域）",
+      "role": "悬在主世界缝隙外的独立支线维度，仅承载 S01 沉降领主远征，绝不卡主线。"
+    }
+  ],
+  "disabled_natural_spawns_and_worldgen": [
+    {
+      "target": "aquamirae",
+      "scope": "ice_maze 生物群系标签为空",
+      "replacement": "svs:arenas/cornelia 指定场地"
+    },
+    {
+      "target": "souls_like_bosses",
+      "scope": "melkors_keep / tree_of_light biomes=[]",
+      "replacement": "svs:arenas/melkor 与 svs:arenas/nightlord 指定场地"
+    },
+    {
+      "target": "slu",
+      "scope": "36 个 biome_modifier 全禁野刷；封印石禁用",
+      "replacement": "日课+悬赏双池 24h 首胜随机召唤券"
+    },
+    {
+      "target": "silence_s_defense_tower",
+      "scope": "3 个野外敌对炮塔 biome_modifier 禁刷",
+      "replacement": "玩家亲手制造友方据点炮塔"
+    },
+    {
+      "target": "iss_elden_ring",
+      "scope": "add_glintstone_cave type=forge:none 禁用",
+      "replacement": "保留法术/附魔研习"
+    },
+    {
+      "target": "mod9 (bookofdragons / celestisynth / hadean_breathe)",
+      "scope": "svs_mods9_freeze 冻结 8 结构与 6 矿物/地表 biome_modifier",
+      "replacement": "待地图与 EF 交付后按受控入口接入"
+    }
+  ]
+}

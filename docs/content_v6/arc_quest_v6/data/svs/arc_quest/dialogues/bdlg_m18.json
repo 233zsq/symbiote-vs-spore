@@ -1,0 +1,61 @@
+{
+  "id": "svs:bdlg_m18",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "MechX-12"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "MechX-12"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b[IRON_DOME_DEFENSE] 识别目标：未注册碳基个体＋高危异质寄生体。判定等级：清除。火控解除锁定。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "看见没，这就是第四残页那帮疯子造出来的‘绝对理性防线’——连活人带真菌一起扫。前面那台最大的主脑【湮灭构造体】还在运转，去把它彻底断电！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m18"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

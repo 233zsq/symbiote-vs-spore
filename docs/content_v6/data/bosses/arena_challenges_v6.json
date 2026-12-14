@@ -1,0 +1,102 @@
+{
+  "schema_version": "v6-1.0",
+  "controller_script": "kubejs/server_scripts/svs_challenges.js",
+  "arena_builder_script": "tools/build_svs_arenas.py",
+  "shared_rules": {
+    "natural_spawn_policy": "cornelia / melkor / nightlord 维持禁用自然生成；rhyza（保留末地原生）与 duneshockler（保留坚冰之炬）亦纳入主世界指定场地重战",
+    "dimension": "minecraft:overworld",
+    "trigger_block": "minecraft:lodestone",
+    "trigger_action": "主手空手右键已绑定的磁石",
+    "unlock_condition": "对应 Boss 的 FTB KillTask 已开放（canStartTasks）或已完成（isCompleted）",
+    "repeatable": true,
+    "peaceful_forbidden": true,
+    "collision_clearance": "出生点（磁石偏移 ±12 格）常规 3×3 实心可支撑地面 + 7 格净空（rhyza/cornelia/melkor/nightlord）；沙行雷虫（duneshockler）须 5×5 地面 + 8 格净空 + #forge:is_desert",
+    "victory_and_cooldown_unlock": "execute summon 保留原模组 finalizeSpawn 并加唯一标签 svs_arena_<id>_<attempt>；仅该实体死亡后释放 active 占用（支持 /svs arena recover 恢复异常）",
+    "player_commands": [
+      "/svs arena list"
+    ],
+    "op_commands": [
+      "/svs arena bind <rhyza|duneshockler|cornelia|melkor|nightlord> <north|east|south|west>",
+      "/svs arena status",
+      "/svs arena unbind <boss_id>",
+      "/svs arena recover <boss_id>"
+    ]
+  },
+  "arenas": [
+    {
+      "arena_id": "rhyza",
+      "slot": "M01",
+      "name_zh": "锐爪兽",
+      "entity_id": "monsterexpansion:rhyza",
+      "structure_nbt": "config/openloader/data/svs/data/svs/structures/arenas/rhyza.nbt",
+      "footprint": "45×18×45",
+      "natural_spawn_enabled": true,
+      "spawn_radius": 1,
+      "spawn_height": 7,
+      "desert_required": false,
+      "worldgen_disable_evidence": "未禁用；保留末地原生栖地，同时提供主世界林线商路指定场地",
+      "architecture_theme": "林线商路与三道爪痕：旧马车道、云杉木桥、三道镶嵌荧光格爪痕与路旁残损篷车。",
+      "narrative_role": "阶段Ⅰ村外首猎：为新档提供不依赖末地传送门的主世界稳定首猎场地。"
+    },
+    {
+      "arena_id": "duneshockler",
+      "slot": "M03",
+      "name_zh": "沙行雷虫",
+      "entity_id": "jerotesvillage:duneshockler",
+      "structure_nbt": "config/openloader/data/svs/data/svs/structures/arenas/duneshockler.nbt",
+      "footprint": "45×18×45",
+      "natural_spawn_enabled": true,
+      "spawn_radius": 2,
+      "spawn_height": 8,
+      "desert_required": true,
+      "worldgen_disable_evidence": "未禁用；保留坚冰之炬 + 3 朵粉红仙人掌花原生途径，主世界荒漠指定场地须在 #forge:is_desert 内",
+      "architecture_theme": "干涸古沙海与琉璃雷痕：沙石平地、青蓝折线雷印、半埋白石巨骨肋拱与红砂岩风蚀石柱。",
+      "narrative_role": "阶段Ⅰ终战：使玩家无需先去二轮世界紫色沙漠即可在主世界完成 M03 并重复刷取战利品。"
+    },
+    {
+      "arena_id": "cornelia",
+      "slot": "M08",
+      "name_zh": "船长科妮莉亚亡灵",
+      "entity_id": "aquamirae:captain_cornelia",
+      "structure_nbt": "config/openloader/data/svs/data/svs/structures/arenas/cornelia.nbt",
+      "footprint": "45×18×45",
+      "natural_spawn_enabled": false,
+      "spawn_radius": 1,
+      "spawn_height": 7,
+      "desert_required": false,
+      "worldgen_disable_evidence": "config/openloader/data/svs/data/aquamirae/tags/worldgen/biome/ice_maze.json (replace=true, values=[])",
+      "architecture_theme": "冰封困航沉船甲板：云杉与深色橡木船壳、中央平滑石英与暗海晶石罗盘玫瑰、撕裂蓝白双帆、浮冰与船尾魂灯长廊。",
+      "narrative_role": "阶段Ⅱ真相收口战：击败后解析冰海航志，首次揭破折叠残界真相。"
+    },
+    {
+      "arena_id": "melkor",
+      "slot": "M16",
+      "name_zh": "Melkor·抹消时间者",
+      "entity_id": "souls_like_bosses:melkor",
+      "structure_nbt": "config/openloader/data/svs/data/svs/structures/arenas/melkor.nbt",
+      "footprint": "45×18×45",
+      "natural_spawn_enabled": false,
+      "spawn_radius": 1,
+      "spawn_height": 7,
+      "desert_required": false,
+      "worldgen_disable_evidence": "config/openloader/data/svs/data/souls_like_bosses/worldgen/structure/melkors_keep.json (biomes=[])",
+      "architecture_theme": "碎裂时盘竞技场：深板岩同心圆地面、涂蜡切制铜圈与两道断折指针、十二座高低残缺的玄武岩与蛙明灯计时石柱。",
+      "narrative_role": "阶段Ⅲ拒归断层压轴：击碎试图抹消时间以逃避归档的古老存在。"
+    },
+    {
+      "arena_id": "nightlord",
+      "slot": "M22",
+      "name_zh": "暗夜领主",
+      "entity_id": "souls_like_bosses:nightlord",
+      "structure_nbt": "config/openloader/data/svs/data/svs/structures/arenas/nightlord.nbt",
+      "footprint": "45×18×45",
+      "natural_spawn_enabled": false,
+      "spawn_radius": 1,
+      "spawn_height": 7,
+      "desert_required": false,
+      "worldgen_disable_evidence": "config/openloader/data/svs/data/souls_like_bosses/worldgen/structure/tree_of_light.json (biomes=[])",
+      "architecture_theme": "永夜八角黑石庭院：磨制黑石棋盘与紫陶长廊、地面新月徽记、两侧哭泣黑曜石尖拱窗与北端高台黑曜石王座。",
+      "narrative_role": "阶段Ⅳ破夜决斗：撕开永恒暗幕，打通前往剑圣亚尔特硫斯与母巢边界的最后走廊。"
+    }
+  ]
+}

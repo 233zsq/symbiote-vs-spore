@@ -1,0 +1,27 @@
+{
+  "id": "svs:doc_02",
+  "category": "arc_quest:quest",
+  "title": {
+    "mode": "literal",
+    "value": "DOC-02 · 第二残页 · 失联商队风化碑文"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "刻在阡陌石板路岔口的半截界碑上"
+  },
+  "sortOrder": 2,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": true,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "【致后来沿着石板路走的人】\n\n不要相信你昨天画下的草图。\n\n前日黄昏，我们车队沿着这条石板路往东去盐镇，路边明明是长满白桦的缓坡。昨夜起了一场没有雨的浓雾，天亮推开车门——白桦林不见了，五十步外凭空多出一座黑压压的山岭关隘。\n\n关上那个自称“镇山大王”的巨汉冲下来要收“大朝商税”，手里晃着一枚我们连字都不认得的古铜印。老李喊了一句“哪朝的税”，当场就被劈成了两截。\n\n我丢下车逃回了岔口。如果还有人能看到这块碑——\n§4路还通着，但路对面的人，已经不是和我们活在同一年的人了。§r"
+      }
+    }
+  ]
+}

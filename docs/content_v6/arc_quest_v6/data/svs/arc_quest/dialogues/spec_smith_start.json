@@ -1,0 +1,40 @@
+{
+  "id": "svs:spec_smith_start",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "spec_smith_start",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "spec_smith_start",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "别迷信神兵掉落！只要老娘的炉火没灭，拿不同时代的废铁和兽骨亲手浇出来的家伙，照样能砍穿旧王脑壳！"
+      },
+      "choices": [
+        {
+          "choiceId": "ss_s",
+          "text": {
+            "mode": "literal",
+            "value": "开炉铸兵"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_spec_smith_start"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

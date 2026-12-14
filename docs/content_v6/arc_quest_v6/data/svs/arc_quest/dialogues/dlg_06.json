@@ -1,0 +1,119 @@
+{
+  "id": "svs:dlg_06",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "dlg_06_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_06_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "哟，还真让你把那块会走路的山头砸碎了？啧，这甲片里的晶纹根本不是这一纪的地层，但硬度邪门得要命！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_06_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_06_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_06_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "别光顾着挥刀了——把这套§6一级驱动核心、基础箭塔、计数器跟回收手套§r摸熟，在村口高处架起来。下回菌潮冲进射界，咱们坐墙头听响！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg06_iff",
+          "text": {
+            "mode": "literal",
+            "value": "“炮塔会误伤村里的火种村民或咱们自己吗？”"
+          },
+          "nextNodeId": "dlg_06_r1"
+        },
+        {
+          "choiceId": "dlg06_go",
+          "text": {
+            "mode": "literal",
+            "value": "“明白。这就去布防，顺手把荒漠那头大虫子收拾了。”"
+          },
+          "nextNodeId": "dlg_06_r2"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_06_r1",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "敌我模式和站位你自己盯着点！弹药、维修站和升级台后面也得跟上。去荒漠把那头带电的沙行雷虫宰了，咱们就能把据点火力往上再顶一格！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg06_r1_end",
+          "text": {
+            "mode": "literal",
+            "value": "接下炮塔器材并追踪 M03"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_06"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_06_r2",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "痛快！对了，要是路过悬崖看见天上盘着大龙，可别傻乎乎拿木剑去捅——先去翻翻古翼观察档案！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg06_r2_end",
+          "text": {
+            "mode": "literal",
+            "value": "布防并前往荒漠"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_06"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "svs:bond_compass0_act_3",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——全球归档告警已解除。新纪元首张稳定坐标网绘制完毕。§r\n§b请求确认：未登记个体——现在，是否可以代表这座活下来的村落，签收一份迟到了三千年的【第 04 号边境驿站安全回执】？§r"
+      },
+      "choices": [
+        {
+          "choiceId": "bond_compass0_act_3_choice_1",
+          "text": {
+            "mode": "literal",
+            "value": "签收。告诉三千年前的人——路还通着，活人都安稳到了明天。"
+          },
+          "nextNodeId": "reply_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "reply_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o老旧铜仪没有发出习惯性的“嘀嗒”电报音，而是发出一声极轻、极柔和的长鸣。星盘指针稳稳指向正北，不再胡乱打转。§r\n§6回执已归档。欢迎来到新纪元，执灯人。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "reply_1_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_compass0_act_3"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:spec_symbiote_start",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "spec_symbiote_start",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "spec_symbiote_start",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5想真正借我的力，就别把我当一把不会饿的铁剑。喂饱我、压住我、别在围城发红眼时让我替你踩油门。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "sy_s",
+          "text": {
+            "mode": "literal",
+            "value": "共鸣开始"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_spec_symbiote_start"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

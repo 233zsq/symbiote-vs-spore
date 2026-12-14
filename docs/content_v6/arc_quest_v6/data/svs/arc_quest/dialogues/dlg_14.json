@@ -1,0 +1,61 @@
+{
+  "id": "svs:dlg_14",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "dlg_14_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_14_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "骸骨的王朝倒了，拒绝日落的羽翼收拢了，连试图抹去时间的疯王也已停手。可远方冰牢里汇集着旧时代最后的怨念——§6咒翼灵骸§r。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_14_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_14_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_14_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5[异物] 一口憋了几千年的闷气罢了。砍碎它——然后做好准备，我闻到天上有股比这些旧王加起来还冷的雷味。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg14_go",
+          "text": {
+            "mode": "literal",
+            "value": "“走吧，把旧时代最后这笔账彻底结清。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_14"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "svs:dlg_20a",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_20a",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_20a",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "[造界者·Notch] 我曾以为，一块沾满腐败、缝满过期时代的残界，最仁慈的结局就是彻底擦净。可你用错位的废铁焊出了护住活人的防线……§6我撤回归档令。从今日起，这里不再是“遗失版本”——它是获准存续的正式新纪元。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg20a_ask",
+          "text": {
+            "mode": "literal",
+            "value": "“临走前回答我一件事：当初到底是谁把这世界硬生生卡住的？”"
+          },
+          "nextNodeId": "dlg_20a_sage_0"
+        },
+        {
+          "choiceId": "dlg20a_last",
+          "text": {
+            "mode": "literal",
+            "value": "“归档撤回就够了。告诉我这世界尽头还有谁没打过。”"
+          },
+          "nextNodeId": "dlg_20a_sage_0"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_20a_sage_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（造界者望向世界尽头，语气第一次浮现深沉敬意）§r 不是我，也不是白瞳或虚无。在时代刚刚开始折叠时，有一位不属于任何造物名册的界外行者，一棍劈开壁垒路过此地。他的真魂早已远赴更高天地，唯独留下一具不灭战躯镇在界边——正是那具残躯，像一根定海神针般死死卡住了终末之轮。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_20a_sage_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_20a_sage_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_20a_sage_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "如今归档已止，你既已接下此界，理当亲自去见一见那位替众生多撑了一程的前辈。去吧——但别指望他会像我一样讲规矩。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg20a_sage_go",
+          "text": {
+            "mode": "literal",
+            "value": "前往界边 · 叩问齐天大圣残躯"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_20a"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

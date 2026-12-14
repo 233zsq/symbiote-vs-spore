@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_shenmo_act_3",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "执灯人，我今天把灯座铁盒里那七张旧纸条烧了，只留了一张白纸。\n昨天我记的是七个死掉时代的雪；从今天往后，如果村口再飘雪花，那便是属于咱们自己的§6第八场雪§r。\n谢谢你没有让造界者把这座破村子一键擦净——这儿满是补丁，但每个补丁底下，都是活生生的人。"
+      },
+      "choices": [
+        {
+          "choiceId": "line_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_shenmo_act_3"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

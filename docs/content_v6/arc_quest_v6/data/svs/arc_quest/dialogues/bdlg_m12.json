@@ -1,0 +1,40 @@
+{
+  "id": "svs:bdlg_m12",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "原初受火者"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "原初受火者"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "腐败生于万物，万物皆可为薪。只要将整座大陆烧作琉璃，便再无菌丝可附、再无痛苦可言……来吧，成为最后一道净焰的燃料！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m12"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

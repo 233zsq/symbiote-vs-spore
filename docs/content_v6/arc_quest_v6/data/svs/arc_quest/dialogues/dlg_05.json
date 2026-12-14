@@ -1,0 +1,77 @@
+{
+  "id": "svs:dlg_05",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_05_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_05_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5不错。没有胡乱挥刀，也没把后背亮给畜生。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_05_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_05_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_05_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5顺着这股血气往岩谷那边看——有块披着古老石壳的大块头正在把山坡踩得嗡嗡响。红铁那个女工匠不是正缺硬骨头搭城防吗？去把那东西敲碎。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg05_go",
+          "text": {
+            "mode": "literal",
+            "value": "“正有此意。下一个目标——岩壳巨兽。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_05"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg05_breathe",
+          "text": {
+            "mode": "literal",
+            "value": "“先让我喘口气，顺便看看武库里多了什么好东西。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_05"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

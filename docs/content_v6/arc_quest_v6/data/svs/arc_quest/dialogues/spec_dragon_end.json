@@ -1,0 +1,40 @@
+{
+  "id": "svs:spec_dragon_end",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "spec_dragon_end",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "spec_dragon_end",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b古翼契约档案已完结。苍穹已记住你的气息，特授【狩龙人之记】以志云端同行。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "sd_e",
+          "text": {
+            "mode": "literal",
+            "value": "领取【狩龙人之记】"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_spec_dragon_end"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:spec_dragon_start",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "spec_dragon_start",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "spec_dragon_start",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b检测到未受腐败污染的古龙生命特征。建议实地观察、尝试驯养或展开高阶狩猎——驯服为平等契约，绝不要求对已认主伙伴挥刀。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "sd_s",
+          "text": {
+            "mode": "literal",
+            "value": "记录古翼契约线索"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_spec_dragon_start"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

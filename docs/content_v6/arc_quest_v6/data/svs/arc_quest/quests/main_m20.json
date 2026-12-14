@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m20",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 21,
+  "displayName": {
+    "mode": "literal",
+    "value": "M20 · 湮灭构造体"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "击毁湮灭构造体，触发全作突发转折《DLG-16》：实体 303 红字劫持终端信道！"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M20 · 湮灭构造体"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m20",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 湮灭构造体"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

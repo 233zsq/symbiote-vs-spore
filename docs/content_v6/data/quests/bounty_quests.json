@@ -1,0 +1,1416 @@
+{
+  "schema_version": "v6-1.0",
+  "count": 16,
+  "quests": [
+    {
+      "id": "v6:bounty/repositioned_bounty/e6_v6_order_m13",
+      "category": "bounty",
+      "chapter": "front",
+      "act": "stage_3",
+      "title": "悬赏 · 遗忘纪元的孤殿",
+      "subtitle": "S25 悬赏接取（零号罗盘）",
+      "summary": "零号罗盘检测到孤立圣堂断层，击败其中的堕落圣骑可回收高阶防护与续航军资。",
+      "narrative_lines": [
+        "接取《SQ-S25》悬赏，前往圣堂清理这座仍在死守空门的旧日残影。"
+      ],
+      "optional": true,
+      "encounter_group": "M13",
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:main/stage_3/e6_v6_hospital"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:main/stage_3/e6_v6_hospital"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "checkmark",
+          "target": "",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [
+        {
+          "dialogue_id": "SQ-S25-ACCEPT",
+          "speaker_id": "svs:npc_compass0",
+          "trigger": "on_accept"
+        }
+      ],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "玩家阅读确认（checkmark）",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务完成记录与后续章节/场地解锁权限"
+        ],
+        "xp": 0,
+        "gamestages": [],
+        "repeatability": "none"
+      },
+      "next_quests": [
+        "v6:bounty/repositioned_bounty/e6_v4_m13"
+      ],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_V6_ORDER_M13"
+        ],
+        "ftb_quest_ids": [
+          "00045B1EA280A9A7"
+        ],
+        "ftb_task_ids": [
+          "000AA1B88A4E23C1"
+        ],
+        "migration_status": "migrated_main_to_bounty",
+        "legacy_deps": [
+          "v6:main/stage_3/e6_v6_hospital"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "悬赏 · 遗忘纪元的孤殿",
+        "hud_priority": "bounty",
+        "marker_hint": "S25 悬赏接取（零号罗盘）",
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/repositioned_bounty/e6_v4_m13",
+      "category": "bounty",
+      "chapter": "front",
+      "act": "stage_3",
+      "title": "S25 · 遗忘孤殿 · 堕落圣骑",
+      "subtitle": "高回报悬赏支线（零号罗盘发布）",
+      "summary": "一座连纪元编号都被彻底磨灭的折叠古圣堂，里面的圣骑死死守着空无一物的殿门。",
+      "narrative_lines": [
+        "自原主线微调为高回报防护悬赏，绝不阻塞阶段Ⅲ主线推进。"
+      ],
+      "optional": true,
+      "encounter_group": "M13",
+      "boss_slot": "S25",
+      "boss_entity": "legendary_monsters:posessed_paladin",
+      "prerequisites": [
+        "v6:bounty/repositioned_bounty/e6_v6_order_m13"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/repositioned_bounty/e6_v6_order_m13"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "legendary_monsters:posessed_paladin",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "FTB KillTask 队内单实体击杀判定",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务完成记录与后续章节/场地解锁权限"
+        ],
+        "xp": 164,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [
+        "v6:bounty/repositioned_bounty/e6_v6_after_m13"
+      ],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_V4_M13"
+        ],
+        "ftb_quest_ids": [
+          "000F17C850CFBEB1"
+        ],
+        "ftb_task_ids": [
+          "00098B866389DB70"
+        ],
+        "migration_status": "migrated_main_to_bounty",
+        "legacy_deps": [
+          "v6:bounty/repositioned_bounty/e6_v6_order_m13"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "S25 · 遗忘孤殿 · 堕落圣骑",
+        "hud_priority": "bounty",
+        "marker_hint": "高回报悬赏支线（零号罗盘发布）",
+        "auto_advance_on_kill": true
+      }
+    },
+    {
+      "id": "v6:bounty/repositioned_bounty/e6_v6_after_m13",
+      "category": "bounty",
+      "chapter": "front",
+      "act": "stage_3",
+      "title": "孤殿静默 · 圣堂防护赏格",
+      "subtitle": "S25 悬赏结算",
+      "summary": "圣堂门后并无被囚之物——骑士只守了数百年空房间。领取防护军资与残魂赏格。",
+      "narrative_lines": [
+        "回村向零号罗盘交单，战利品反哺阶段Ⅲ攻坚。"
+      ],
+      "optional": true,
+      "encounter_group": "M13",
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:bounty/repositioned_bounty/e6_v4_m13"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/repositioned_bounty/e6_v4_m13"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "bridge",
+          "target": "milestone",
+          "count": 1,
+          "consume": null,
+          "bridge_key": "milestone",
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [
+        {
+          "dialogue_id": "SQ-S25-DONE",
+          "speaker_id": "svs:npc_compass0",
+          "trigger": "on_complete"
+        }
+      ],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "svs_quests_bridge 实时状态桥接（target=milestone）",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [
+          {
+            "item": "kubejs:spore_coin",
+            "count": 36,
+            "recipient": "personal"
+          }
+        ],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务完成记录与后续章节/场地解锁权限"
+        ],
+        "xp": 40,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_V6_AFTER_M13"
+        ],
+        "ftb_quest_ids": [
+          "000CE76DB5CE0710"
+        ],
+        "ftb_task_ids": [
+          "00051F4B46826A52"
+        ],
+        "migration_status": "migrated_main_to_bounty",
+        "legacy_deps": [
+          "v6:bounty/repositioned_bounty/e6_v4_m13"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "孤殿静默 · 圣堂防护赏格",
+        "hud_priority": "bounty",
+        "marker_hint": "S25 悬赏结算",
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/repositioned_bounty/e6_v6_order_m19",
+      "category": "bounty",
+      "chapter": "counterattack",
+      "act": "stage_4",
+      "title": "悬赏 · 越界自律体",
+      "subtitle": "S26 悬赏接取（红铁）",
+      "summary": "红铁发布外快悬赏：拆毁四处流窜的湮灭猎影原型机，回收未烧焦的索敌核心。",
+      "narrative_lines": [
+        "接取《SQ-S26》悬赏，高速机械战注意保持闪避余量。"
+      ],
+      "optional": true,
+      "encounter_group": "M19",
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:main/stage_4/e6_v6_after_m18"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:main/stage_4/e6_v6_after_m18"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "checkmark",
+          "target": "",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [
+        {
+          "dialogue_id": "SQ-S26-ACCEPT",
+          "speaker_id": "svs:npc_hongtie",
+          "trigger": "on_accept"
+        }
+      ],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "玩家阅读确认（checkmark）",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务完成记录与后续章节/场地解锁权限"
+        ],
+        "xp": 0,
+        "gamestages": [],
+        "repeatability": "none"
+      },
+      "next_quests": [
+        "v6:bounty/repositioned_bounty/e6_v4_m19"
+      ],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_V6_ORDER_M19"
+        ],
+        "ftb_quest_ids": [
+          "000C4FED458C0C15"
+        ],
+        "ftb_task_ids": [
+          "0008577294E0426E"
+        ],
+        "migration_status": "migrated_main_to_bounty",
+        "legacy_deps": [
+          "v6:main/stage_4/e6_v6_after_m18"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "悬赏 · 越界自律体",
+        "hud_priority": "bounty",
+        "marker_hint": "S26 悬赏接取（红铁）",
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/repositioned_bounty/e6_v4_m19",
+      "category": "bounty",
+      "chapter": "counterattack",
+      "act": "stage_4",
+      "title": "S26 · 越界自律体 · 湮灭猎影",
+      "subtitle": "高回报悬赏支线（红铁发布）",
+      "summary": "脱离第四残页机甲编制、漫无目的追杀高能反应体的高速杀戮原型机。",
+      "narrative_lines": [
+        "自原主线微调为红铁拆解悬赏，替主脑决战预热手感并补强军资。"
+      ],
+      "optional": true,
+      "encounter_group": "M19",
+      "boss_slot": "S26",
+      "boss_entity": "legendary_monsters:annihilation_pursuer",
+      "prerequisites": [
+        "v6:bounty/repositioned_bounty/e6_v6_order_m19"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/repositioned_bounty/e6_v6_order_m19"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "legendary_monsters:annihilation_pursuer",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "FTB KillTask 队内单实体击杀判定",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务完成记录与后续章节/场地解锁权限"
+        ],
+        "xp": 212,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [
+        "v6:bounty/repositioned_bounty/e6_v6_after_m19"
+      ],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_V4_M19"
+        ],
+        "ftb_quest_ids": [
+          "0004C1786843641E"
+        ],
+        "ftb_task_ids": [
+          "000AADAC3BDBF550"
+        ],
+        "migration_status": "migrated_main_to_bounty",
+        "legacy_deps": [
+          "v6:bounty/repositioned_bounty/e6_v6_order_m19"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "S26 · 越界自律体 · 湮灭猎影",
+        "hud_priority": "bounty",
+        "marker_hint": "高回报悬赏支线（红铁发布）",
+        "auto_advance_on_kill": true
+      }
+    },
+    {
+      "id": "v6:bounty/repositioned_bounty/e6_v6_after_m19",
+      "category": "bounty",
+      "chapter": "counterattack",
+      "act": "stage_4",
+      "title": "猎影停机 · 火控补给回流",
+      "subtitle": "S26 悬赏结算",
+      "summary": "索敌芯片顺利拆回，红铁拨付军工补给与残魂赏格。",
+      "narrative_lines": [
+        "为正面拆解湮灭构造体备足经验与器材。"
+      ],
+      "optional": true,
+      "encounter_group": "M19",
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:bounty/repositioned_bounty/e6_v4_m19"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/repositioned_bounty/e6_v4_m19"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "bridge",
+          "target": "milestone",
+          "count": 1,
+          "consume": null,
+          "bridge_key": "milestone",
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [
+        {
+          "dialogue_id": "SQ-S26-DONE",
+          "speaker_id": "svs:npc_hongtie",
+          "trigger": "on_complete"
+        }
+      ],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "svs_quests_bridge 实时状态桥接（target=milestone）",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [
+          {
+            "item": "minecraft:quartz",
+            "count": 32,
+            "recipient": "personal"
+          },
+          {
+            "item": "kubejs:spore_coin",
+            "count": 48,
+            "recipient": "personal"
+          }
+        ],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务完成记录与后续章节/场地解锁权限"
+        ],
+        "xp": 40,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_V6_AFTER_M19"
+        ],
+        "ftb_quest_ids": [
+          "0001F5ACCA48457C"
+        ],
+        "ftb_task_ids": [
+          "00014653E9E42653"
+        ],
+        "migration_status": "migrated_main_to_bounty",
+        "legacy_deps": [
+          "v6:bounty/repositioned_bounty/e6_v4_m19"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "猎影停机 · 火控补给回流",
+        "hud_priority": "bounty",
+        "marker_hint": "S26 悬赏结算",
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/repositioned_bounty/e6_v6_order_m21",
+      "category": "bounty",
+      "chapter": "counterattack",
+      "act": "stage_4",
+      "title": "悬赏 · 名册里的狂王",
+      "subtitle": "S27 悬赏接取（无面抄录者）",
+      "summary": "无面抄录者揭露名册中一位极危险的活人强者，专供渴望纯粹人形巅峰对决者迎战。",
+      "narrative_lines": [
+        "接取《SQ-S27》悬赏，切勿小视泽尔塔的连段压迫。"
+      ],
+      "optional": true,
+      "encounter_group": "M21",
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:main/stage_4/e6_lb_entity_303_after"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:main/stage_4/e6_lb_entity_303_after"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "checkmark",
+          "target": "",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [
+        {
+          "dialogue_id": "SQ-S27-ACCEPT",
+          "speaker_id": "svs:npc_faceless",
+          "trigger": "on_accept"
+        }
+      ],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "玩家阅读确认（checkmark）",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务完成记录与后续章节/场地解锁权限"
+        ],
+        "xp": 0,
+        "gamestages": [],
+        "repeatability": "none"
+      },
+      "next_quests": [
+        "v6:bounty/repositioned_bounty/e6_v4_m21"
+      ],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_V6_ORDER_M21"
+        ],
+        "ftb_quest_ids": [
+          "0009F85783032B93"
+        ],
+        "ftb_task_ids": [
+          "000DAF9DC1DC7859"
+        ],
+        "migration_status": "migrated_main_to_bounty",
+        "legacy_deps": [
+          "v6:main/stage_4/e6_lb_entity_303_after"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "悬赏 · 名册里的狂王",
+        "hud_priority": "bounty",
+        "marker_hint": "S27 悬赏接取（无面抄录者）",
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/repositioned_bounty/e6_v4_m21",
+      "category": "bounty",
+      "chapter": "counterattack",
+      "act": "stage_4",
+      "title": "S27 · 名册里的狂王 · 泽尔塔",
+      "subtitle": "高危人形悬赏（无面抄录者发布）",
+      "summary": "同样察觉到世界折叠、却企图屠尽其他断层来独霸废界的顶尖人形狂徒。",
+      "narrative_lines": [
+        "自原主线微调为无面抄录者发布的高危决斗悬赏，不打断终局气口。"
+      ],
+      "optional": true,
+      "encounter_group": "M21",
+      "boss_slot": "S27",
+      "boss_entity": "woc_remastered:zertar",
+      "prerequisites": [
+        "v6:bounty/repositioned_bounty/e6_v6_order_m21"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/repositioned_bounty/e6_v6_order_m21"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "woc_remastered:zertar",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "FTB KillTask 队内单实体击杀判定",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务完成记录与后续章节/场地解锁权限"
+        ],
+        "xp": 228,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [
+        "v6:bounty/repositioned_bounty/e6_v6_after_m21"
+      ],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_V4_M21"
+        ],
+        "ftb_quest_ids": [
+          "000791A8DD35F8FD"
+        ],
+        "ftb_task_ids": [
+          "0006D9D49DE83D58"
+        ],
+        "migration_status": "migrated_main_to_bounty",
+        "legacy_deps": [
+          "v6:bounty/repositioned_bounty/e6_v6_order_m21"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "S27 · 名册里的狂王 · 泽尔塔",
+        "hud_priority": "bounty",
+        "marker_hint": "高危人形悬赏（无面抄录者发布）",
+        "auto_advance_on_kill": true
+      }
+    },
+    {
+      "id": "v6:bounty/repositioned_bounty/e6_v6_after_m21",
+      "category": "bounty",
+      "chapter": "counterattack",
+      "act": "stage_4",
+      "title": "狂王落败 · 名册合页",
+      "subtitle": "S27 悬赏结算",
+      "summary": "唯有真正克制野心的人，才配在废墟之上点起灯火。领取高阶赏格。",
+      "narrative_lines": [
+        "无面抄录者将这一战记入新史档案。"
+      ],
+      "optional": true,
+      "encounter_group": "M21",
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:bounty/repositioned_bounty/e6_v4_m21"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/repositioned_bounty/e6_v4_m21"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "bridge",
+          "target": "milestone",
+          "count": 1,
+          "consume": null,
+          "bridge_key": "milestone",
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [
+        {
+          "dialogue_id": "SQ-S27-DONE",
+          "speaker_id": "svs:npc_faceless",
+          "trigger": "on_complete"
+        }
+      ],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "svs_quests_bridge 实时状态桥接（target=milestone）",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [
+          {
+            "item": "kubejs:spore_coin",
+            "count": 56,
+            "recipient": "personal"
+          },
+          {
+            "item": "minecraft:golden_carrot",
+            "count": 16,
+            "recipient": "personal"
+          }
+        ],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务完成记录与后续章节/场地解锁权限"
+        ],
+        "xp": 40,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_V6_AFTER_M21"
+        ],
+        "ftb_quest_ids": [
+          "000FEADE88228A00"
+        ],
+        "ftb_task_ids": [
+          "000CD20446B5396E"
+        ],
+        "migration_status": "migrated_main_to_bounty",
+        "legacy_deps": [
+          "v6:bounty/repositioned_bounty/e6_v4_m21"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "狂王落败 · 名册合页",
+        "hud_priority": "bounty",
+        "marker_hint": "S27 悬赏结算",
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/cycles/e6_b05",
+      "category": "bounty",
+      "chapter": "cycles",
+      "act": "reference",
+      "title": "地面竞技场",
+      "subtitle": "",
+      "summary": "为武技寻找独立试炼场。",
+      "narrative_lines": [
+        "为武技寻找独立试炼场。",
+        "到访地面斗兽场。",
+        "到访只记录场地；起战、冷却和重试按竞技场原生提示。",
+        "本次远征记录已归入星图，战果可用于下一次整备。"
+      ],
+      "optional": true,
+      "encounter_group": null,
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:main/stage_1/e6_v4_phase1"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:main/stage_1/e6_v4_phase1"
+        ],
+        "required_stages": [
+          "svs_stage2_arena"
+        ],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "structure",
+          "target": "pladailyboss:colosseum_arena",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "到达指定世界结构（structure）触发",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务进度记录"
+        ],
+        "xp": 25,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [
+        "v6:bounty/cycles/e6_b06",
+        "v6:bounty/cycles/e6_b07",
+        "v6:bounty/cycles/dual_pool_summon_tickets"
+      ],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_B05"
+        ],
+        "ftb_quest_ids": [
+          "0008FC2A18434C8D"
+        ],
+        "ftb_task_ids": [
+          "0000651B218D03AC"
+        ],
+        "migration_status": "direct",
+        "legacy_deps": [
+          "v6:main/stage_1/e6_v4_phase1"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "地面竞技场",
+        "hud_priority": "bounty",
+        "marker_hint": null,
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/cycles/e6_b06",
+      "category": "bounty",
+      "chapter": "cycles",
+      "act": "reference",
+      "title": "斗兽场首胜",
+      "subtitle": "",
+      "summary": "赢下一次完整的单体挑战。",
+      "narrative_lines": [
+        "赢下一次完整的单体挑战。",
+        "完成一次地面竞技场有效场次并获胜。",
+        "此胜利目标尚未开放；入场、启动祭坛与场外同种击杀均不算。",
+        "本次远征记录已归入星图，战果可用于下一次整备。"
+      ],
+      "optional": true,
+      "encounter_group": null,
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:bounty/cycles/e6_b05"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/cycles/e6_b05"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "pending_mechanic",
+        "blocker_reason": "底层事件/胜利判定尚待实装与验收：DailyBoss有效场次成功信号",
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "pending",
+          "target": "DailyBoss有效场次成功信号",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "待事件/胜利桥接实装；严格禁止以 Checkmark 手动跳过替代",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [
+          {
+            "item": "minecraft:diamond",
+            "count": 2,
+            "recipient": "personal"
+          }
+        ],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务进度记录"
+        ],
+        "xp": 60,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_B06"
+        ],
+        "ftb_quest_ids": [
+          "000E63670C6DEA52"
+        ],
+        "ftb_task_ids": [
+          "000309C624A1E3CB"
+        ],
+        "migration_status": "direct",
+        "legacy_deps": [
+          "v6:bounty/cycles/e6_b05"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "斗兽场首胜",
+        "hud_priority": "bounty",
+        "marker_hint": null,
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/cycles/e6_b07",
+      "category": "bounty",
+      "chapter": "cycles",
+      "act": "reference",
+      "title": "天空竞技场",
+      "subtitle": "",
+      "summary": "把群战训练纳入备战。",
+      "narrative_lines": [
+        "把群战训练纳入备战。",
+        "取得普通天空竞技场首次抵达进度。",
+        "本项记录到访，完整波次胜利另列；冰场可自行探索。",
+        "本次远征记录已归入星图，战果可用于下一次整备。"
+      ],
+      "optional": true,
+      "encounter_group": null,
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:bounty/cycles/e6_b05"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/cycles/e6_b05"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "advancement",
+          "target": "skyarena:common_arena",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "Minecraft / 模组原生进度触发（advancement）",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务进度记录"
+        ],
+        "xp": 25,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [
+        "v6:bounty/cycles/e6_b08"
+      ],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_B07"
+        ],
+        "ftb_quest_ids": [
+          "0000E5A3DFBA89D6"
+        ],
+        "ftb_task_ids": [
+          "00064FE5B428AB9F"
+        ],
+        "migration_status": "direct",
+        "legacy_deps": [
+          "v6:bounty/cycles/e6_b05"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "天空竞技场",
+        "hud_priority": "bounty",
+        "marker_hint": null,
+        "auto_advance_on_kill": true
+      }
+    },
+    {
+      "id": "v6:bounty/cycles/e6_b08",
+      "category": "bounty",
+      "chapter": "cycles",
+      "act": "reference",
+      "title": "天空终波",
+      "subtitle": "",
+      "summary": "用完整波次检验续战能力。",
+      "narrative_lines": [
+        "用完整波次检验续战能力。",
+        "完整赢下一次天空竞技场挑战。",
+        "此胜利目标尚未开放。任务所列钴锭为一次性补给，原生竞技场奖励另计。",
+        "本次远征记录已归入星图，战果可用于下一次整备。"
+      ],
+      "optional": true,
+      "encounter_group": null,
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:bounty/cycles/e6_b07"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/cycles/e6_b07"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "pending_mechanic",
+        "blocker_reason": "底层事件/胜利判定尚待实装与验收：SkyArena完整胜利与difficulty_level_1语义实测",
+        "never_gated_by_optional": false
+      },
+      "objectives": [
+        {
+          "type": "pending",
+          "target": "SkyArena完整胜利与difficulty_level_1语义实测",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": null
+        }
+      ],
+      "npc_dialogues": [],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "待事件/胜利桥接实装；严格禁止以 Checkmark 手动跳过替代",
+        "excluded_targets": [],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [
+          {
+            "item": "tconstruct:cobalt_ingot",
+            "count": 1,
+            "recipient": "personal"
+          }
+        ],
+        "choice_tables": [],
+        "team_rewards": [
+          "队伍共享任务进度记录"
+        ],
+        "xp": 50,
+        "gamestages": [],
+        "repeatability": "first_time_only"
+      },
+      "next_quests": [],
+      "ftb_v61_mapping": {
+        "ftb_keys": [
+          "E6_B08"
+        ],
+        "ftb_quest_ids": [
+          "0004F6FE09740895"
+        ],
+        "ftb_task_ids": [
+          "00010225A34BAAFA"
+        ],
+        "migration_status": "direct",
+        "legacy_deps": [
+          "v6:bounty/cycles/e6_b07"
+        ]
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "天空终波",
+        "hud_priority": "bounty",
+        "marker_hint": null,
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/cycles/dual_pool_summon_tickets",
+      "category": "bounty",
+      "chapter": "cycles",
+      "act": "reference",
+      "title": "悬赏双池 · 24h 首胜随机召唤券",
+      "subtitle": "日课池与悬赏池独立计时",
+      "summary": "混乱的旧封印石已彻底禁用；现通过【日课池】与【悬赏池】两池独立运作，每队每池每滚动 24 小时首胜各奖 1 张魂系随机召唤券。",
+      "narrative_lines": [
+        "两池互不挤压，用于开启 S20–S24 魂系回响残页的独立切磋。"
+      ],
+      "optional": true,
+      "encounter_group": null,
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:bounty/cycles/e6_b05"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:bounty/cycles/e6_b05"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "pending_mechanic",
+        "blocker_reason": "依赖 DailyBoss/SkyArena 完整场次成功信号实装（Q09 双池规则已定稿）",
+        "never_gated_by_optional": true
+      },
+      "objectives": [
+        {
+          "type": "pending",
+          "target": "svs:dual_pool_24h_first_win_ticket",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": "每队每池滚动24h首胜1券"
+        }
+      ],
+      "npc_dialogues": [
+        {
+          "dialogue_id": "BOUNTY-DUAL-POOL",
+          "speaker_id": "svs:npc_compass0",
+          "trigger": "on_accept"
+        }
+      ],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "日课池/悬赏池各自每队每滚动 24 小时首胜发放 1 张随机召唤券",
+        "excluded_targets": [
+          "slu 封印石（已禁用）"
+        ],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "随机魂系 Boss 召唤券 ×1 / 池 / 24h"
+        ],
+        "xp": 40,
+        "gamestages": [],
+        "repeatability": "repeatable_cooldown_24h"
+      },
+      "next_quests": [],
+      "ftb_v61_mapping": {
+        "ftb_keys": [],
+        "ftb_quest_ids": [],
+        "ftb_task_ids": [],
+        "migration_status": "new_v6_node",
+        "legacy_deps": []
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "双池随机召唤券 · 24h 首胜",
+        "hud_priority": "bounty",
+        "marker_hint": "日课池 / 悬赏池独立结算",
+        "auto_advance_on_kill": false
+      }
+    },
+    {
+      "id": "v6:bounty/cycles/spore_cleanup_repeat",
+      "category": "bounty",
+      "chapter": "cycles",
+      "act": "reference",
+      "title": "循环悬赏 · 削薄菌潮前线",
+      "subtitle": "日常真菌与 SLU 残魂回收",
+      "summary": "在据点围城间隙主动出击清剿 spore 真菌与回响敌对体，按精确致命击杀回收真菌残魂并缓解共生体压力。",
+      "narrative_lines": [
+        "精确致命击杀 SLU 敌对生物稳定掉落 1 枚真菌残魂；在共生体狩猎状态下击杀真菌享额外信赖与耐力回报。"
+      ],
+      "optional": true,
+      "encounter_group": null,
+      "boss_slot": null,
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:main/prologue/e6_a12"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:main/prologue/e6_a12"
+        ],
+        "required_stages": [
+          "svs_stage1_prologue"
+        ],
+        "dimension": "minecraft:overworld",
+        "availability": "wired",
+        "blocker_reason": null,
+        "never_gated_by_optional": true
+      },
+      "objectives": [
+        {
+          "type": "bridge",
+          "target": "spore_kills",
+          "count": 20,
+          "consume": null,
+          "bridge_key": "spore_kills",
+          "notes": "SvsDamageHelper.attackerOf 精确致命归因"
+        }
+      ],
+      "npc_dialogues": [
+        {
+          "dialogue_id": "BOUNTY-SPORE-CLEANUP",
+          "speaker_id": "svs:npc_hongtie",
+          "trigger": "on_accept"
+        }
+      ],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "玩家精确致命击杀 spore 实体；排除环境死亡与炮塔击杀",
+        "excluded_targets": [],
+        "team_shared": false,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [
+          {
+            "item": "kubejs:spore_coin",
+            "count": 12,
+            "recipient": "personal"
+          }
+        ],
+        "choice_tables": [],
+        "team_rewards": [
+          "野外击杀原生掉落与共生狩猎回报按场次即时生效"
+        ],
+        "xp": 30,
+        "gamestages": [],
+        "repeatability": "repeatable_unlimited_native"
+      },
+      "next_quests": [],
+      "ftb_v61_mapping": {
+        "ftb_keys": [],
+        "ftb_quest_ids": [],
+        "ftb_task_ids": [],
+        "migration_status": "new_v6_node",
+        "legacy_deps": []
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "循环悬赏 · 削薄菌潮",
+        "hud_priority": "bounty",
+        "marker_hint": "据点外围 / 感染设施",
+        "auto_advance_on_kill": true
+      }
+    },
+    {
+      "id": "v6:bounty/arenas/designated_arena_rematch",
+      "category": "bounty",
+      "chapter": "cycles",
+      "act": "reference",
+      "title": "指定场地 · 三王无限重战指南",
+      "subtitle": "科妮莉亚 / Melkor / 暗夜领主",
+      "summary": "船长科妮莉亚、Melkor 与暗夜领主均保持禁用自然生成；对应主线击杀任务开放或完成后，可随时回到主世界绑定磁石空手右击无限重复挑战。",
+      "narrative_lines": [
+        "输入 `/svs arena list` 查询主世界已绑定磁石坐标；重复挑战奖励以原模组 Boss 战利品为准。"
+      ],
+      "optional": true,
+      "encounter_group": null,
+      "boss_slot": "ARENA_REMATCH",
+      "boss_entity": null,
+      "prerequisites": [
+        "v6:main/stage_2/e6_v6_order_m08"
+      ],
+      "prerequisite_mode": "all",
+      "unlock_conditions": {
+        "required_quests": [
+          "v6:main/stage_2/e6_v6_order_m08"
+        ],
+        "required_stages": [],
+        "dimension": "minecraft:overworld",
+        "availability": "designated_arena",
+        "blocker_reason": null,
+        "never_gated_by_optional": true
+      },
+      "objectives": [
+        {
+          "type": "arena_challenge",
+          "target": "svs:arenas/cornelia|melkor|nightlord",
+          "count": 1,
+          "consume": null,
+          "bridge_key": null,
+          "notes": "主手空手右击绑定磁石，场地需 3x3 实心地面与 7 格净空，非和平模式"
+        }
+      ],
+      "npc_dialogues": [
+        {
+          "dialogue_id": "BOUNTY-ARENA-REMATCH",
+          "speaker_id": "svs:npc_compass0",
+          "trigger": "on_accept"
+        }
+      ],
+      "branch_options": [],
+      "completion_conditions": {
+        "attribution_rule": "svs_challenges.js 校验唯一尝试标签死亡后解锁场地占用；重复击杀享原模组掉落",
+        "excluded_targets": [
+          "场外同类实体或上一场残留通知不解锁当前场地"
+        ],
+        "team_shared": true,
+        "manual_skip_allowed": false
+      },
+      "rewards": {
+        "personal_items": [],
+        "choice_tables": [],
+        "team_rewards": [
+          "对应 Boss 原模组战利品无限重复获取通道"
+        ],
+        "xp": 0,
+        "gamestages": [],
+        "repeatability": "repeatable_unlimited_native"
+      },
+      "next_quests": [],
+      "ftb_v61_mapping": {
+        "ftb_keys": [],
+        "ftb_quest_ids": [],
+        "ftb_task_ids": [],
+        "migration_status": "new_v6_node",
+        "legacy_deps": []
+      },
+      "arc_quest_ir": {
+        "ir_version": "svs-arc-ir-1.0",
+        "track_hud_title": "指定场地 · 三王可重复挑战",
+        "hud_priority": "bounty",
+        "marker_hint": "/svs arena list",
+        "auto_advance_on_kill": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:bdlg_lb02",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "实体 303"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "实体 303"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§c啧……居然真让你从伪造信道里摸到了本体。也好——等边界那片空白爬过来，看看你拿什么挡住归零！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_lb02"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -53,3 +53,6 @@ Desktop.ini
 ~$*
 __pycache__/
 /.map-v2-work/
+
+# 美术对比副本目录（本地留存与 GPT Image 横向对比，不重复入库）
+/docs/content_v6/art/nano_banana_comparison/

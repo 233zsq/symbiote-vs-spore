@@ -89,7 +89,7 @@ function siegeVillageOf(player) {
     sz += v.z
   }
   const cx = sx / n, cz = sz / n
-  return { key: 'svs_siege_v_' + Math.floor(cx / SIEGE_GRID) + '_' + Math.floor(cz / SIEGE_GRID), cx: cx, cz: cz, n: n }
+  return { key: 'svs_siege_v_' + Math.floor(cx / SIEGE_GRID) + '_' + Math.floor(cz / SIEGE_GRID), cx: cx, cz: cz, n: n, villagers: list }
 }
 
 // ── 村庄状态存取（主世界 level persistentData）────────────────────────────
@@ -108,57 +108,149 @@ function siegeHud(player, text, color) {
   }
 }
 
+function siegePresent(server, cx, cz) {
+  const players = server.getPlayers()
+  const present = []
+  let p = null, dx = 0, dz = 0
+  for (let i = 0; i < players.size(); i++) {
+    p = players.get(i)
+    if (siegeDimensionId(p.level) !== 'minecraft:overworld') continue
+    dx = p.x - cx
+    dz = p.z - cz
+    if (dx * dx + dz * dz <= SIEGE_RADIUS * SIEGE_RADIUS) present.push(p)
+  }
+  return present
+}
+
+// 用水平距离选人。以 Y=0 为球心的 @a[distance=..128] 会漏掉高处的守村者。
+function siegeTitle(server, cx, cz, title, subtitle) {
+  const present = siegePresent(server, cx, cz)
+  let command = ''
+  for (let i = 0; i < present.length; i++) {
+    command = 'title ' + present[i].username
+    if (subtitle) server.runCommandSilent(command + ' subtitle ' + JSON.stringify({text: subtitle, color: 'gold'}))
+    server.runCommandSilent(command + ' title ' + JSON.stringify({text: title, color: 'red', bold: true}))
+  }
+}
+
 // ── 波次生成：村民质心为圆心的村外环带（规格书 B）──────────────────────────
 function siegeSpawnWave(server, cx, cz, worldDay, cycle, key) {
   const count = Math.min(8 + 2 * cycle, 20)
   const eliteOk = worldDay >= SIEGE_ELITE_FROM_DAY
-  let pool = null, id = null
-  const fx = Math.floor(cx), fz = Math.floor(cz)
+  const turn = 2 * Math.acos(-1) // 本包 Rhino 下 Math.PI 读取为 undefined
+  const start = Math.random() * turn
+  let pool = null, id = null, spawned = 0
+  let angle = 0, radius = 0, x = 0, z = 0, cmd = ''
   for (let i = 0; i < count; i++) {
     pool = (eliteOk && Math.random() < SIEGE_ELITE_RATIO) ? SIEGE_ELITE : SIEGE_BASIC
     id = pool[Math.floor(Math.random() * pool.length)]
-    server.runCommandSilent('execute positioned ' + fx + ' 0 ' + fz + ' run summon ' + id + ' ~ ~ ~ {Tags:["svs_siege_wave"]}')
+    // spreadplayers 的第一个距离是目标之间的最小间隔，不能用作环带内径。
+    // 每个扇区最多试 3 次。先查区块是否加载，选表面时给方块取整留出 1 格余量。
+    for (let attempt = 0; attempt < 3; attempt++) {
+      angle = start + (i + 0.6 * Math.random()) * turn / count
+      radius = SIEGE_WAVE_RING_MIN + 1 + Math.random() * (SIEGE_WAVE_RING_MAX - SIEGE_WAVE_RING_MIN - 2)
+      x = Math.floor(cx + Math.cos(angle) * radius) + 0.5
+      z = Math.floor(cz + Math.sin(angle) * radius) + 0.5
+      cmd = 'execute in minecraft:overworld positioned ' + x + ' 0 ' + z +
+        ' if loaded ~ ~ ~ positioned over motion_blocking_no_leaves' +
+        ' unless block ~ ~-1 ~ minecraft:water unless block ~ ~-1 ~ minecraft:lava' +
+        ' unless block ~ ~-1 ~ minecraft:air if block ~ ~ ~ minecraft:air if block ~ ~1 ~ minecraft:air' +
+        ' run summon ' + id + ' ~ ~ ~'
+      if (server.runCommandSilent(cmd) > 0) {
+        spawned++
+        break
+      }
+    }
   }
-  // 环带撒点：质心起 32~48 格（村外）地表；用 execute positioned 保证以村庄质心执行
-  server.runCommandSilent('execute positioned ' + fx + ' 0 ' + fz + ' run spreadplayers ~ ~ ' + SIEGE_WAVE_RING_MIN + ' ' + SIEGE_WAVE_RING_MAX + ' false @e[tag=svs_siege_wave]')
-  server.runCommandSilent('tag @e[tag=svs_siege_wave] remove svs_siege_wave')
-  // 广播以质心为圆心（村内 128 格全员）
-  server.runCommandSilent('execute positioned ' + fx + ' 0 ' + fz + ' run title @a[distance=..128] title {"text":"真菌围城！","color":"red","bold":true}')
-  server.runCommandSilent('execute positioned ' + fx + ' 0 ' + fz + ' run title @a[distance=..128] subtitle {"text":"第 ' + (cycle + 1) + ' 波 · 守住村庄","color":"gold"}')
-  console.info('[SVS-围城] ' + key + ' 触发第 ' + (cycle + 1) + ' 波围城：' + count + ' 只（世界第 ' + worldDay + ' 天，质心 ' + fx + ',' + fz + '）')
+  if (!spawned) return false
+  siegeTitle(server, cx, cz, '真菌围城！', '第 ' + (cycle + 1) + ' 波 · 守住村庄')
+  console.info('[SVS-围城] ' + key + ' 触发第 ' + (cycle + 1) + ' 波围城：' + spawned + '/' + count + ' 只（世界第 ' + worldDay + ' 天，质心 ' + Math.floor(cx) + ',' + Math.floor(cz) + '）')
+  return true
 }
 
 // ── 失守：文明扣分（质心区域）+ 在村者均摊罚款（规格书 B.3）────────────────
-function siegeApplyDefeat(server, cx, cz, worldDay, key) {
+function siegeApplyDefeat(server, cx, cz, cycle, key) {
   let dfMin = null, dfMax = null
   if (SIEGE_BaseScoreApi) {
     try {
       dfMin = new SIEGE_BlockPos(cx - SIEGE_DEF_RANGE, 0, cz - SIEGE_DEF_RANGE)
       dfMax = new SIEGE_BlockPos(cx + SIEGE_DEF_RANGE, 256, cz + SIEGE_DEF_RANGE)
-      SIEGE_BaseScoreApi.add(server.overworld(), dfMin, dfMax, SIEGE_DEF_SCORE, 'svs_siege_defeat_' + worldDay + '_' + key)
+      SIEGE_BaseScoreApi.add(server.overworld(), dfMin, dfMax, SIEGE_DEF_SCORE, 'svs_siege_defeat_c' + cycle + '_' + key)
     } catch (e) {
       console.warn('[SVS-围城] 失守文明扣分失败: ' + e)
     }
   }
   // 在场玩家 = 质心 128 格内、主世界
-  const players = server.getPlayers()
-  const present = []
-  let p2 = null, dx = 0, dz = 0
-  for (let i = 0; i < players.size(); i++) {
-    p2 = players.get(i)
-    if (siegeDimensionId(p2.level) !== 'minecraft:overworld') continue
-    dx = p2.x - cx
-    dz = p2.z - cz
-    if (dx * dx + dz * dz <= SIEGE_RADIUS * SIEGE_RADIUS) present.push(p2)
-  }
-  const share = Math.max(1, Math.floor(SIEGE_DEF_FINE_TOTAL / Math.max(1, present.length)))
+  const present = siegePresent(server, cx, cz)
+  let p2 = null, share = 0, paid = 0
   for (let i = 0; i < present.length; i++) {
     p2 = present[i]
-    server.runCommandSilent('clear ' + p2.username + ' kubejs:spore_coin ' + share)
-    p2.tell(Text.darkRed('【围城失守】村庄生灵涂炭…… -' + share + ' 真菌残魂（在场均摊）'))
+    share = Math.floor(SIEGE_DEF_FINE_TOTAL / present.length) + (i < SIEGE_DEF_FINE_TOTAL % present.length ? 1 : 0)
+    if (!share) continue
+    paid = server.runCommandSilent('clear ' + p2.username + ' kubejs:spore_coin ' + share)
+    p2.tell(Text.darkRed('【围城失守】村庄生灵涂炭…… -' + Math.max(0, paid) + ' 真菌残魂（在场均摊）'))
   }
-  server.runCommandSilent('execute positioned ' + Math.floor(cx) + ' 0 ' + Math.floor(cz) + ' run title @a[distance=..128] title {"text":"村庄失守……","color":"dark_red","bold":true}')
-  console.info('[SVS-围城] ' + key + ' 失守：文明 ' + SIEGE_DEF_SCORE + '，' + present.length + ' 人均摊 -' + share + ' 真菌残魂')
+  siegeTitle(server, cx, cz, '村庄失守……')
+  console.info('[SVS-围城] ' + key + ' 失守：文明 ' + SIEGE_DEF_SCORE + '，' + present.length + ' 人均摊，罚款上限 ' + SIEGE_DEF_FINE_TOTAL)
+}
+
+// 只记录开波时在场的村民。村民走动、区块卸载、玩家站在村庄边界都不算阵亡。
+function siegeMarkWave(pd, tag, village, clock, cycle) {
+  const ends = clock + SIEGE_ACTIVE_TICKS
+  tag.putLong('waveEnds', ends)
+  tag.putInt('centerX', Math.floor(village.cx))
+  tag.putInt('centerZ', Math.floor(village.cz))
+  tag.putInt('losses', 0)
+  pd.putLong('svs_siege_latest_end', ends)
+  let resident = null
+  for (let i = 0; i < village.n; i++) {
+    resident = village.villagers.get(i).getPersistentData()
+    resident.putString('svs_siege_home', village.key)
+    resident.putInt('svs_siege_wave_cycle', cycle)
+  }
+}
+
+EntityEvents.death(event => {
+  const mob = event.entity
+  if (!mob || String(mob.type) !== 'minecraft:villager') return
+  let resident = null, key = '', tag = null, pd = null, losses = 0, cycle = 0
+  try {
+    if (siegeDimensionId(mob.level) !== 'minecraft:overworld') return
+    resident = mob.getPersistentData()
+    key = String(resident.getString('svs_siege_home'))
+    if (!key) return
+    pd = siegeVillagePd(mob.level)
+    tag = pd.get(key)
+    if (!tag || tag.getLong('waveEnds') <= pd.getLong('svs_siege_clock') || tag.getInt('defeatDone')) return
+    cycle = tag.getInt('cycle')
+    if (cycle !== resident.getInt('svs_siege_wave_cycle')) return
+    resident.putString('svs_siege_home', '')
+    losses = tag.getInt('losses') + 1
+    tag.putInt('losses', losses)
+    if (losses * 2 <= tag.getInt('startVillagers')) return
+    tag.putInt('defeatDone', 1)
+    siegeApplyDefeat(event.server, tag.getInt('centerX'), tag.getInt('centerZ'), cycle, key)
+  } catch (e) { siegeWarnOnce('失守结算', e) }
+})
+
+// 仅在有进行中波次时查周围最多 5×5 个村庄键，不查区块、不加载实体。
+function siegeNearbyWave(player, pd, clock) {
+  if (pd.getLong('svs_siege_latest_end') <= clock || siegeDimensionId(player.level) !== 'minecraft:overworld') return null
+  const gx = Math.floor(player.x / SIEGE_GRID), gz = Math.floor(player.z / SIEGE_GRID)
+  let tag = null, best = null, dist = SIEGE_RADIUS * SIEGE_RADIUS, dx = 0, dz = 0
+  for (let x = gx - 2; x <= gx + 2; x++) {
+    for (let z = gz - 2; z <= gz + 2; z++) {
+      tag = pd.get('svs_siege_v_' + x + '_' + z)
+      if (!tag || tag.getLong('waveEnds') <= clock) continue
+      dx = player.x - tag.getInt('centerX')
+      dz = player.z - tag.getInt('centerZ')
+      if (dx * dx + dz * dz <= dist) {
+        dist = dx * dx + dz * dz
+        best = tag
+      }
+    }
+  }
+  return best
 }
 
 // ── 主循环（每秒）────────────────────────────────────────────────────────
@@ -167,8 +259,7 @@ let siegeTick = 0
 let siegePlayer = null
 let siegeNow = 0, siegeWorldDay = 1
 let siegeVillage = null, siegeKey = '', siegeTag = null
-let siegeRemaining = 0, siegeLast = 0, siegeCycle = 0, siegeDelta = 0
-let siegeWasIn = false
+let siegeRemaining = 0, siegeLast = 0, siegeCycle = 0, siegeGap = 0
 let siegeStartN = 0
 let siegeTraceP = null, siegeTraceV = null, siegeTraceTag = null   // TEMP-TRACE-VERIFY（验证轮读数后删）
 const siegeProcessedKeys = {}   // 每秒内已处理的村庄 key（多人同村只扣一次）
@@ -180,9 +271,7 @@ ServerEvents.tick(event => {
   if (!server) return
 
   try {
-    // 9-30 探针实证：dayTime 属性解析成 Function（NaN 根因）、gameTime=undefined、
-    // getGameTime() 不可用；可用读法是 getDayTime()。/time set 会拨动它（围城窗口内
-    // 拨时间会错位一次，自愈）
+    // 天数用于 HUD 和波次选怪。睡觉或 /time set 不应改变实际在村时长。
     siegeNow = server.overworld().getDayTime()
     siegeWorldDay = Math.floor(siegeNow / 24000) + 1
   } catch (e) {
@@ -195,6 +284,9 @@ ServerEvents.tick(event => {
 
   const players = server.getPlayers()
   const overworldPd = siegeVillagePd(server.overworld())
+  // 全村共用一个随存档保存的服务器时钟。旧档没有 lastPresence 时保留剩余值。
+  const clock = overworldPd.getLong('svs_siege_clock') + 20
+  overworldPd.putLong('svs_siege_clock', clock)
 
   // TEMP-TRACE-VERIFY（验证轮读数后删）：维度原始串 + 主玩家村庄 key + 共享剩余
   if (siegeTick % 200 === 0) {
@@ -235,31 +327,34 @@ ServerEvents.tick(event => {
 
       try {
         siegeRemaining = siegeTag.getLong('remaining')
-        siegeLast = siegeTag.getLong('lastTick')
+        siegeLast = siegeTag.getLong('lastPresence')
         siegeCycle = siegeTag.getInt('cycle')
 
-        // 回村回拨（规格书 A.4）：村庄空置过（lastTick 落后 gameTime 超 1 分钟）+ 剩余不足
-        // 5 分钟 → 拉回 5:00 并向村内广播预警。在村连续推进时每秒间隙恒为 20 tick，
-        // 必须用"大间隙"判定（旧条件 (now-last)>0 每秒恒真，倒计时被钉死在 5:00——10-06 修正）。
-        if (siegeLast >= 0 && siegeRemaining < SIEGE_WARN && siegeRemaining > 0 && (siegeNow - siegeLast) > 20 * 60) {
+        // 只统计两次在村采样之间实际缺席的秒数，回村这一秒不补扣。
+        siegeGap = siegeLast > 0 ? clock - siegeLast - 20 : 0
+        if (siegeRemaining < SIEGE_WARN && siegeRemaining > 0 && siegeGap > 20 * 60) {
           siegeRemaining = SIEGE_WARN
-          server.runCommandSilent('execute positioned ' + Math.floor(siegeVillage.cx) + ' 0 ' + Math.floor(siegeVillage.cz) + ' run title @a[distance=..128] title {"text":"围城迫近……村庄外的孢子正在聚集","color":"red"}')
-          console.info('[SVS-围城] ' + siegeKey + ' 回村回拨：剩余拉回 5:00（村庄空置 ' + (siegeNow - siegeLast) + ' tick）')
+          siegeTitle(server, siegeVillage.cx, siegeVillage.cz, '围城迫近……村庄外的孢子正在聚集')
+          console.info('[SVS-围城] ' + siegeKey + ' 回村回拨：剩余拉回 5:00（村庄空置 ' + siegeGap + ' tick）')
+        } else if (siegeLast > 0 && siegeGap === 0) {
+          siegeRemaining -= 20
         }
-
-        // 推进（规格书 A.3）：本 tick 该 key 未处理 → remaining -= (now - last)
-        siegeDelta = siegeLast < 0 ? 20 : Math.max(0, Math.min(20 * 40, siegeNow - siegeLast))   // 首次=20；反向拨（/time set 回拨）不动；异常大跳（>40 秒）封顶
-        siegeRemaining -= siegeDelta
+        siegeTag.putLong('lastPresence', clock)
         siegeTag.putLong('lastTick', siegeNow)
 
         if (siegeRemaining <= 0) {
           // ── 开波 ──
-          siegeSpawnWave(server, siegeVillage.cx, siegeVillage.cz, siegeWorldDay, siegeCycle, siegeKey)
-          siegeTag.putInt('cycle', siegeCycle + 1)
-          siegeTag.putLong('activeUntil', siegeNow + SIEGE_ACTIVE_TICKS)
-          siegeTag.putInt('startVillagers', siegeVillage.n)
-          siegeTag.putInt('defeatDone', 0)
-          siegeRemaining = SIEGE_PERIOD
+          if (siegeSpawnWave(server, siegeVillage.cx, siegeVillage.cz, siegeWorldDay, siegeCycle, siegeKey)) {
+            siegeTag.putInt('cycle', siegeCycle + 1)
+            siegeTag.putLong('activeUntil', siegeNow + SIEGE_ACTIVE_TICKS)
+            siegeTag.putInt('startVillagers', siegeVillage.n)
+            siegeTag.putInt('defeatDone', 0)
+            siegeRemaining = SIEGE_PERIOD
+            siegeTag.putLong('remaining', siegeRemaining)
+            siegeMarkWave(overworldPd, siegeTag, siegeVillage, clock, siegeCycle + 1)
+          } else {
+            siegeRemaining = 200 // 未找到可用地表，10 秒后再试，不消耗本波。
+          }
         }
         siegeTag.putLong('remaining', siegeRemaining)
       } catch (e) {
@@ -267,17 +362,17 @@ ServerEvents.tick(event => {
       }
     }
 
-    // ── 失守判定（随村庄；每玩家检查一次该村的 defeatDone/activeUntil）──
+    // 兼容升级时尚未结束的旧波次。新波次只依据本波村民死亡事件。
     if (siegeVillage) {
       siegeTag = overworldPd.get(siegeKey)
       if (siegeTag) {
         try {
-          if (siegeTag.getLong('activeUntil') > siegeNow && siegeTag.getInt('defeatDone') === 0) {
+          if (!siegeTag.getLong('waveEnds') && siegeTag.getLong('activeUntil') > siegeNow && siegeTag.getInt('defeatDone') === 0) {
             siegeStartN = siegeTag.getInt('startVillagers')
             // 村民数以判定时刻该村 128 格实数为准（用当前玩家的扫描结果）
             if (siegeStartN > 0 && siegeVillage.n * 2 < siegeStartN) {
               siegeTag.putInt('defeatDone', 1)
-              siegeApplyDefeat(server, siegeVillage.cx, siegeVillage.cz, siegeWorldDay, siegeKey)
+              siegeApplyDefeat(server, Math.floor(siegeVillage.cx), Math.floor(siegeVillage.cz), siegeTag.getInt('cycle'), siegeKey)
             }
           }
         } catch (e) { siegeWarnOnce('失守判定（' + siegeKey + '）', e) }
@@ -286,14 +381,17 @@ ServerEvents.tick(event => {
 
     // ── HUD（共享值）─────────────────────────────────────────────────────
     try {
-      if (siegeVillage) {
+      siegeTag = siegeNearbyWave(siegePlayer, overworldPd, clock)
+      if (siegeTag) {
+        if (siegeTag.getInt('defeatDone')) siegeHud(siegePlayer, '村庄失守……', 0xAA0000)
+        else siegeHud(siegePlayer, '真菌围城中！', 0xFF5555)
+      } else if (siegeVillage) {
         siegeTag = overworldPd.get(siegeKey)
         if (siegeTag) {
           siegeRemaining = siegeTag.getLong('remaining')
-          if (siegeTag.getLong('activeUntil') > siegeNow && siegeTag.getInt('defeatDone') === 1) {
-            siegeHud(siegePlayer, '村庄失守……', 0xAA0000)
-          } else if (siegeTag.getLong('activeUntil') > siegeNow) {
-            siegeHud(siegePlayer, '真菌围城中！', 0xFF5555)
+          if (!siegeTag.getLong('waveEnds') && siegeTag.getLong('activeUntil') > siegeNow) {
+            if (siegeTag.getInt('defeatDone')) siegeHud(siegePlayer, '村庄失守……', 0xAA0000)
+            else siegeHud(siegePlayer, '真菌围城中！', 0xFF5555)
           } else {
             siegeHud(siegePlayer, '第 ' + siegeWorldDay + ' 天 · 距围城 ' + siegeFmt(siegeRemaining), siegeRemaining <= SIEGE_WARN ? 0xFF5555 : 0xFFFFFF)
           }

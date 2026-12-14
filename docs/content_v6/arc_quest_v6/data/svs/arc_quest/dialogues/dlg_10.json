@@ -1,0 +1,140 @@
+{
+  "id": "svs:dlg_10",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "dlg_10_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_10_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b[零号罗盘] 滴——冰海沉船航志解析完毕：该舰队向四个方向连续航行一百四十日，每次都在浓雾尽头撞回同一座冰峡。结论：当前大陆确认为【归档挂起态 · 折叠残界】。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_10_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_10_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_10_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（沈默手中油灯的火苗剧烈晃动了一下）§r 折叠残界……难怪。他们不是在等我们去打，他们是被困在了早该翻篇的旧页里。而真菌，就是书页受潮后长出来的霉斑。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_10_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_10_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_10_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5[异物] 终于猜到一半了。可这还不是最怪的——一块早就该烂透归零的废界，到底是什么东西像钉子一样把它硬生生卡到了今天？§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg10_why",
+          "text": {
+            "mode": "literal",
+            "value": "“如果整片世界都在发霉，我们守住火种还有什么意义？”"
+          },
+          "nextNodeId": "dlg_10_r1"
+        },
+        {
+          "choiceId": "dlg10_rewrite",
+          "text": {
+            "mode": "literal",
+            "value": "“既然旧页早就过期了，那就把赖着不走的旧神全清干净，换我们写新页。”"
+          },
+          "nextNodeId": "dlg_10_r2"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_10_r1",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "因为只要这盏火还亮着，村里人的明天就还连着今天。顺便，村外路碑旁刚刚站了个戴白面具的怪人，他说他在等你。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg10_r1_end",
+          "text": {
+            "mode": "literal",
+            "value": "前往外围路碑见无面抄录者"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_10"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_10_r2",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "好一股不认命的狠劲。去村外见见那位新来的【无面抄录者】吧——还有，小心林子里刚刚盯上你的猎人。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg10_r2_end",
+          "text": {
+            "mode": "literal",
+            "value": "迎向阶段 Ⅲ"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_10"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

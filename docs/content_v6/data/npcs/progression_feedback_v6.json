@@ -1,0 +1,53 @@
+{
+  "schema_version": "v6-1.0",
+  "milestones": [
+    {
+      "milestone_index": 1,
+      "name": "名册之外",
+      "trigger_quest": "v6:main/prologue/e6_a12",
+      "what_player_sees": "点亮火种、开张匠魂炉、完成陨石共生并获取【测绘敕牌】唤醒零号罗盘。",
+      "npc_shift": "沈默改称“立旗人”，异物开启意识吐槽与四阶提示，四大专精向你敞开。",
+      "combat_feel_jump": "解锁 EF 战斗姿态/闪避/格挡与共生Ⅰ阶属性加成（穿甲+2、对真菌×1.1）。"
+    },
+    {
+      "milestone_index": 2,
+      "name": "现实锚点",
+      "trigger_quest": "v6:main/stage_1/e6_v4_phase1",
+      "what_player_sees": "村口亮起第一座自动炮塔射界，三头跨万年荒野巨兽标本完成比对。",
+      "npc_shift": "红铁开始把异域甲片焊入防线；零号罗盘揭出第一层年代冲突异常。",
+      "combat_feel_jump": "炮塔分担围城压力；锻造师开启合金与 T1 武库路线，共生可迈向Ⅱ阶整合（穿甲+4）。"
+    },
+    {
+      "milestone_index": 3,
+      "name": "折纸世界",
+      "trigger_quest": "v6:main/stage_2/e6_v4_phase2",
+      "what_player_sees": "M04–M07 四座孤岛并行破局，冰海航志最终揭破“折叠残界”真相；神秘旅人无面抄录者悄然现身据点路碑旁！",
+      "npc_shift": "沈默的七场大雪记忆终于拼合；无面抄录者带来第三残页与白色目光预警。",
+      "combat_feel_jump": "工坊进入工匠砧与 3 级军工核心/研究台抉择；T1 精锐名器与技能树大幅成型。"
+    },
+    {
+      "milestone_index": 4,
+      "name": "白瞳初审",
+      "trigger_quest": "v6:main/stage_3/e6_v4_phase3",
+      "what_player_sees": "掌控可控劫火武装，击溃拒归三王与咒翼灵骸，在无云白雷下通过 Herobrine 初审。",
+      "npc_shift": "沈默称呼“执灯人”；无面抄录者正式将你记入新史；T0 武库全面放开。",
+      "combat_feel_jump": "劫火与王权技法入库，共生可迈向主导（穿甲+10、韧性+6、真菌×1.5/减伤30%）。"
+    },
+    {
+      "milestone_index": 5,
+      "name": "归档撤销",
+      "trigger_quest": "v6:main/finale/e6_lb_notch_after",
+      "what_player_sees": "反杀红字 303 夺回火控、打散 Null 空白保住战场、焚毁母巢并在重生第一块草地上赢下造界者裁决。",
+      "npc_shift": "Notch 收起创世之镐并首次揭露“界外大圣残躯卡住终末之轮”的惊天秘密。",
+      "combat_feel_jump": "全面集结四专精增援回流与终极武装，踏向世界尽头最终试炼。"
+    },
+    {
+      "milestone_index": 6,
+      "name": "新纪元之主",
+      "trigger_quest": "v6:main/finale/e6_v4_crown",
+      "what_player_sees": "跨过两阶段大圣残躯终战，金光散入天地；北边石板路首次稳定通向同一座城。",
+      "npc_shift": "沈默告别守灵时代、红铁预留新纪元炮塔订单、异物以平等“搭档”身份共鸣。",
+      "combat_feel_jump": "保留全部自由探索（24 席独立断层、三指定场地重战、武库毕业、龙骑遨游）。"
+    }
+  ]
+}

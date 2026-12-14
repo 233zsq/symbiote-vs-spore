@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "07b08d2c45279622e627ee83a8e5a5c130c50a316c7261fcb4f0b30a0adb1ef3"
+hash = "2140ecde26e5638876df22de048babdf36469ab80ad7e5641c812afd9c0649b8"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
@@ -3745,6 +3745,26 @@ file = "config/openloader/data/svs/data/spore/capabilities/weapons/scythe.json"
 hash = "32083d35d92008f6d24112a7602182d497155a19d3d959df037fdfdc21658163"
 
 [[files]]
+file = "config/openloader/data/svs/data/svs/structures/arenas/cornelia.nbt"
+hash = "33dff77e5bee198d5f8aaab573595d9955911bcca6d2c94d0c2aea0ae0c0de36"
+
+[[files]]
+file = "config/openloader/data/svs/data/svs/structures/arenas/duneshockler.nbt"
+hash = "edb5b871fc0019e6fd8f58be163fe9c57baa1cebd65704a1f2af4f79a4e58b78"
+
+[[files]]
+file = "config/openloader/data/svs/data/svs/structures/arenas/melkor.nbt"
+hash = "ea9dbcbe25b291e3ce384e03884df0cfed4ff1dabe7424c8cfa3d95a30b08d43"
+
+[[files]]
+file = "config/openloader/data/svs/data/svs/structures/arenas/nightlord.nbt"
+hash = "c8bedfa9211adbabe710a32a0cce14ddf43854a22f099a8e3b0ad187b7c997ab"
+
+[[files]]
+file = "config/openloader/data/svs/data/svs/structures/arenas/rhyza.nbt"
+hash = "f2548d224072070c0bf3ac9f47c4ed686bedd1d0731b91794521965ee18a14e0"
+
+[[files]]
 file = "config/openloader/data/svs/pack.mcmeta"
 hash = "8f25abd09f4a7f629bcace759b0ae5840a578a4f021391027e37fcdebc02bd00"
 
@@ -7030,11 +7050,15 @@ hash = "330e2d0c45097fd13e43889c1dc565a48f43744ef172b7313ec6991026e0cf82"
 
 [[files]]
 file = "kubejs/server_scripts/siege.js"
-hash = "0cd37e3c77a14cb91e736af994012c1c1b5c88f698919d203f2888be5b093cc5"
+hash = "73c52330bd03a822353085294680fc0176ea3d2f277d1a02cc6d3dfbfe409587"
 
 [[files]]
 file = "kubejs/server_scripts/spore_coin.js"
 hash = "2a8104811aba7d4e2935dcf015dfbbce10936f643ecbdf44ce4b92b97eff63de"
+
+[[files]]
+file = "kubejs/server_scripts/svs_challenges.js"
+hash = "8a4db78737f54283adfd8ef3c1145228bb0312315461b04b9a541bc261041439"
 
 [[files]]
 file = "kubejs/server_scripts/svs_collect_tags.js"
@@ -7398,7 +7422,7 @@ hash = "89bb01aa19cde04d09f8f97044499b414a20d3c30654a67de936a372dbbc9784"
 
 [[files]]
 file = "kubejs/server_scripts/svs_quests_bridge.js"
-hash = "f5fd8f621da800ca2c347612989dfdd129a100117f2e6cca34df4b41bc96f5ef"
+hash = "780b95e3fb8bd5787bca4f3657762edd5b8626c9407595a2cd42f2f43c15e44a"
 
 [[files]]
 file = "kubejs/server_scripts/svs_quests_v2_bindings.js"

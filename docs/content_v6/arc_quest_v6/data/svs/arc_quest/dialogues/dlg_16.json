@@ -1,0 +1,123 @@
+{
+  "id": "svs:dlg_16",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_16_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_16_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b[零号罗盘] 测绘记录更新——湮灭构造体已停机……重火力控制信道正在移交……§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_16_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_16_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_16_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§4ERR:// 权限覆写 // 权限覆写 // 拦截源：ENTITY_303 //§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_16_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_16_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_16_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§c[实体 303] 干得漂亮，未登记的小虫子。把十几个时代的武器库叠在同一张桌子上，简直是天赐的宝藏。顺便一提，这套火控的第一个试射校准坐标……好像正好落在一个点着火种的小破村子里？§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_16_2_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_16_3"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_16_3",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5[异物] 别被他的假讯息和红字唬住！本体就藏在这条终端信道的另一端——撕碎他，把发射权抢回来！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg16_trace",
+          "text": {
+            "mode": "literal",
+            "value": "“（对零号罗盘）别管干扰，反向锁死红字信道的源头！”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_16"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg16_taunt",
+          "text": {
+            "mode": "literal",
+            "value": "“（冷笑）省得我满世界找你。信道别关，我这就过去拆了你。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_303_taunt"
+            },
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_16"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

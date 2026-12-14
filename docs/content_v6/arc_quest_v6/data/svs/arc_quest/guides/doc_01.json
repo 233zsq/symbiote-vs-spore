@@ -1,0 +1,27 @@
+{
+  "id": "svs:doc_01",
+  "category": "arc_quest:quest",
+  "title": {
+    "mode": "literal",
+    "value": "DOC-01 · 第一残页 · 断层兽迹手记"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "署名：早期据点采猎队 · 残损羊皮纸"
+  },
+  "sortOrder": 1,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": true,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "【采猎记录 · 第 19 日】\n我们在村外不足半日脚程的地方，采到了三种绝不该出现在同一片地层上的骨片。\n\n锐爪兽的齿痕属于洪荒古林；岩壳巨兽背甲里嵌着早已绝迹的深海贝壳化石；而沙行雷虫体内的晶砂，据老匠人说，只在干涸了三万年的古沙海里见过。\n\n更怪的是头顶盘旋的那几头古龙。上个月菌潮淹过西边林场，野狼、麋鹿甚至铁皮傀儡都没能幸免——可那头噬焰龙从菌毯上空掠过，连半点孢子灰都没沾上翅膀。\n\n它们仿佛不是活在这片发霉的土地上，只是借用了这里的天空。"
+      }
+    }
+  ]
+}

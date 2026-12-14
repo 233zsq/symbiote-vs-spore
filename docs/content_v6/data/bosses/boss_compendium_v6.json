@@ -1,0 +1,3912 @@
+{
+  "schema_version": "v6-1.0",
+  "count": 60,
+  "bosses": [
+    {
+      "boss_id": "svs:boss/m01",
+      "slot": "M01",
+      "role": "main",
+      "name_zh": "锐爪兽",
+      "entity_id": "monsterexpansion:rhyza",
+      "mod_namespace": "monsterexpansion",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M01",
+      "v6_quest_id": "v6:main/stage_1/e6_v4_m01",
+      "victory_criterion": "FTB KillTask：monsterexpansion:rhyza ×1",
+      "acquisition_and_entry": {
+        "mode": "designated_arena_with_native_fallback",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "monsterexpansion:rhyza_structure"
+        ],
+        "biomes": "主世界指定林线商路磁石场地 svs:arenas/rhyza；末地原生栖地 monsterexpansion:rhyza_placement 保留",
+        "summon_materials": "主世界指定场地：开放 E6_V4_M01 后 /svs arena list 主手空手右击绑定磁石；末地原生栖地亦保留",
+        "repeatable": true,
+        "locator_method": "/svs arena list 查询主世界指定磁石场地（同时保留原生途径）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 500.0,
+          "armor": 5.0,
+          "attack": 10.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "高机动高频扑击与追击，适合作为 EF 闪避与短连段教学首猎（适用性仍待 E2 实机确认）。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "monsterexpansion:rhyza_claw",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "解锁收集家、锻造师、共生使三大专精起步指引；掉落爪材用于初阶猎装。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "arena_mechanics": "kubejs/server_scripts/svs_challenges.js & tools/build_svs_arenas.py",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m02",
+      "slot": "M02",
+      "role": "main",
+      "name_zh": "岩壳巨兽",
+      "entity_id": "monsterexpansion:rakoth",
+      "mod_namespace": "monsterexpansion",
+      "excluded_entities": [
+        "monsterexpansion:rakoth 附属部位实体"
+      ],
+      "ftb_v61_quest_key": "E6_V4_M02",
+      "v6_quest_id": "v6:main/stage_1/e6_v4_m02",
+      "victory_criterion": "FTB KillTask：monsterexpansion:rakoth ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "monsterexpansion:rakoth_structure"
+        ],
+        "biomes": "主世界沙漠、恶地、风蚀恶地或疏林恶地（monsterexpansion:rakoth_placement）",
+        "summon_materials": "自然结构遭遇（无需额外召唤材料）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 750.0,
+          "armor": 5.0,
+          "attack": 15.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "披覆古老沉积岩甲的重型荒野霸主，正面对撞极易吃亏，需绕侧输出。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "monsterexpansion:rakoth_carapace",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "推动据点【一级驱动核心、基础箭塔、计数器、回收手套】初次部署。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m03",
+      "slot": "M03",
+      "role": "main",
+      "name_zh": "沙行雷虫",
+      "entity_id": "jerotesvillage:duneshockler",
+      "mod_namespace": "jerotesvillage",
+      "excluded_entities": [
+        "jerotesvillage:duneshockler_part"
+      ],
+      "ftb_v61_quest_key": "E6_V4_M03",
+      "v6_quest_id": "v6:main/stage_1/e6_v4_m03",
+      "victory_criterion": "FTB KillTask：jerotesvillage:duneshockler ×1",
+      "acquisition_and_entry": {
+        "mode": "designated_arena_with_native_fallback",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "待核实"
+        ],
+        "biomes": "主世界 #forge:is_desert 指定荒漠雷场 svs:arenas/duneshockler（5×5 实心地面 + 8 格净空）",
+        "summon_materials": "主世界指定场地：开放 E6_V4_M03 后主手空手右击绑定磁石（可重战）；备选原生方案为坚冰之炬选择沙行雷虫 + 3 朵粉红仙人掌花",
+        "repeatable": true,
+        "locator_method": "/svs arena list 查询主世界指定磁石场地（同时保留原生途径）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 290.0,
+          "armor": 16.0,
+          "attack": 28.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "荒漠雷电巨虫（碰撞箱 4×8），避免狭小地形作战。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "minecraft:lapis_lazuli",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "推进炮塔弹药/维修循环与匠魂进阶；解锁狩龙人、独立断层与日课线索。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "arena_mechanics": "kubejs/server_scripts/svs_challenges.js & tools/build_svs_arenas.py",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/ecology_1",
+      "slot": "ECOLOGY-1",
+      "role": "ecology",
+      "name_zh": "蓑鲉龙",
+      "entity_id": "saintsdragons:volitans",
+      "mod_namespace": "saintsdragons",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": null,
+      "v6_quest_id": "v6:main/stage1/saints_dragon_ecology",
+      "victory_criterion": "待接入任务后定型",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "saintsdragons:draconian_nucleus"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 160.0,
+          "armor": 6.0,
+          "attack": 0.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "待实机看样补充",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials",
+        "verified_drops"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/ecology_2",
+      "slot": "ECOLOGY-2",
+      "role": "ecology",
+      "name_zh": "噬焰龙",
+      "entity_id": "saintsdragons:ignivorus",
+      "mod_namespace": "saintsdragons",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_H11",
+      "v6_quest_id": "v6:side/dragon/e6_h11",
+      "victory_criterion": "FTB KillTask：saintsdragons:ignivorus ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "saintsdragons:ignivorus_roost"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 450.0,
+          "armor": 4.0,
+          "attack": 50.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "请寻找独立敌对目标；当前检测无法区分野生与已驯服个体，注意保护自己的战争伙伴。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials",
+        "verified_drops"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m04",
+      "slot": "M04",
+      "role": "main",
+      "name_zh": "镇山大王",
+      "entity_id": "jerotesvillage:tyrant_of_the_mountain_realm",
+      "mod_namespace": "jerotesvillage",
+      "excluded_entities": [
+        "jerotesvillage:boss_show_entity"
+      ],
+      "ftb_v61_quest_key": "E6_V4_M04",
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m04",
+      "victory_criterion": "FTB KillTask：jerotesvillage:tyrant_of_the_mountain_realm ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "jerotesvillage:the_mountain_realm_kirmess"
+        ],
+        "biomes": "待核实（山地/山岭集市结构）",
+        "summon_materials": "结构遭遇（jerotesvillage:the_mountain_realm_kirmess，待核实内部触发块）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 360.0,
+          "armor": 4.0,
+          "attack": 12.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "力量型重武器山岭军阀，忌连按贪刀耗空耐力。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "jerotesvillage:tyrant_of_the_mountain_realm_helmet_plume",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "打通陆路矿区，开启 T1 精锐武库与匠魂高阶材料。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m05",
+      "slot": "M05",
+      "role": "main",
+      "name_zh": "蛇龙执战者",
+      "entity_id": "jerotesvillage:serpon_combat_executer",
+      "mod_namespace": "jerotesvillage",
+      "excluded_entities": [
+        "jerotesvillage:boss_show_entity"
+      ],
+      "ftb_v61_quest_key": "E6_V4_M05",
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m05",
+      "victory_criterion": "FTB KillTask：jerotesvillage:serpon_combat_executer ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "jerotesvillage:serpon_watchtower"
+        ],
+        "biomes": "待核实（蛇龙训练场/瞭望塔）",
+        "summon_materials": "结构遭遇（具体召唤物如有待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 270.0,
+          "armor": 5.0,
+          "attack": 8.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "高速武技立回战，与 M04 形成节奏反差。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "jerotesvillage:serpon_credential",
+            "name": "蛇龙凭证",
+            "tier": "T1",
+            "kind": "curio",
+            "source": "questbook_v6_rankings.json (jerotesvillage:entities/serpon_combat_executer)"
+          }
+        ],
+        "downstream_usage": "击溃古族封锁线，奖精锐技法选择书（v6_veteran）。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m06",
+      "slot": "M06",
+      "role": "main",
+      "name_zh": "云筑魔像",
+      "entity_id": "legendary_monsters:cloud_golem",
+      "mod_namespace": "legendary_monsters",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M06",
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m06",
+      "victory_criterion": "FTB KillTask：legendary_monsters:cloud_golem ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "legendary_monsters:cloudy_temple"
+        ],
+        "biomes": "待核实（legendary_monsters:cloudy_temple，密度默认淡化）",
+        "summon_materials": "结构内唤醒（具体激活物品待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 350.0,
+          "armor": 10.0,
+          "attack": 0.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "巨型工程构造体，范围重砸与能量倾泻（严禁臆测飞行阶段）。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "legendary_monsters:atmospheric_boots",
+            "name": "大气之靴",
+            "tier": "T1",
+            "kind": "armor",
+            "source": "questbook_v6_rankings.json (legendary_monsters:entities/cloud_golem)"
+          }
+        ],
+        "downstream_usage": "拆解动力框架，拨付 3 级驱动核心并面临“升级防线 vs 先建研究台”战略抉择。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m07",
+      "slot": "M07",
+      "role": "main",
+      "name_zh": "无名守卫者",
+      "entity_id": "eeeabsmobs:nameless_guardian",
+      "mod_namespace": "eeeabsmobs",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M07",
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m07",
+      "victory_criterion": "FTB KillTask：eeeabsmobs:nameless_guardian ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "待核实"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "结构遭遇（具体召唤/唤醒材料待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 350.0,
+          "armor": 10.0,
+          "attack": 15.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "厚重类魂立回重卫，讲究格挡与闪避节奏。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "eeeabsmobs:guardian_axe",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "回收古迹武装与守军军备，推进中层真菌设施调查。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "structure_ids",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m08",
+      "slot": "M08",
+      "role": "main",
+      "name_zh": "船长科妮莉亚亡灵",
+      "entity_id": "aquamirae:captain_cornelia",
+      "mod_namespace": "aquamirae",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M08",
+      "v6_quest_id": "v6:main/stage_2/e6_v4_m08",
+      "victory_criterion": "FTB KillTask：aquamirae:captain_cornelia ×1",
+      "acquisition_and_entry": {
+        "mode": "designated_arena_repeatable",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "svs:arenas/cornelia (指定挑战场地)"
+        ],
+        "biomes": "自然生成已禁用（#aquamirae:ice_maze=[]）；限定主世界指定场地 svs:arenas/cornelia",
+        "summon_materials": "无消耗召唤材料：开放 E6_V4_M08 后，主手空手右击绑定磁石触发（非和平、3×3 实心地面+7格净空）",
+        "repeatable": true,
+        "locator_method": "/svs arena list 查询主世界绑定磁石坐标（自然生成禁用）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": "待核实",
+          "armor": "待核实",
+          "attack": "待核实",
+          "basis": "本地采样表暂无该实体静态数值"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未记录强制二阶段切实体（具体血量阶段技能待实机确认）",
+        "combat_traits": "【阶段Ⅱ真相转折】冰海亡灵舰长；本包禁用 aquamirae 自然生成，通过主世界指定磁石场地挑战，可重复挑战。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "aquamirae:salvager_helmet",
+            "name": "潜水头盔",
+            "tier": "T1",
+            "kind": "armor",
+            "source": "questbook_v6_rankings.json (aquamirae:entities/captain_cornelia)"
+          }
+        ],
+        "downstream_usage": "夺回航志揭破“折叠残界”真相，正式开启阶段Ⅲ与【无面抄录者】据点现身。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "historical_static_stats"
+      ],
+      "field_evidence": {
+        "arena_mechanics": "kubejs/server_scripts/svs_challenges.js & tools/build_svs_arenas.py",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m09",
+      "slot": "M09",
+      "role": "main",
+      "name_zh": "赤色猎手·布莱德",
+      "entity_id": "nightfall_invade:scarlet_hunter",
+      "mod_namespace": "nightfall_invade",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M09",
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m09",
+      "victory_criterion": "FTB KillTask：nightfall_invade:scarlet_hunter ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "nightfall_invade:gate_of_disaster"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "结构/挑战入口（具体召唤材料待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 350.0,
+          "armor": 10.0,
+          "attack": 1.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "人形快节奏对决（具体阶段切换待实机确认）",
+        "combat_traits": "高规格 Epic Fight 人形拼刀战，节奏紧凑。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "nightfall_invade:disaster_fragment_red",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "正式引出“名册外异物”的身份冲突，并行开放余烬断层（M10–M12）与拒归断层（M14–M16）。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m10",
+      "slot": "M10",
+      "role": "main",
+      "name_zh": "下界骑士·赫尔瓦",
+      "entity_id": "block_factorys_bosses:underworld_knight",
+      "mod_namespace": "block_factorys_bosses",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M10",
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m10",
+      "victory_criterion": "FTB KillTask：block_factorys_bosses:underworld_knight ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld / nether_fault",
+        "structure_ids": [
+          "block_factorys_bosses:underworld_arena"
+        ],
+        "biomes": "待核实（block_factorys_bosses:underworld_arena）",
+        "summon_materials": "结构遭遇（具体激活物品待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 250.0,
+          "armor": 0.0,
+          "attack": 15.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "焦土边境重甲炽焰骑士。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "block_factorys_bosses:knight_sword",
+            "name": "赫尔瓦的剑",
+            "tier": "T1",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (block_factorys_bosses:entities/underworld_knight)"
+          }
+        ],
+        "downstream_usage": "撬开余烬断层第一道门栓，备齐防火整备。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m11",
+      "slot": "M11",
+      "role": "main",
+      "name_zh": "炼狱飞龙·阿什洛德",
+      "entity_id": "block_factorys_bosses:infernal_dragon",
+      "mod_namespace": "block_factorys_bosses",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M11",
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m11",
+      "victory_criterion": "FTB KillTask：block_factorys_bosses:infernal_dragon ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld / nether_fault",
+        "structure_ids": [
+          "block_factorys_bosses:dragon_tower"
+        ],
+        "biomes": "待核实（block_factorys_bosses:dragon_tower）",
+        "summon_materials": "结构遭遇（具体激活物品待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 250.0,
+          "armor": 15.0,
+          "attack": 14.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "空地切换（具体血量阶段待实机确认）",
+        "combat_traits": "大型空地烈焰巨龙，可利用远程打飞行目标 ×2 规则压制。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "block_factorys_bosses:dragon_bone",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "夺火前哨核心战备来源。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m12",
+      "slot": "M12",
+      "role": "main",
+      "name_zh": "提洛斯回响·原初受火者",
+      "entity_id": "irons_spellbooks:fire_boss",
+      "mod_namespace": "irons_spellbooks",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M12",
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m12",
+      "victory_criterion": "FTB KillTask：irons_spellbooks:fire_boss ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "nether / overworld_fault",
+        "structure_ids": [
+          "irons_spellbooks:citadel"
+        ],
+        "biomes": "待核实（irons_spellbooks:citadel）",
+        "summon_materials": "铁魔法堡垒原生遭遇（具体唤醒条件待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 1000.0,
+          "armor": 15.0,
+          "attack": 10.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "法术+近战混合阶段（具体阈值待实机确认）",
+        "combat_traits": "兼具大范围烈焰法术与迅猛近战斩击；本包禁用强控/强回复铁魔法，靠近战与允许的增益破局。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "irons_spellbooks:decrepit_scythe",
+            "name": "破败战镰",
+            "tier": "T0",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (irons_spellbooks:entities/fire_boss)"
+          },
+          {
+            "item_id": "irons_spellbooks:betrayer_signet",
+            "name": "背叛者徽记",
+            "tier": "T0",
+            "kind": "curio",
+            "source": "questbook_v6_rankings.json (irons_spellbooks:entities/fire_boss)"
+          }
+        ],
+        "downstream_usage": "取得第一种真实可控劫火武装与王权材料；劫火军工实战判定仍待后续事件接入。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m14",
+      "slot": "M14",
+      "role": "main",
+      "name_zh": "冥骸之主·卡玛斯",
+      "entity_id": "dungeons_and_combat:kamath",
+      "mod_namespace": "dungeons_and_combat",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M14",
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m14",
+      "victory_criterion": "FTB KillTask：dungeons_and_combat:kamath ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "dungeons_and_combat:the_ruins_of_kamath"
+        ],
+        "biomes": "待核实（dungeons_and_combat:the_ruins_of_kamath）",
+        "summon_materials": "结构遭遇（具体召唤物待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 320.0,
+          "armor": 12.0,
+          "attack": 16.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "死灵君王战，强调持续压迫与走位（不虚构复活机制）。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "dungeons_and_combat:oath_sword",
+            "name": "誓约",
+            "tier": "T0",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (dungeons_and_combat:entities/kamath)"
+          },
+          {
+            "item_id": "dungeons_and_combat:champion_belt",
+            "name": "冠军腰带",
+            "tier": "T0",
+            "kind": "curio",
+            "source": "questbook_v6_rankings.json (dungeons_and_combat:entities/kamath)"
+          }
+        ],
+        "downstream_usage": "收获高阶生存与共生养成补给。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m15",
+      "slot": "M15",
+      "role": "main",
+      "name_zh": "永昼之翼·苏蕾娅",
+      "entity_id": "dungeons_and_combat:sunleia",
+      "mod_namespace": "dungeons_and_combat",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M15",
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m15",
+      "victory_criterion": "FTB KillTask：dungeons_and_combat:sunleia ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "dungeons_and_combat:the_pantheon_of_sunleia"
+        ],
+        "biomes": "待核实（dungeons_and_combat:the_pantheon_of_sunleia）",
+        "summon_materials": "结构遭遇（具体召唤物待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 320.0,
+          "armor": 22.0,
+          "attack": 1.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "空地机动切换（具体血量阈值待实机确认）",
+        "combat_traits": "高机动光翼空地战（不虚构强制白昼机制）。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "dungeons_and_combat:sunrise_sword",
+            "name": "破晓",
+            "tier": "T0",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (dungeons_and_combat:entities/sunleia)"
+          },
+          {
+            "item_id": "dungeons_and_combat:blessed_amulet",
+            "name": "祝福项链",
+            "tier": "T0",
+            "kind": "curio",
+            "source": "questbook_v6_rankings.json (dungeons_and_combat:entities/sunleia)"
+          },
+          {
+            "item_id": "dungeons_and_combat:sunleia_hand",
+            "name": "苏蕾娅护手",
+            "tier": "T0",
+            "kind": "curio",
+            "source": "questbook_v6_rankings.json (dungeons_and_combat:entities/sunleia)"
+          }
+        ],
+        "downstream_usage": "折断虚妄永昼，获取高阶输出战备。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m16",
+      "slot": "M16",
+      "role": "main",
+      "name_zh": "Melkor·抹消时间者",
+      "entity_id": "souls_like_bosses:melkor",
+      "mod_namespace": "souls_like_bosses",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M16",
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m16",
+      "victory_criterion": "FTB KillTask：souls_like_bosses:melkor ×1",
+      "acquisition_and_entry": {
+        "mode": "designated_arena_repeatable",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "svs:arenas/melkor (指定挑战场地)"
+        ],
+        "biomes": "自然生成已禁用（melkors_keep biomes=[]）；限定主世界指定场地 svs:arenas/melkor",
+        "summon_materials": "无消耗召唤材料：开放 E6_V4_M16 后，主手空手右击绑定磁石触发（3×3 实心地面+7格净空）",
+        "repeatable": true,
+        "locator_method": "/svs arena list 查询主世界绑定磁石坐标（自然生成禁用）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": "待核实",
+          "armor": "待核实",
+          "attack": "待核实",
+          "basis": "本地采样表暂无该实体静态数值"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "具体技能阶段待实机确认（禁止编造时间操控按钮）",
+        "combat_traits": "【拒归断层·三】高强度魂系压迫战，名号合一仅计一场；碰撞箱 1.2×6.4；禁用自然生成，指定场地可重复挑战。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "souls_like_bosses:spear_of_melkor",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "打破时空狭缝，汇合至 M17 咒翼灵骸。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "historical_static_stats"
+      ],
+      "field_evidence": {
+        "arena_mechanics": "kubejs/server_scripts/svs_challenges.js & tools/build_svs_arenas.py",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m17",
+      "slot": "M17",
+      "role": "main",
+      "name_zh": "咒翼灵骸",
+      "entity_id": "cataclysm:maledictus",
+      "mod_namespace": "cataclysm",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M17",
+      "v6_quest_id": "v6:main/stage_3/e6_v4_m17",
+      "victory_criterion": "FTB KillTask：cataclysm:maledictus ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "cataclysm:frosted_prison"
+        ],
+        "biomes": "待核实（cataclysm:frosted_prison 位于白名单）",
+        "summon_materials": "冰牢结构内原生激活（具体消耗物待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 420.0,
+          "armor": 10.0,
+          "attack": 13.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "多段武器/灵骸连招（具体阈值待实机确认）",
+        "combat_traits": "高机动灾变重型战，招式连贯抓翻滚极狠，受地面远程免疫保护。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "cataclysm:cursium_ingot",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "旧世怨念总收束，击败后引出白瞳君王 Herobrine 初审。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/lb01",
+      "slot": "LB01",
+      "role": "main",
+      "name_zh": "白瞳君王·Herobrine",
+      "entity_id": "legendarybosses:herobrine",
+      "mod_namespace": "legendarybosses",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_LB_HEROBRINE_VICTORY",
+      "v6_quest_id": "v6:main/stage_3/e6_lb_herobrine_victory",
+      "victory_criterion": "原生进度触发：legendarybosses:herobrine_slayer",
+      "acquisition_and_entry": {
+        "mode": "summon_ritual",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "原生召唤仪式（无结构）"
+        ],
+        "biomes": "无自然结构（任意开阔地表仪式触发；务必远离基地）",
+        "summon_materials": "底层铺3×3金块，上层中央下界岩，东南西北四个相邻格放红石火把。 | 用打火石或火焰弹点燃中央下界岩。仪式会消耗祭坛材料；中途破坏可中断。 | 在远离基地的开阔独立场地召唤。二阶段凋灵骷髅在mobGriefing开启时可能破坏地形。",
+        "repeatable": true,
+        "locator_method": "无结构（原生仪式方块召唤）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 3200,
+          "armor": 75,
+          "attack": 20,
+          "basis": "Legendary Bosses 0.6.1 JAR 构造初值 + MODDED 档配置（非本包运行时实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "开场：白瞳剑士使用瞬身与反击。看到蓄势再决定短连段，不以长时间锁定站桩硬换。 | 生命降至66%：转为符文战士，出现凋灵骷髅弹幕与黑曜攻势；转阶段演出期间无法正常伤害。 | 生命降至33%：狂暴形态带来陨石雨与黑曜审判。吸引与红圈出现时优先撤出，再把握出招后的窗口。",
+        "combat_traits": "【阶段Ⅲ压轴】地面剑士、瞬身反击、66% 符文形态、33% 狂暴与黑曜雷暴，限制附近飞行；二阶段凋灵骷髅可破坏地形。",
+        "ef_adaptation_status": "Geo 实体原生 AI 与动作控制器（无 EF MobPatch，支持基础 EF 攻击，格挡/处决待 E1-E2 实测）",
+        "hazards_and_warnings": [
+          "限制附近飞行",
+          "二阶段召唤物在 mobGriefing 下可能破坏地形，必须远离据点开战",
+          "JAR 尚未独立安装验收"
+        ]
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "legendarybosses:herobrine_greatsword",
+            "name": "Herobrine 之刃",
+            "tier": "T0",
+            "kind": "weapon",
+            "source": "legendary_bosses_20261018.json"
+          }
+        ],
+        "downstream_usage": "产出 Herobrine 之刃（已配置 EF greatsword）入 T0 武库，开启阶段Ⅳ。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/legendary_bosses_20261018.json",
+        "summon_materials": "docs/data/legendary_bosses_20261018.json & docs/questbook_v2.json",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m18",
+      "slot": "M18",
+      "role": "main",
+      "name_zh": "MechX-12",
+      "entity_id": "woc_remastered:mechx_12",
+      "mod_namespace": "woc_remastered",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M18",
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m18",
+      "victory_criterion": "FTB KillTask：woc_remastered:mechx_12 ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "woc_remastered:mechanic_arena"
+        ],
+        "biomes": "待核实（woc_remastered:mechanic_arena）",
+        "summon_materials": "结构/挑战入口（具体召唤材料待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 270.0,
+          "armor": 0.0,
+          "attack": 4.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "旧文明防卫前锋机甲，兼顾重火力弹幕与刚猛近战。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "cataclysm:witherite_ingot",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "获取旧文明战争主脑接入线索。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m20",
+      "slot": "M20",
+      "role": "main",
+      "name_zh": "湮灭构造体",
+      "entity_id": "legendary_monsters:the_obliterator",
+      "mod_namespace": "legendary_monsters",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M20",
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m20",
+      "victory_criterion": "FTB KillTask：legendary_monsters:the_obliterator ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "legendary_monsters:space_station"
+        ],
+        "biomes": "待核实（legendary_monsters:space_station）",
+        "summon_materials": "空间站内原生唤醒（具体激活物待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 450.0,
+          "armor": 14.0,
+          "attack": 6.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "超大型自律战争主脑，攻击判定宽广、破防迅猛。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "legendary_monsters:portal_shard",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "击毁瞬间触发《DLG-16》突发转折——实体 303 红字劫持终端信道。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/lb02",
+      "slot": "LB02",
+      "role": "main",
+      "name_zh": "赤码入侵者·实体 303",
+      "entity_id": "legendarybosses:entity_303",
+      "mod_namespace": "legendarybosses",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_LB_ENTITY_303_VICTORY",
+      "v6_quest_id": "v6:main/stage_4/e6_lb_entity_303_victory",
+      "victory_criterion": "原生进度触发：legendarybosses:entity_303_slayer",
+      "acquisition_and_entry": {
+        "mode": "summon_ritual",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "原生召唤仪式（无结构）"
+        ],
+        "biomes": "无自然结构（原生仪式触发）",
+        "summon_materials": "底层铺3×3黑曜石，上层中央红石块，四角放灵魂火把。 | 在书与笔的页面写入303，用书右击中央红石块；已成书中包含303也可被原生检测识别。 | 仪式消耗终端并改写书页。战斗假消息不是系统报错；真正的加载错误应查看日志。",
+        "repeatable": true,
+        "locator_method": "无结构（原生仪式方块召唤）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 2800,
+          "armor": 60,
+          "attack": 18,
+          "basis": "Legendary Bosses 0.6.1 JAR 构造初值 + MODDED 档配置（非本包运行时实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "开场：悬浮镰手以火球、追踪光束和雷标骚扰。火球可反弹；长光束应利用视线阻挡或贴近寻找窗口。 | 生命降至66%：分身、微型303与代码裂隙加入。观察发光红眼寻找本体，分身不计为胜利。 | 生命降至33%：烈焰飞镰与删除引导加入。按屏幕要求在引导期间命中本体，打断大招；回旋镰去程与返程均有判定。",
+        "combat_traits": "【机械篇神转折】悬浮镰手、分身与微型 303、追踪光束、可反弹火球、可打断“删除引导”，限制附近飞行；假聊天/删除台词属演出。",
+        "ef_adaptation_status": "Geo 实体原生 AI 与动作控制器（无 EF MobPatch，支持基础 EF 攻击，格挡/处决待 E1-E2 实测）",
+        "hazards_and_warnings": [
+          "限制附近飞行",
+          "假聊天与删除世界台词属原生演出，不删磁盘存档",
+          "JAR 尚未独立安装验收"
+        ]
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "legendarybosses:entity_303_scythe",
+            "name": "实体 303 之镰",
+            "tier": "T0",
+            "kind": "weapon",
+            "source": "legendary_bosses_20261018.json"
+          },
+          {
+            "item_id": "legendarybosses:entity_303_hood",
+            "name": "实体 303 兜帽",
+            "tier": "T0",
+            "kind": "armor",
+            "source": "legendary_bosses_20261018.json"
+          }
+        ],
+        "downstream_usage": "产出实体 303 之镰（已配置 EF scythe_x）与实体 303 兜帽入 T0 武库，夺回重火力控制权。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/legendary_bosses_20261018.json",
+        "summon_materials": "docs/data/legendary_bosses_20261018.json & docs/questbook_v2.json",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m22",
+      "slot": "M22",
+      "role": "main",
+      "name_zh": "暗夜领主",
+      "entity_id": "souls_like_bosses:nightlord",
+      "mod_namespace": "souls_like_bosses",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M22",
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m22",
+      "victory_criterion": "FTB KillTask：souls_like_bosses:nightlord ×1",
+      "acquisition_and_entry": {
+        "mode": "designated_arena_repeatable",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "svs:arenas/nightlord (指定挑战场地)"
+        ],
+        "biomes": "自然生成已禁用（tree_of_light biomes=[]）；限定主世界指定场地 svs:arenas/nightlord",
+        "summon_materials": "无消耗召唤材料：开放 E6_V4_M22 后，主手空手右击绑定磁石触发（3×3 实心地面+7格净空）",
+        "repeatable": true,
+        "locator_method": "/svs arena list 查询主世界绑定磁石坐标（自然生成禁用）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": "待核实",
+          "armor": "待核实",
+          "attack": "待核实",
+          "basis": "本地采样表暂无该实体静态数值"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "具体技能阶段待实机确认",
+        "combat_traits": "顶尖魂系王座决斗；碰撞箱 1.2×6.4；禁用自然生成，指定场地可重复挑战。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "souls_like_bosses:dark_moon_greatsword",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "撕开永夜封锁，打通前往剑圣亚尔特硫斯与母巢外围的最后走廊。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "historical_static_stats"
+      ],
+      "field_evidence": {
+        "arena_mechanics": "kubejs/server_scripts/svs_challenges.js & tools/build_svs_arenas.py",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m23",
+      "slot": "M23",
+      "role": "main",
+      "name_zh": "最后的守望者·亚尔特硫斯",
+      "entity_id": "nightfall_invade:arterius",
+      "mod_namespace": "nightfall_invade",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M23",
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m23",
+      "victory_criterion": "FTB KillTask：nightfall_invade:arterius ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "待核实"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "正式挑战入口（具体召唤材料待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 400.0,
+          "armor": 30.0,
+          "attack": 4.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "剑戟对决阶段（具体细节待实机确认）",
+        "combat_traits": "纯粹 Epic Fight 剑戟对决（取普通正式版，排除 WIP/hard）。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "efn:duskfire_ingot",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "旧纪元最后清醒者的见证，送你迈向界域戍卫与边界。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "structure_ids",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m24",
+      "slot": "M24",
+      "role": "main",
+      "name_zh": "界域戍卫",
+      "entity_id": "eeeabsmobs:realm_warden",
+      "mod_namespace": "eeeabsmobs",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M24",
+      "v6_quest_id": "v6:main/stage_4/e6_v4_m24",
+      "victory_criterion": "FTB KillTask：eeeabsmobs:realm_warden ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "eeeabsmobs:coreforge_ruins"
+        ],
+        "biomes": "待核实（eeeabsmobs:coreforge_ruins）",
+        "summon_materials": "核心熔铸遗迹原生触发（具体激活物待核实）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 400.0,
+          "armor": 15.0,
+          "attack": 15.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "重压终盘守门战（不设维度硬门禁）。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "eeeabsmobs:ancient_drive_crystal",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "击溃后边界地形骤现漆黑空白，引出 LB03 虚无抹消者 Null。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/lb03",
+      "slot": "LB03",
+      "role": "main",
+      "name_zh": "虚无抹消者·Null",
+      "entity_id": "legendarybosses:null",
+      "mod_namespace": "legendarybosses",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_LB_NULL_VICTORY",
+      "v6_quest_id": "v6:main/stage_4/e6_lb_null_victory",
+      "victory_criterion": "原生进度触发：legendarybosses:null_slayer",
+      "acquisition_and_entry": {
+        "mode": "summon_ritual",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "原生召唤仪式（无结构）"
+        ],
+        "biomes": "无自然结构（原生仪式触发）",
+        "summon_materials": "在铁砧把命名牌改名为小写null，然后用玩家丢弃操作将它抛出。 | 命名牌会在仪式中消失，随后Null出现。不要在武器库或村庄旁随意抛出这个名字。 | 战前将不死图腾存回后方，检查随身物品栏与饰品槽。原生第三阶段会定身并消耗检测到的图腾，不只是击落副手的一枚。 | 主手和护甲会暂时移除并由模组安排返还；进入独立测试世界先验恢复，不携带唯一珍藏品试战。",
+        "repeatable": true,
+        "locator_method": "无结构（原生仪式方块召唤）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 3000,
+          "armor": 60,
+          "attack": 22,
+          "basis": "Legendary Bosses 0.6.1 JAR 构造初值 + MODDED 档配置（非本包运行时实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "开场：掌击、虚空弹与抹除线加入，部分弹射物会穿过它。沿白色预兆侧移，不在脚下失去立足点时贪刀。 | 生命降至66%：坍缩、格式化、撤销与复制地面加入。离开标记地面；看清撤销留下的位置，避免被回送进危险区。 | 生命降至33%：黑雾压缩视野，return null倒计时结束前靠近其身边安全圈。首次进入此阶段时，携带的不死图腾可能触发定身并被逐个消耗。",
+        "combat_traits": "【母巢前最终门槛】暂时移除玩家物品与地表方块（有返还路径）、撤销位置、复制地面、黑雾与三阶段反向贴近安全圈、限制附近飞行。",
+        "ef_adaptation_status": "Geo 实体原生 AI 与动作控制器（无 EF MobPatch，支持基础 EF 攻击，格挡/处决待 E1-E2 实测）",
+        "hazards_and_warnings": [
+          "三阶段首次检测到携带不死图腾会触发定身与逐枚吞噬反制，战前必须把图腾存入后方安全箱",
+          "空出背包格以防物品返还溢出掉落",
+          "限制附近飞行",
+          "JAR 尚未独立安装验收"
+        ]
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "none_in_t0_arsenal",
+            "name": "无入库T0独有兵装（战场返还与母巢入口解锁）",
+            "tier": "N/A",
+            "kind": "progression",
+            "source": "Legendary_Bosses_审查与入包_2026-10-18.md"
+          }
+        ],
+        "downstream_usage": "打散空白抢回现实战场，开启 M25 腐败母巢总攻整备。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/legendary_bosses_20261018.json",
+        "summon_materials": "docs/data/legendary_bosses_20261018.json & docs/questbook_v2.json",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m25",
+      "slot": "M25",
+      "role": "main",
+      "name_zh": "真菌母巢总攻战役",
+      "entity_id": "spore:proto",
+      "mod_namespace": "spore",
+      "excluded_entities": [
+        "普通野外击杀 spore:proto"
+      ],
+      "ftb_v61_quest_key": "E6_V4_M25",
+      "v6_quest_id": "v6:main/finale/e6_v4_m25",
+      "victory_criterion": "Pending 事件：v4_m25（尚待实装，禁手动跳过）",
+      "acquisition_and_entry": {
+        "mode": "controlled_event_pending",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "受控有限波次事件（非结构）"
+        ],
+        "biomes": "受控攻坚事件场地（非自然结构）",
+        "summon_materials": "待正式受控攻坚事件实装（禁止普通野外 proto 替代）",
+        "repeatable": true,
+        "locator_method": "待正式受控事件/工程实装"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 100.0,
+          "armor": 10.0,
+          "attack": 10.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "有限波次攻坚 + 终段核心摧毁（具体波次参数待正式事件实装）",
+        "combat_traits": "受控有限波次总攻战役（含 spore:proto），地面阶段受地面远程免疫保护。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "spore:mutated_heart",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "彻底截断大陆腐败源头，触发尘封的终末归档程序与第一块草地。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "exact_event_entry_and_arena"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/lb04",
+      "slot": "LB04",
+      "role": "main",
+      "name_zh": "造界者·Notch",
+      "entity_id": "legendarybosses:notch",
+      "mod_namespace": "legendarybosses",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_LB_NOTCH_VICTORY",
+      "v6_quest_id": "v6:main/finale/e6_lb_notch_victory",
+      "victory_criterion": "原生进度触发：legendarybosses:notch_slayer",
+      "acquisition_and_entry": {
+        "mode": "summon_ritual",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "原生召唤仪式（无结构）"
+        ],
+        "biomes": "无自然结构（原生仪式触发）",
+        "summon_materials": "在平地铺3×3底座，中央草方块，周围八格金块。 | 手持附魔金苹果右击中央草方块。仪式中途破坏祭坛可中断并返还苹果。 | 保留地面视野与足够空场，远离核心建筑。暂时建造方块的恢复逻辑存在，跨模组设施仍应在独立世界先验证。",
+        "repeatable": true,
+        "locator_method": "无结构（原生仪式方块召唤）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 4000,
+          "armor": 60,
+          "attack": 24,
+          "basis": "Legendary Bosses 0.6.1 JAR 构造初值 + MODDED 档配置（非本包运行时实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "创造者：近身镐击、地柱、地浪与囚笼交替。先离开重砸预兆，囚笼成形前撤离或尽快突破。 | 生命降至66%：建筑师用活塞、TNT、发射器和铁巨像扩张火力。多看地面与两侧，避免被夹在连续攻击中。 | 生命降至33%：创造形态悬空，/fill倒计时要求进入白色安全格；铁砧雨、创世纪与世界再生继续改造战场，按各自标记移动。",
+        "combat_traits": "【残界合法性终审】创造者/建筑师/创造形态三重考验，地柱机关、铁巨像、悬空火力与 /fill 安全格，限制附近飞行。",
+        "ef_adaptation_status": "Geo 实体原生 AI 与动作控制器（无 EF MobPatch，支持基础 EF 攻击，格挡/处决待 E1-E2 实测）",
+        "hazards_and_warnings": [
+          "限制附近飞行",
+          "创世之镐定位为 T0 工程工具位，非最高 DPS 武器",
+          "JAR 尚未独立安装验收"
+        ]
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "legendarybosses:creation_pickaxe",
+            "name": "创世之镐",
+            "tier": "T0",
+            "kind": "tool",
+            "source": "legendary_bosses_20261018.json"
+          }
+        ],
+        "downstream_usage": "产出创世之镐（T0 工程工具位），造界者正式撤回归档令并揭晓大圣残躯真相。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/legendary_bosses_20261018.json",
+        "summon_materials": "docs/data/legendary_bosses_20261018.json & docs/questbook_v2.json",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/m26",
+      "slot": "M26",
+      "role": "main",
+      "name_zh": "大圣残躯",
+      "entity_id": "mod_cf2f7f04:great_sage",
+      "mod_namespace": "mod_cf2f7f04",
+      "excluded_entities": [
+        "一阶段倒地或形态移除"
+      ],
+      "ftb_v61_quest_key": "E6_V4_M26",
+      "v6_quest_id": "v6:main/finale/e6_v4_m26",
+      "victory_criterion": "Pending 事件：v4_m26（尚待实装，禁手动跳过）",
+      "acquisition_and_entry": {
+        "mode": "controlled_event_pending",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "界边专属双阶段试炼（待正式工程）"
+        ],
+        "biomes": "待核实（界边正式工程入口尚未开放）",
+        "summon_materials": "待正式双阶段工程实装",
+        "repeatable": false,
+        "locator_method": "待正式受控事件/工程实装"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": "待核实",
+          "armor": "待核实",
+          "attack": "待核实",
+          "basis": "本地采样表暂无该实体静态数值"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "两阶段连战判胜（一阶段倒地或形态移除均不算通关）",
+        "combat_traits": "【全作终章】自研 Epic Fight 20.14.17 专属双阶段连战终极试炼。",
+        "ef_adaptation_status": "自研 Epic Fight 20.14.17 专属双阶段设计（正式工程待验收）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [],
+        "downstream_usage": "大圣残躯战意得偿化散，托付齐天武意与金身本源，残界正式迈入新纪元。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [
+        "exact_event_entry_and_arena",
+        "historical_static_stats",
+        "verified_drops"
+      ],
+      "field_evidence": {
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s25",
+      "slot": "S25",
+      "role": "bounty",
+      "name_zh": "堕落圣骑",
+      "entity_id": "legendary_monsters:posessed_paladin",
+      "mod_namespace": "legendary_monsters",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M13",
+      "v6_quest_id": "v6:bounty/repositioned_bounty/e6_v4_m13",
+      "victory_criterion": "FTB KillTask：legendary_monsters:posessed_paladin ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "legendary_monsters:soul_fortress_remains"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 400.0,
+          "armor": 12.0,
+          "attack": 15.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "观察盾与武器的朝向，先寻找可以恢复和重整的位置。武器的破甲、姿态与耐力消耗要一起考虑，避免只盯面板攻击。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "legendary_monsters:soul_great_sword",
+            "name": "灵魂巨剑",
+            "tier": "T1",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (legendary_monsters:entities/posessed_paladin)"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s26",
+      "slot": "S26",
+      "role": "bounty",
+      "name_zh": "湮灭猎影",
+      "entity_id": "legendary_monsters:annihilation_pursuer",
+      "mod_namespace": "legendary_monsters",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M19",
+      "v6_quest_id": "v6:bounty/repositioned_bounty/e6_v4_m19",
+      "victory_criterion": "FTB KillTask：legendary_monsters:annihilation_pursuer ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "待核实"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 210.0,
+          "armor": 13.0,
+          "attack": 10.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "追击型敌人面前，先确认后撤是否真的拉开距离。用横向移动重新取得视野，再选择短窗口反击，别把长距离奔跑当作唯一防御。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "structure_ids",
+        "summon_materials",
+        "verified_drops"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s27",
+      "slot": "S27",
+      "role": "bounty",
+      "name_zh": "泽尔塔",
+      "entity_id": "woc_remastered:zertar",
+      "mod_namespace": "woc_remastered",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_M21",
+      "v6_quest_id": "v6:bounty/repositioned_bounty/e6_v4_m21",
+      "victory_criterion": "FTB KillTask：woc_remastered:zertar ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "woc_remastered:altar_of_endless_star"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 400.0,
+          "armor": 15.0,
+          "attack": 3.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "这是一场考验熟练度的人形决斗。优先使用练过的连段与防御，不在终盘临时换上只看过面板的新兵器。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "woc_remastered:zweiender",
+            "name": "双灭之刃",
+            "tier": "T0",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (woc_remastered:entities/zertar)"
+          },
+          {
+            "item_id": "woc_remastered:ring_of_healstealer",
+            "name": "窃愈之戒",
+            "tier": "T0",
+            "kind": "curio",
+            "source": "questbook_v6_rankings.json (woc_remastered:entities/zertar)"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s01",
+      "slot": "S01",
+      "role": "side_expedition",
+      "name_zh": "沉降领主",
+      "entity_id": "jerotesvillage:sediment_lord",
+      "mod_namespace": "jerotesvillage",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_C15",
+      "v6_quest_id": "v6:side/expedition/e6_c15",
+      "victory_criterion": "原生进度触发：jerotesvillage:overlord",
+      "acquisition_and_entry": {
+        "mode": "dimension_expedition",
+        "natural_spawn_enabled": true,
+        "dimension": "jerotesvillage:second_round_world",
+        "structure_ids": [
+          "jerotesvillage:sediment_catacombs"
+        ],
+        "biomes": "jerotesvillage:second_round_world 维度内的沉降墓穴",
+        "summon_materials": "backpack + second_round_world_key 入二轮 → 寻获地图定位沉降墓穴 → 领主棺原生交互",
+        "repeatable": true,
+        "locator_method": "二轮钥匙入 jerotesvillage:second_round_world → 沉降墓穴地图"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 170.0,
+          "armor": 3.0,
+          "attack": 6.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "未见官方多阶段记录（待实机确认）",
+        "combat_traits": "【另一轮天空】位于独立二轮维度的沉降墓穴领主，绝不卡主线。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "jerotesvillage:sediment_lord_robe_pieces",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "带回异域袍布与高阶材料；须实际返回主世界方算返航。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "ef_adaptation_status"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "acquisition": "docs/questbook_v2.json (E6_C09..E6_C15)",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s02",
+      "slot": "S02",
+      "role": "side_hunt",
+      "name_zh": "加斯科因神父 / 兽化",
+      "entity_id": "bloodandmadness:father_gascoigne",
+      "mod_namespace": "bloodandmadness",
+      "excluded_entities": [
+        "一阶段人形退场/变身移除不算胜利",
+        "未由同队击中人形的孤立兽形不计",
+        "其他队收尾不计"
+      ],
+      "ftb_v61_quest_key": "E6_V4_S02",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s02",
+      "victory_criterion": "Pending 事件：gascoigne_full_encounter（尚待实装，禁手动跳过）",
+      "acquisition_and_entry": {
+        "mode": "controlled_event_pending",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "血源完整遭遇入口（待核）"
+        ],
+        "biomes": "主世界（具体生成条件随模组原生）",
+        "summon_materials": "主仓维持 pending；可选场次试装包（tools/svs_fieldtest/svs_encounters.js + SvS-Encounters-FTB6.1.zip）已实现两阶段归属判胜",
+        "repeatable": true,
+        "locator_method": "待正式受控事件/工程实装"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 1000.0,
+          "armor": 0.0,
+          "attack": 12.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "一阶段人形 father_gascoigne → 二阶段兽化 gascoigne_beast",
+        "combat_traits": "血源老猎人两阶段堕落战（人形 → 兽化，同一遭遇仅计一场），受地面远程免疫保护。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "bloodandmadness:weapons/hunter_axe",
+            "name": "Weapons/Hunter Axe",
+            "tier": "T1",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (bloodandmadness:entities/father_gascoigne)"
+          }
+        ],
+        "downstream_usage": "高阶血源兵器收藏与共生镜像剧情体验。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [
+        "ef_adaptation_status",
+        "exact_event_entry_and_arena"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "biomes": "config/openloader/data/svs/ 或 既有世界观/结构记录",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s03",
+      "slot": "S03",
+      "role": "side_hunt",
+      "name_zh": "钢铁守护者",
+      "entity_id": "mowziesmobs:ferrous_wroughtnaut",
+      "mod_namespace": "mowziesmobs",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S03",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s03",
+      "victory_criterion": "FTB KillTask：mowziesmobs:ferrous_wroughtnaut ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "mowziesmobs:wrought_chamber"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 40.0,
+          "armor": 0.0,
+          "attack": 30.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "不要正面把全部攻击换在厚甲上。先绕开覆盖范围，寻找出手后暴露的空当；石室里的站位比长时间连按更有价值。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "mowziesmobs:wrought_axe",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s04",
+      "slot": "S04",
+      "role": "side_hunt",
+      "name_zh": "霜冻巨兽",
+      "entity_id": "mowziesmobs:frostmaw",
+      "mod_namespace": "mowziesmobs",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S04",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s04",
+      "victory_criterion": "FTB KillTask：mowziesmobs:frostmaw ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "mowziesmobs:frostmaw_spawn"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 250.0,
+          "armor": 0.0,
+          "attack": 10.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "准备可快速脱离近身压力的路线，避免在狭小地形被巨兽身体困住。观察冰霜危险区域后，再决定贴近或拉开。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "mowziesmobs:ice_crystal",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s05",
+      "slot": "S05",
+      "role": "side_hunt",
+      "name_zh": "雕刻家·通臂大师",
+      "entity_id": "mowziesmobs:sculptor",
+      "mod_namespace": "mowziesmobs",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S05",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s05",
+      "victory_criterion": "FTB KillTask：mowziesmobs:sculptor ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "mowziesmobs:monastery"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 140.0,
+          "armor": 0.0,
+          "attack": 10.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "原生登顶试炼要求按自己的规则行动，不能用飞行或传送替代。此讨伐席位记录首领战，登顶成功不冒充击杀。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "mowziesmobs:sculptor_staff",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s06",
+      "slot": "S06",
+      "role": "side_hunt",
+      "name_zh": "太阳鸟·乌姆武提",
+      "entity_id": "mowziesmobs:umvuthi",
+      "mod_namespace": "mowziesmobs",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S06",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s06",
+      "victory_criterion": "FTB KillTask：mowziesmobs:umvuthi ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "mowziesmobs:umvuthana_grove"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 150.0,
+          "armor": 0.0,
+          "attack": 2.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "关注首领与场上其他目标之间的位置关系，避免被多个方向夹击。移动时留意仪式场边界，选择能够持续周旋的位置。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "mowziesmobs:sol_visage",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s07",
+      "slot": "S07",
+      "role": "side_hunt",
+      "name_zh": "荒古守卫者",
+      "entity_id": "legendary_monsters:ancient_guardian",
+      "mod_namespace": "legendary_monsters",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S07",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s07",
+      "victory_criterion": "FTB KillTask：legendary_monsters:ancient_guardian ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "legendary_monsters:ancient_stronghold"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 170.0,
+          "armor": 13.0,
+          "attack": 20.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "大型守卫面前先观察进攻方向，勿在狭窄建筑边角持续贪刀。整备回程工具，再向遗迹深处推进。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "legendary_monsters:anchor_handle",
+            "name": "锚把手",
+            "tier": "T1",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (legendary_monsters:entities/ancient_guardian)"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s08",
+      "slot": "S08",
+      "role": "side_hunt",
+      "name_zh": "海妖内拉基斯",
+      "entity_id": "block_factorys_bosses:kraken",
+      "mod_namespace": "block_factorys_bosses",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S08",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s08",
+      "victory_criterion": "FTB KillTask：block_factorys_bosses:kraken ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "block_factorys_bosses:kraken_ship"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 500.0,
+          "armor": 20.0,
+          "attack": 10.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "呼吸、落水后的上岸点和装备回收比多带一把武器更紧要。先找能重新站稳的位置，再与水中巨物交战。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "block_factorys_bosses:kraken_tooth",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s09",
+      "slot": "S09",
+      "role": "side_hunt",
+      "name_zh": "伊格尼斯 / 焰魔",
+      "entity_id": "cataclysm:ignis",
+      "mod_namespace": "cataclysm",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_HUNT_ignis",
+      "v6_quest_id": "v6:side/hunts/e6_hunt_ignis",
+      "victory_criterion": "原生进度触发：cataclysm:kill_ignis",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "minecraft:the_nether",
+        "structure_ids": [
+          "cataclysm:burning_arena"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 450.0,
+          "armor": 10.0,
+          "attack": 14.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "先识别持盾与挥剑的不同进攻朝向，给连段末端留出观察时间。别把其他包的完美格挡判定照搬到当前EF版本。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "cataclysm:ignitium_ingot",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s10",
+      "slot": "S10",
+      "role": "side_hunt",
+      "name_zh": "斯库拉（头号主线替补）",
+      "entity_id": "cataclysm:scylla",
+      "mod_namespace": "cataclysm",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_HUNT_scylla",
+      "v6_quest_id": "v6:side/hunts/e6_hunt_scylla",
+      "victory_criterion": "原生进度触发：cataclysm:kill_scylla",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "cataclysm:acropolis"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 390.0,
+          "armor": 12.0,
+          "attack": 18.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "给快速位移留足空间，先重新定位目标再追加攻击。开战前整理场边退路，不把场地装饰误当作稳定掩体。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "cataclysm:essence_of_the_storm",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s11",
+      "slot": "S11",
+      "role": "side_hunt",
+      "name_zh": "利维坦",
+      "entity_id": "cataclysm:the_leviathan",
+      "mod_namespace": "cataclysm",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_HUNT_leviathan",
+      "v6_quest_id": "v6:side/hunts/e6_hunt_leviathan",
+      "victory_criterion": "原生进度触发：cataclysm:kill_leviathan",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "cataclysm:sunken_city"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 400.0,
+          "armor": 10.0,
+          "attack": 15.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "水下移动、呼吸和视野决定你是否能持续作战。准备上浮与返程手段，在实际水中状态下按本包远程规则选择武器。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "cataclysm:tidal_claws",
+            "name": "潮汐利爪",
+            "tier": "T0",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (cataclysm:entities/the_leviathan)"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s12",
+      "slot": "S12",
+      "role": "side_hunt",
+      "name_zh": "先驱者",
+      "entity_id": "cataclysm:the_harbinger",
+      "mod_namespace": "cataclysm",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_HUNT_harbinger",
+      "v6_quest_id": "v6:side/hunts/e6_hunt_harbinger",
+      "victory_criterion": "原生进度触发：cataclysm:kill_harbinger",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "cataclysm:ancient_factory"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 390.0,
+          "armor": 12.0,
+          "attack": 9.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "机械火力面前要同时规划横向移动与遮挡。起战按原生机械交互准备，战后把材料拆解与合成用途接到军械目录。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "cataclysm:witherite_block",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s13",
+      "slot": "S13",
+      "role": "side_hunt",
+      "name_zh": "远古遗魂",
+      "entity_id": "cataclysm:ancient_remnant",
+      "mod_namespace": "cataclysm",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_HUNT_remnant",
+      "v6_quest_id": "v6:side/hunts/e6_hunt_remnant",
+      "victory_criterion": "原生进度触发：cataclysm:kill_remnant",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "cataclysm:cursed_pyramid"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 450.0,
+          "armor": 12.0,
+          "attack": 25.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "保持能看见大范围动作的距离，别把自己逼进沙漠遗迹的角落。战前检查起战物与失利后的再次挑战路径。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "cataclysm:sandstorm_in_a_bottle",
+            "name": "瓶中沙暴",
+            "tier": "T0",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (cataclysm:entities/ancient_remnant)"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s14",
+      "slot": "S14",
+      "role": "side_hunt",
+      "name_zh": "下界合金巨兽",
+      "entity_id": "cataclysm:netherite_monstrosity",
+      "mod_namespace": "cataclysm",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_HUNT_monstrosity",
+      "v6_quest_id": "v6:side/hunts/e6_hunt_monstrosity",
+      "victory_criterion": "原生进度触发：cataclysm:kill_monstrosity",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "minecraft:the_nether",
+        "structure_ids": [
+          "cataclysm:soul_black_smith"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 600.0,
+          "armor": 12.0,
+          "attack": 25.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "先确认熔岩边界和能稳定站立的平台，避免把输出窗口换成落入熔岩后的连锁损失。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "cataclysm:infernal_forge",
+            "name": "炼狱锻锤",
+            "tier": "T1",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (cataclysm:entities/netherite_monstrosity)"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s15",
+      "slot": "S15",
+      "role": "side_hunt",
+      "name_zh": "末影守卫",
+      "entity_id": "cataclysm:ender_guardian",
+      "mod_namespace": "cataclysm",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_HUNT_ender_guardian",
+      "v6_quest_id": "v6:side/hunts/e6_hunt_ender_guardian",
+      "victory_criterion": "原生进度触发：cataclysm:kill_ender_guardian",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "minecraft:the_end",
+        "structure_ids": [
+          "cataclysm:ruined_citadel"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 333.0,
+          "armor": 20.0,
+          "attack": 16.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "大范围打击面前优先保住移动空间，再选择近身窗口。用熟悉的防御与短连段逐步试探，不在角落硬拼。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "cataclysm:gauntlet_of_guard",
+            "name": "守卫者护手",
+            "tier": "T1",
+            "kind": "weapon",
+            "source": "questbook_v6_rankings.json (cataclysm:entities/ender_guardian)"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv",
+        "verified_drops": "docs/data/questbook_v6_rankings.json / legendary_bosses_20261018.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s16",
+      "slot": "S16",
+      "role": "side_hunt",
+      "name_zh": "暗夜巫妖",
+      "entity_id": "bosses_of_mass_destruction:lich",
+      "mod_namespace": "bosses_of_mass_destruction",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S16",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s16",
+      "victory_criterion": "FTB KillTask：bosses_of_mass_destruction:lich ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "bosses_of_mass_destruction:lich_tower"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 300.0,
+          "armor": 0.0,
+          "attack": 9.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "观察空中目标与场上投射物，给移动留出连续空间。不要因为名字相似就把本场进度当成暗夜领主战绩。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "bosses_of_mass_destruction:ancient_anima",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s17",
+      "slot": "S17",
+      "role": "side_hunt",
+      "name_zh": "下界铁掌",
+      "entity_id": "bosses_of_mass_destruction:gauntlet",
+      "mod_namespace": "bosses_of_mass_destruction",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S17",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s17",
+      "victory_criterion": "FTB KillTask：bosses_of_mass_destruction:gauntlet ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "minecraft:the_nether",
+        "structure_ids": [
+          "bosses_of_mass_destruction:gauntlet_arena"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 250.0,
+          "armor": 8.0,
+          "attack": 16.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "进入下界前留好返回点；首轮进攻先观察范围和落点，再决定何时贴近。场地边缘不是可靠的撤退路线。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "bosses_of_mass_destruction:blazing_eye",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s18",
+      "slot": "S18",
+      "role": "side_hunt",
+      "name_zh": "黑曜巨石柱",
+      "entity_id": "bosses_of_mass_destruction:obsidilith",
+      "mod_namespace": "bosses_of_mass_destruction",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S18",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s18",
+      "victory_criterion": "FTB KillTask：bosses_of_mass_destruction:obsidilith ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "minecraft:the_end",
+        "structure_ids": [
+          "bosses_of_mass_destruction:obsidilith_arena"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 300.0,
+          "armor": 14.0,
+          "attack": 16.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "先看清末地平台的安全边界，再观察构造体的进攻区域。不要为追一次输出踏出可返回的平台。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "bosses_of_mass_destruction:obsidian_heart",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s19",
+      "slot": "S19",
+      "role": "side_hunt",
+      "name_zh": "虚空之花",
+      "entity_id": "bosses_of_mass_destruction:void_blossom",
+      "mod_namespace": "bosses_of_mass_destruction",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S19",
+      "v6_quest_id": "v6:side/hunts/e6_v4_s19",
+      "victory_criterion": "FTB KillTask：bosses_of_mass_destruction:void_blossom ×1",
+      "acquisition_and_entry": {
+        "mode": "natural_structure",
+        "natural_spawn_enabled": true,
+        "dimension": "overworld",
+        "structure_ids": [
+          "bosses_of_mass_destruction:void_blossom"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 350.0,
+          "armor": 4.0,
+          "attack": 12.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "注意地面危险与可停留区域，先取得连续的安全移动路径，再把输出接入进攻间隙。",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "bosses_of_mass_destruction:void_thorn",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "ef_adaptation_status",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "locator": "kubejs/server_scripts/trade_guarantee.js",
+        "structure_ids": "docs/data/结构资源索引.csv"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s20",
+      "slot": "S20",
+      "role": "side_soul",
+      "name_zh": "审判者古达",
+      "entity_id": "slu:boss_gundyr",
+      "mod_namespace": "slu",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_SOUL_boss_gundyr",
+      "v6_quest_id": "v6:side/souls/e6_soul_boss_gundyr",
+      "victory_criterion": "FTB KillTask：slu:boss_gundyr ×1",
+      "acquisition_and_entry": {
+        "mode": "dual_pool_summon_ticket",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld (arena)",
+        "structure_ids": [
+          "随机召唤券双池（野刷/封印石禁用）"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "日课池与悬赏池每队每池 24h 首胜随机召唤券（封印石已禁用）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 125.0,
+          "armor": 0.0,
+          "attack": 1.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "先熟悉长兵器覆盖的正面区域，保留撤离余量。封印石与自然野刷在本包禁用，等待正式定点或随机券挑战入口。",
+        "ef_adaptation_status": "存在包内资源参考：['slu_9990.3.1.20.1-remade.jar!/data/slu/epicfight_mobpatch/boss_gundyr.json']（实际格挡/处决仍待实机验收）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "slu:gundyr_axespear",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "dual_pool": "docs/HANDOVER.md (2026-10-04/10-11 裁决) & kubejs/server_scripts/svs_spawn_control.js"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s21",
+      "slot": "S21",
+      "role": "side_soul",
+      "name_zh": "狼骑亚尔特留斯",
+      "entity_id": "slu:boss_artorias",
+      "mod_namespace": "slu",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_SOUL_boss_artorias",
+      "v6_quest_id": "v6:side/souls/e6_soul_boss_artorias",
+      "victory_criterion": "FTB KillTask：slu:boss_artorias ×1",
+      "acquisition_and_entry": {
+        "mode": "dual_pool_summon_ticket",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld (arena)",
+        "structure_ids": [
+          "随机召唤券双池（野刷/封印石禁用）"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "日课池与悬赏池每队每池 24h 首胜随机召唤券（封印石已禁用）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 150.0,
+          "armor": 0.0,
+          "attack": 1.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "高速人形对手面前，先等完整收招再反击。入口开放后按实际挑战提示准备，别用相似姓名或另一实体代交。",
+        "ef_adaptation_status": "存在包内资源参考：['slu_9990.3.1.20.1-remade.jar!/data/slu/epicfight_mobpatch/boss_artorias.json']（实际格挡/处决仍待实机验收）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "slu:artorias_soul",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "dual_pool": "docs/HANDOVER.md (2026-10-04/10-11 裁决) & kubejs/server_scripts/svs_spawn_control.js"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s22",
+      "slot": "S22",
+      "role": "side_soul",
+      "name_zh": "奴隶骑士盖尔",
+      "entity_id": "slu:boss_gael",
+      "mod_namespace": "slu",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_SOUL_boss_gael",
+      "v6_quest_id": "v6:side/souls/e6_soul_boss_gael",
+      "victory_criterion": "FTB KillTask：slu:boss_gael ×1",
+      "acquisition_and_entry": {
+        "mode": "dual_pool_summon_ticket",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld (arena)",
+        "structure_ids": [
+          "随机召唤券双池（野刷/封印石禁用）"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "日课池与悬赏池每队每池 24h 首胜随机召唤券（封印石已禁用）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 230.0,
+          "armor": 0.0,
+          "attack": 1.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "长战需要稳定补给与耐力管理；不要在末段突然改变熟悉的打法。当前等待正式挑战入口，不要求管理命令游玩。",
+        "ef_adaptation_status": "存在包内资源参考：['slu_9990.3.1.20.1-remade.jar!/data/slu/epicfight_mobpatch/boss_gael.json']（实际格挡/处决仍待实机验收）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "slu:gael_soul",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "dual_pool": "docs/HANDOVER.md (2026-10-04/10-11 裁决) & kubejs/server_scripts/svs_spawn_control.js"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s23",
+      "slot": "S23",
+      "role": "side_soul",
+      "name_zh": "远古战士",
+      "entity_id": "slu:boss_ancient_warrior",
+      "mod_namespace": "slu",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S23",
+      "v6_quest_id": "v6:side/souls/e6_v4_s23",
+      "victory_criterion": "FTB KillTask：slu:boss_ancient_warrior ×1",
+      "acquisition_and_entry": {
+        "mode": "dual_pool_summon_ticket",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld (arena)",
+        "structure_ids": [
+          "随机召唤券双池（野刷/封印石禁用）"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "日课池与悬赏池每队每池 24h 首胜随机召唤券（封印石已禁用）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 370.0,
+          "armor": 0.0,
+          "attack": 1.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "选择已经练熟的武器，先观察距离再尝试输出。魂类材料层级须按配方区分，基础魂不能当作高阶魂替代。",
+        "ef_adaptation_status": "存在包内资源参考：['slu_9990.3.1.20.1-remade.jar!/data/slu/epicfight_mobpatch/boss_ancient_warrior.json']（实际格挡/处决仍待实机验收）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "slu:ancient_warrior_helmet",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "dual_pool": "docs/HANDOVER.md (2026-10-04/10-11 裁决) & kubejs/server_scripts/svs_spawn_control.js"
+      }
+    },
+    {
+      "boss_id": "svs:boss/s24",
+      "slot": "S24",
+      "role": "side_soul",
+      "name_zh": "猎龙铠甲",
+      "entity_id": "slu:boss_dragon_slayer_armour",
+      "mod_namespace": "slu",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": "E6_V4_S24",
+      "v6_quest_id": "v6:side/souls/e6_v4_s24",
+      "victory_criterion": "FTB KillTask：slu:boss_dragon_slayer_armour ×1",
+      "acquisition_and_entry": {
+        "mode": "dual_pool_summon_ticket",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld (arena)",
+        "structure_ids": [
+          "随机召唤券双池（野刷/封印石禁用）"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": true,
+        "locator_method": "日课池与悬赏池每队每池 24h 首胜随机召唤券（封印石已禁用）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": 190.0,
+          "armor": 0.0,
+          "attack": 1.0,
+          "basis": "2026-10-16 历史静态表快照（仅作参考，非当前运行态平衡实测）"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": true,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (RP_IMMUNE_PREFIX / RP_IMMUNE_EXACT)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "对重甲长战先保住耐力与站位，再寻找适合当前武器的间隙。定点和随机券路线开放后再进行正式挑战。",
+        "ef_adaptation_status": "存在包内资源参考：['slu_9990.3.1.20.1-remade.jar!/data/slu/epicfight_mobpatch/boss_dragon_slayer_armour.json']（实际格挡/处决仍待实机验收）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [
+          {
+            "item_id": "slu:dragon_slayer_helmet",
+            "name": "关联线索物/战利品图标候选（具体掉率待实测）",
+            "tier": "待核实",
+            "kind": "candidate",
+            "source": "questbook_v5_boss_dossiers.json"
+          }
+        ],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "partial_pending_runtime",
+      "unverified_fields": [
+        "biomes",
+        "phase_transitions",
+        "summon_materials"
+      ],
+      "field_evidence": {
+        "historical_static_stats": "docs/data/制作资料汇总.json",
+        "dual_pool": "docs/HANDOVER.md (2026-10-04/10-11 裁决) & kubejs/server_scripts/svs_spawn_control.js"
+      }
+    },
+    {
+      "boss_id": "svs:boss/mod9_hb",
+      "slot": "MOD9-HB",
+      "role": "mod9_reserved",
+      "name_zh": "Hadean Breathe 三候选（Enforcer / Smasher / Blaster）",
+      "entity_id": "hadean_breathe:hadean_enforcer",
+      "mod_namespace": "hadean_breathe",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": null,
+      "v6_quest_id": null,
+      "victory_criterion": "待接入任务后定型",
+      "acquisition_and_entry": {
+        "mode": "frozen_worldgen_pending_entry",
+        "natural_spawn_enabled": false,
+        "dimension": "minecraft:the_nether",
+        "structure_ids": [
+          "hadean_breathe:enforcer_arena / blackstone_temple (自然生成冻结)"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": false,
+        "locator_method": "待地图/EF 交付受控取得链（自然生成已由 svs_mods9_freeze 冻结）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": "待核实",
+          "armor": "待核实",
+          "attack": "待核实",
+          "basis": "本地采样表暂无该实体静态数值"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "待实机看样补充",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [
+        "biomes",
+        "controlled_acquisition_chain",
+        "ef_adaptation_status",
+        "historical_static_stats",
+        "phase_transitions",
+        "summon_materials",
+        "verified_drops"
+      ],
+      "field_evidence": {
+        "worldgen_freeze": "docs/data/模组9入包清单_2026-10-31.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/mod9_bod",
+      "slot": "MOD9-BOD",
+      "role": "mod9_reserved",
+      "name_zh": "龙之书（Book of Dragons）古翼龙巢",
+      "entity_id": "bookofdragons:multi_species_reserved",
+      "mod_namespace": "bookofdragons",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": null,
+      "v6_quest_id": null,
+      "victory_criterion": "待接入任务后定型",
+      "acquisition_and_entry": {
+        "mode": "frozen_worldgen_pending_entry",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld",
+        "structure_ids": [
+          "bookofdragons:roost_barrens/cave/cliff/glade/wetland (自然生成冻结)"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": false,
+        "locator_method": "待地图/EF 交付受控取得链（自然生成已由 svs_mods9_freeze 冻结）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": "待核实",
+          "armor": "待核实",
+          "attack": "待核实",
+          "basis": "本地采样表暂无该实体静态数值"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "待实机看样补充",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [
+        "biomes",
+        "controlled_acquisition_chain",
+        "ef_adaptation_status",
+        "historical_static_stats",
+        "phase_transitions",
+        "summon_materials",
+        "verified_drops"
+      ],
+      "field_evidence": {
+        "worldgen_freeze": "docs/data/模组9入包清单_2026-10-31.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/mod9_cs",
+      "slot": "MOD9-CS",
+      "role": "mod9_reserved",
+      "name_zh": "Celestisynth（天神剑技）星陨名器断层",
+      "entity_id": "celestisynth:star_weapons_reserved",
+      "mod_namespace": "celestisynth",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": null,
+      "v6_quest_id": null,
+      "victory_criterion": "待接入任务后定型",
+      "acquisition_and_entry": {
+        "mode": "frozen_worldgen_pending_entry",
+        "natural_spawn_enabled": false,
+        "dimension": "overworld / nether / end",
+        "structure_ids": [
+          "celestisynth biome modifiers (自然生成冻结)"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": false,
+        "locator_method": "待地图/EF 交付受控取得链（自然生成已由 svs_mods9_freeze 冻结）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": "待核实",
+          "armor": "待核实",
+          "attack": "待核实",
+          "basis": "本地采样表暂无该实体静态数值"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "待实机看样补充",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [
+        "biomes",
+        "controlled_acquisition_chain",
+        "ef_adaptation_status",
+        "historical_static_stats",
+        "phase_transitions",
+        "summon_materials",
+        "verified_drops"
+      ],
+      "field_evidence": {
+        "worldgen_freeze": "docs/data/模组9入包清单_2026-10-31.json"
+      }
+    },
+    {
+      "boss_id": "svs:boss/mod9_stm",
+      "slot": "MOD9-STM",
+      "role": "mod9_reserved",
+      "name_zh": "Super-Tier Magic（越界秘术残章）",
+      "entity_id": "flametalisman:super_tier_reserved",
+      "mod_namespace": "flametalisman",
+      "excluded_entities": [],
+      "ftb_v61_quest_key": null,
+      "v6_quest_id": null,
+      "victory_criterion": "待接入任务后定型",
+      "acquisition_and_entry": {
+        "mode": "frozen_worldgen_pending_entry",
+        "natural_spawn_enabled": false,
+        "dimension": "待核实",
+        "structure_ids": [
+          "无自然结构（保守配置已装，未开放任务获取）"
+        ],
+        "biomes": "待核实",
+        "summon_materials": "待核实（若该模组结构内需专属祭坛/唤醒物，待实机核验）",
+        "repeatable": false,
+        "locator_method": "待地图/EF 交付受控取得链（自然生成已由 svs_mods9_freeze 冻结）"
+      },
+      "combat_profile": {
+        "historical_static_stats": {
+          "hp": "待核实",
+          "armor": "待核实",
+          "attack": "待核实",
+          "basis": "本地采样表暂无该实体静态数值"
+        },
+        "ranged_ground_immunity": {
+          "immune_when_grounded": false,
+          "ground_ranged_mult": 0.5,
+          "airborne_or_water_mult": 2.0,
+          "rule_source": "kubejs/startup_scripts/svs_damage.js (通用远程方向结算)"
+        },
+        "phase_transitions": "待核实（本地资料未记录详细阶段血量阈值）",
+        "combat_traits": "待实机看样补充",
+        "ef_adaptation_status": "待核实（无假定全适配承诺，遵照 docs/EF适配现状与动画管线.md）",
+        "hazards_and_warnings": []
+      },
+      "loot_and_usage": {
+        "verified_drops": [],
+        "downstream_usage": "计入对应武库全鉴/支线军资或战利品收集，绝不卡主线。"
+      },
+      "verification_status": "pending_entry_or_install",
+      "unverified_fields": [
+        "biomes",
+        "controlled_acquisition_chain",
+        "ef_adaptation_status",
+        "historical_static_stats",
+        "phase_transitions",
+        "summon_materials",
+        "verified_drops"
+      ],
+      "field_evidence": {
+        "worldgen_freeze": "docs/data/模组9入包清单_2026-10-31.json"
+      }
+    }
+  ]
+}

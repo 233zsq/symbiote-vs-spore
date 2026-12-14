@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://svs.local/schemas/art_ui_manifest_v6.schema.json",
+  "title": "SvS v6 Art & UI Manifest",
+  "type": "object",
+  "required": ["schema_version", "assets", "missing_boss_portrait_sources"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["asset_id", "category", "path", "width", "height", "mode", "generator", "usage"]
+      }
+    },
+    "missing_boss_portrait_sources": { "type": "array" }
+  }
+}

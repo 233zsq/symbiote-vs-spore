@@ -1,0 +1,40 @@
+{
+  "id": "svs:bounty_spore_cleanup",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "bounty_spore_cleanup",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "bounty_spore_cleanup",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "出村顺手削薄菌潮？行啊，按你亲自砍死的数算——炮塔打死的不算你的猎物，但也替村里省心！"
+      },
+      "choices": [
+        {
+          "choiceId": "bsc_ok",
+          "text": {
+            "mode": "literal",
+            "value": "接下清剿悬赏"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bounty_spore_cleanup"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

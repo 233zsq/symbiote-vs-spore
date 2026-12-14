@@ -1,0 +1,119 @@
+{
+  "id": "svs:dlg_02",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "dlg_02_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_02_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "沈默让你过来的？啧，两手空空就敢在石板路上晃悠，命可真硬。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_02_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_02_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_02_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "听好了外乡人：在这鬼地方挥刀跟老黄历不一样——先学会切开架势、看清体力、留一手翻滚，再去村口拿真菌残魂跟大伙儿换料。这口§6匠魂炉§r先借你开张，奇遇的神兵可遇不可求，但这口炉子永远能保住你的下限。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg02_coin",
+          "text": {
+            "mode": "literal",
+            "value": "“真菌残魂？你们拿怪物身上掉的东西当钱用？”"
+          },
+          "nextNodeId": "dlg_02_r1"
+        },
+        {
+          "choiceId": "dlg02_meteor",
+          "text": {
+            "mode": "literal",
+            "value": "“炉子我收下了。那颗黑陨石附近有什么危险？”"
+          },
+          "nextNodeId": "dlg_02_r2"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_02_r1",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "废话！这大陆上压着七八个死掉王朝的金币，谁认得清哪个能花？唯独从腐败手里抠出来的残魂，全村人都认账。攒够了去跟工匠、制图师换家伙，早点把村外那颗黑陨石踩明白！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg02_r1_end",
+          "text": {
+            "mode": "literal",
+            "value": "明白，开炉铸铁"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_02"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_02_r2",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "谁知道呢，靠近过的人回来全说听见石头里有心跳声。怕死就先在村口攒套像样的甲，不怕死现在就沿着路网往村外环带摸过去。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg02_r2_end",
+          "text": {
+            "mode": "literal",
+            "value": "整备出发"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_02"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

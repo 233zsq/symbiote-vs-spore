@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m05",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 7,
+  "displayName": {
+    "mode": "literal",
+    "value": "M05 · 蛇龙执战者"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "夺下矿道还不够，蛇龙执战者控制着通往旧遗迹的边疆要道。绕路只会让补给线越拉越长。 古族以武技守住要道。用身法、格挡与短连段撕开防线，把运输线路接向遗迹。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M05 · 蛇龙执战者"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m05",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 蛇龙执战者"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

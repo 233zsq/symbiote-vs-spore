@@ -1,0 +1,82 @@
+{
+  "id": "svs:bdlg_m14",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "冥骸之主·卡玛斯"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "冥骸之主·卡玛斯"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "血肉终会生蛆，繁花终会发霉。唯有褪尽皮囊、归于我之白骨秩序，方能在这片腐烂残界里永垂不朽！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5净挑没肉的骨头夸……他要是知道这世界连石头都会折叠，怕是要气得重新活过来。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "躲进棺材里确实不会生病，但活人守着火种，可不是为了早早把自己晒成白骨。"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_2_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m14"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

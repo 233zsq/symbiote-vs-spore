@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m02",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 2,
+  "displayName": {
+    "mode": "literal",
+    "value": "M02 · 岩壳巨兽"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "第一场胜利让共生体尝到强者的血肉，但火种周围还没有可靠的外层防线。岩壳巨兽正好带着你需要的重装骨材。 厚甲是它横行荒野的本钱，击碎甲壳，骨材就能进入你的熔炉与要塞。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M02 · 岩壳巨兽"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m02",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 岩壳巨兽"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

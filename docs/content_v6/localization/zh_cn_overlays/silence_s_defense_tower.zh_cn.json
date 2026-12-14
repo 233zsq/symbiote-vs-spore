@@ -1,0 +1,12 @@
+{
+  "gui.silence_s_defense_tower.how.label_empty": "x2",
+  "gui.silence_s_defense_tower.how.label_x15": "x15",
+  "gui.silence_s_defense_tower.how.label_x162": "x16",
+  "gui.silence_s_defense_tower.how.label_x163": "x16",
+  "gui.silence_s_defense_tower.how.label_x4": "x4",
+  "gui.silence_s_defense_tower.how.label_x8": "x16",
+  "gui.silence_s_defense_tower.how.label_xx": "x16",
+  "gui.silence_s_defense_tower.how.label_xxxx": "xxxx",
+  "itemGroup.tabdj": "军工构件与道具",
+  "itemGroup.tabsilence_s_defense_tower": "静默防御炮塔"
+}

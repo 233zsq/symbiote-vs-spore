@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://svs.local/schemas/boss_dossier_v6.schema.json",
+  "title": "SvS v6 Boss Compendium Entry",
+  "type": "object",
+  "required": [
+    "boss_id",
+    "slot",
+    "role",
+    "name_zh",
+    "entity_id",
+    "mod_namespace",
+    "excluded_entities",
+    "ftb_v61_quest_key",
+    "v6_quest_id",
+    "victory_criterion",
+    "acquisition_and_entry",
+    "combat_profile",
+    "loot_and_usage",
+    "verification_status",
+    "unverified_fields",
+    "field_evidence"
+  ],
+  "properties": {
+    "boss_id": { "type": "string" },
+    "slot": { "type": "string" },
+    "role": {
+      "type": "string",
+      "enum": ["main", "ecology", "bounty", "side_hunt", "side_soul", "side_expedition", "mod9_reserved"]
+    },
+    "name_zh": { "type": "string" },
+    "entity_id": { "type": "string" },
+    "mod_namespace": { "type": "string" },
+    "excluded_entities": { "type": "array", "items": { "type": "string" } },
+    "ftb_v61_quest_key": { "type": ["string", "null"] },
+    "v6_quest_id": { "type": ["string", "null"] },
+    "victory_criterion": { "type": "string" },
+    "acquisition_and_entry": {
+      "type": "object",
+      "required": ["mode", "natural_spawn_enabled", "dimension", "structure_ids", "biomes", "summon_materials", "repeatable", "locator_method"]
+    },
+    "combat_profile": {
+      "type": "object",
+      "required": ["historical_static_stats", "ranged_ground_immunity", "phase_transitions", "combat_traits", "ef_adaptation_status", "hazards_and_warnings"]
+    },
+    "loot_and_usage": {
+      "type": "object",
+      "required": ["verified_drops", "downstream_usage"]
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["verified_static", "partial_pending_runtime", "pending_entry_or_install"]
+    },
+    "unverified_fields": { "type": "array", "items": { "type": "string" } },
+    "field_evidence": { "type": "object" }
+  }
+}

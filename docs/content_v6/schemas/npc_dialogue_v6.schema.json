@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://svs.local/schemas/npc_dialogue_v6.schema.json",
+  "title": "SvS v6 Framework-Agnostic Dialogue IR",
+  "type": "object",
+  "required": ["ir_version", "target_runtime", "nodes"],
+  "properties": {
+    "ir_version": { "type": "string", "const": "svs-arc-ir-1.0" },
+    "target_runtime": { "type": "string" },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["node_id", "speaker_id", "ui_style", "conditions", "text_lines", "choices"],
+        "properties": {
+          "node_id": { "type": "string" },
+          "speaker_id": { "type": "string" },
+          "ui_style": { "type": "string", "enum": ["standard", "symbiote_crack", "crimson_glitch", "golden_finale", "telegraph_cyan"] },
+          "conditions": { "type": "object" },
+          "text_lines": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "choices": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["choice_id", "label", "next_node", "set_flags", "actions", "never_locks_mainline"],
+              "properties": {
+                "choice_id": { "type": "string" },
+                "label": { "type": "string" },
+                "next_node": { "type": ["string", "null"] },
+                "set_flags": { "type": "object" },
+                "actions": { "type": "array", "items": { "type": "string" } },
+                "never_locks_mainline": { "type": "boolean", "const": true }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

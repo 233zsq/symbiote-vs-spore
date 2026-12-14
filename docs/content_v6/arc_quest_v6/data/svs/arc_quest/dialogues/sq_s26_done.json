@@ -1,0 +1,40 @@
+{
+  "id": "svs:sq_s26_done",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "sq_s26_done",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "sq_s26_done",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "漂亮！这台猎犬的索敌芯片居然还没烧焦——拿去换补给吧，下回碰见湮灭构造体你心里肯定更有底！"
+      },
+      "choices": [
+        {
+          "choiceId": "s26_done",
+          "text": {
+            "mode": "literal",
+            "value": "领取军工补给"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_sq_s26_done"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

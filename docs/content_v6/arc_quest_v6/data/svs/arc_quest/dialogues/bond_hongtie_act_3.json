@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_hongtie_act_3",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（从怀里摸出一枚焦黑的铁穹金属工牌，随手丢进滚烫的匠魂熔炉，听着它化作一缕青烟）§r\n好了，第四残页的烂账总算烧干净了！\n刚才红框照到村口的时候，说不怕那是吹牛——但我手里攥着锤子，心里居然特别稳。因为我知道，这次站在防线前面的不是冷冰冰的铁主脑，是你这个疯子。\n走吧！剩下的硬仗，老娘的炉火给你兜底到底！"
+      },
+      "choices": [
+        {
+          "choiceId": "line_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_hongtie_act_3"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

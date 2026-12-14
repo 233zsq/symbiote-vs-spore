@@ -1,0 +1,133 @@
+{
+  "id": "svs:dlg_01",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "dlg_01_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_01_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "你是从石板路那头走过来的？……真稀奇。上个月那条路通向的明明是一座沉进雪里的矿镇，这礼拜却接上了你的落脚处。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_01_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_01_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_01_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "别拿看疯子的眼神看我。在这片地界上，昨天还在的松林，今天可能挨着一千年前的兵工厂。唯一没变过的东西只有两件：村里这盏§6火种§r，还有隔阵子就从地缝里爬出来的霉菌。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg01_curious",
+          "text": {
+            "mode": "literal",
+            "value": "“‘接上了’是什么意思？这地方的地形会自己拼起来？”"
+          },
+          "nextNodeId": "dlg_01_r1",
+          "actions": [
+            {
+              "type": "set_variable",
+              "key": "svs_tone",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg01_pragmatic",
+          "text": {
+            "mode": "literal",
+            "value": "“我对怪谈没兴趣。给我火种和路标，怎么活我自己算。”"
+          },
+          "nextNodeId": "dlg_01_r2",
+          "actions": [
+            {
+              "type": "set_variable",
+              "key": "svs_tone",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_01_r1",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "不是地形在走，是那些早该结束的日子舍不得散，全都折在一起压到我们头上了。先去熔炉找红铁拿套趁手家伙，再往村外环带找找那颗黑陨石。我的灯照不透那东西，说明它也不属于这堆烂旧账。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg01_r1_end",
+          "text": {
+            "mode": "literal",
+            "value": "收下线索，前往工坊与坠星坡"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_01"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_01_r2",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（轻轻笑了一声，把火种契印推到你掌心）§r 也好。在这地方，想得太明白的人反而死得早。拿好火种——只要村里的灯还亮着，炉子和交易台就一直为你开着门。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg01_r2_end",
+          "text": {
+            "mode": "literal",
+            "value": "接过火种，继续整备"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_01"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
