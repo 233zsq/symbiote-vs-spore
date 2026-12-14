@@ -1,0 +1,61 @@
+{
+  "id": "svs:bdlg_m10",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "下界骑士·赫尔瓦"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "下界骑士·赫尔瓦"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "焦土之外皆为病灶！凡尚带血肉之躯者，皆须以烈焰涤净——休想踏入圣火防线半步！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "听见没？连活人带霉菌一块儿烧——第三残页这帮铁罐头脑子全被火烤糊了！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m10"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

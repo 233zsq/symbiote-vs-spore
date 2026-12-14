@@ -1,0 +1,40 @@
+{
+  "id": "svs:sq_s25_done",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "sq_s25_done",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "sq_s25_done",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b孤殿信号静默。经核验，圣堂门后并无被囚之物——该骑士已独自守卫空房间逾数百年。高阶防护赏格已拨付。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "s25_done",
+          "text": {
+            "mode": "literal",
+            "value": "领取赏格"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_sq_s25_done"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

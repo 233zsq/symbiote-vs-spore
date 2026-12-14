@@ -1,0 +1,1320 @@
+{
+  "ir_version": "svs-arc-ir-1.0",
+  "target_runtime": "ArcQuest (exact datapack schema pending GPT confirmation) / FTB fallback",
+  "nodes": [
+    {
+      "node_id": "DLG-01",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {
+        "act": "prologue",
+        "trigger": "arrive_village"
+      },
+      "text_lines": [
+        "你是从石板路那头走过来的？……真稀奇。上个月那条路通向的明明是一座沉进雪里的矿镇，这礼拜却接上了你的落脚处。",
+        "别拿看疯子的眼神看我。在这片地界上，昨天还在的松林，今天可能挨着一千年前的兵工厂。唯一没变过的东西只有两件：村里这盏&6火种&r，还有隔阵子就从地缝里爬出来的霉菌。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg01_curious",
+          "label": "“‘接上了’是什么意思？这地方的地形会自己拼起来？”",
+          "next_node": "DLG-01-R1",
+          "set_flags": {
+            "svs_tone": "curious"
+          },
+          "actions": [
+            "refresh_tracker:prologue_forge_meteor"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg01_pragmatic",
+          "label": "“我对怪谈没兴趣。给我火种和路标，怎么活我自己算。”",
+          "next_node": "DLG-01-R2",
+          "set_flags": {
+            "svs_tone": "pragmatic"
+          },
+          "actions": [
+            "refresh_tracker:prologue_forge_meteor"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-01-R1",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "不是地形在走，是那些早该结束的日子舍不得散，全都折在一起压到我们头上了。先去熔炉找红铁拿套趁手家伙，再往村外环带找找那颗黑陨石。我的灯照不透那东西，说明它也不属于这堆烂旧账。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg01_r1_end",
+          "label": "收下线索，前往工坊与坠星坡",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "unlock_quest:v6:main/prologue/e6_v4a_forge"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-01-R2",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "&7&o（轻轻笑了一声，把火种契印推到你掌心）&r 也好。在这地方，想得太明白的人反而死得早。拿好火种——只要村里的灯还亮着，炉子和交易台就一直为你开着门。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg01_r2_end",
+          "label": "接过火种，继续整备",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "unlock_quest:v6:main/prologue/e6_v4a_forge"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-02",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {
+        "act": "prologue"
+      },
+      "text_lines": [
+        "沈默让你过来的？啧，两手空空就敢在石板路上晃悠，命可真硬。",
+        "听好了外乡人：在这鬼地方挥刀跟老黄历不一样——先学会切开架势、看清体力、留一手翻滚，再去村口拿真菌残魂跟大伙儿换料。这口&6匠魂炉&r先借你开张，奇遇的神兵可遇不可求，但这口炉子永远能保住你的下限。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg02_coin",
+          "label": "“真菌残魂？你们拿怪物身上掉的东西当钱用？”",
+          "next_node": "DLG-02-R1",
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg02_meteor",
+          "label": "“炉子我收下了。那颗黑陨石附近有什么危险？”",
+          "next_node": "DLG-02-R2",
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-02-R1",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "废话！这大陆上压着七八个死掉王朝的金币，谁认得清哪个能花？唯独从腐败手里抠出来的残魂，全村人都认账。攒够了去跟工匠、制图师换家伙，早点把村外那颗黑陨石踩明白！"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg02_r1_end",
+          "label": "明白，开炉铸铁",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "guide:tinkers_smeltery"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-02-R2",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "谁知道呢，靠近过的人回来全说听见石头里有心跳声。怕死就先在村口攒套像样的甲，不怕死现在就沿着路网往村外环带摸过去。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg02_r2_end",
+          "label": "整备出发",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "guide:meteor_ring_400_800"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-03",
+      "speaker_id": "svs:sys_symbiote",
+      "ui_style": "symbiote_crack",
+      "conditions": {
+        "trigger": "symbiote_attached"
+      },
+      "text_lines": [
+        "&5……真吵。这片土地像十几个死掉的梦境塞在同一口棺材里，到处都是发霉的甜腻味。&r",
+        "&5只有你挺安静。你的血里没有旧时代的锈味，这片世界的账本上也没写你的名字——跟我一样。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg03_deal",
+          "label": "“你钻进我身体里，是想吃掉我，还是想做笔交易？”",
+          "next_node": "DLG-03-R1",
+          "set_flags": {
+            "svs_sym_stance": "deal"
+          },
+          "actions": [
+            "milestone:1_outside_registry"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg03_dom",
+          "label": "“不管你是什么，待在我体内就得按我的规矩来。”",
+          "next_node": "DLG-03-R2",
+          "set_flags": {
+            "svs_sym_stance": "dominate"
+          },
+          "actions": [
+            "milestone:1_outside_registry"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-03-R1",
+      "speaker_id": "svs:sys_symbiote",
+      "ui_style": "symbiote_crack",
+      "conditions": {},
+      "text_lines": [
+        "&5把你吃成一具空壳，我就和外面那群长蘑菇的腐肉没两样了。那太蠢。你去猎杀挤在这片土地上的硬骨头，我替你扛住腐烂、磨尖爪牙——至于以后谁说了算，看你活到哪一天。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg03_r1_end",
+          "label": "回村同步零号罗盘",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-03-R2",
+      "speaker_id": "svs:sys_symbiote",
+      "ui_style": "symbiote_crack",
+      "conditions": {},
+      "text_lines": [
+        "&7&o（视野边缘掠过一道低沉紫光）&r &5好脾气。上回试图对我立规矩的家伙，骨头早就烂进陨石坑了。希望你的刀，和你的嘴一样硬。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg03_r2_end",
+          "label": "收束气息，返回据点",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-04",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {
+        "trigger": "prologue_complete"
+      },
+      "text_lines": [
+        "&b嘀——检索个体档案……检索失败。未登记生命体（附带未知高活性异质寄生物）。&r",
+        "&b警告：本大陆地表存在多处严重年代重叠。常规星图已作废，正在移交便携呼叫终端【测绘敕牌】概念协议——无论身处哪处断层，呼叫本机即可校准路线与悬赏档案。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg04_target",
+          "label": "“你能定位荒野里那些最危险的目标？”",
+          "next_node": "DLG-04-R1",
+          "set_flags": {},
+          "actions": [
+            "open_stage:1"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg04_siege",
+          "label": "“顺便告诉我，村里说的七日菌潮到底是什么规律？”",
+          "next_node": "DLG-04-R2",
+          "set_flags": {},
+          "actions": [
+            "open_stage:1"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-04-R1",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {},
+      "text_lines": [
+        "&b肯定。首条异常生物信号已锁定于村外林线——编号 M01，锐爪兽。建议备妥补给后前往清理。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg04_r1_end",
+          "label": "开启阶段 Ⅰ · 错位生态",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-04-R2",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {},
+      "text_lines": [
+        "&b驻留据点期间，腐败菌潮按活跃周期冲击火种锚点；离村远征时计时暂缓。请务必留意界面倒计时，并尽快协助红铁架设自动炮塔。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg04_r2_end",
+          "label": "记下规则，进入阶段 Ⅰ",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-05",
+      "speaker_id": "svs:sys_symbiote",
+      "ui_style": "symbiote_crack",
+      "conditions": {
+        "after": "M01"
+      },
+      "text_lines": [
+        "&5不错。没有胡乱挥刀，也没把后背亮给畜生。&r",
+        "&5顺着这股血气往岩谷那边看——有块披着古老石壳的大块头正在把山坡踩得嗡嗡响。红铁那个女工匠不是正缺硬骨头搭城防吗？去把那东西敲碎。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg05_go",
+          "label": "“正有此意。下一个目标——岩壳巨兽。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M02",
+            "open_careers:collector,smith,symbiote"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg05_breathe",
+          "label": "“先让我喘口气，顺便看看武库里多了什么好东西。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M02",
+            "open_careers:collector,smith,symbiote"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-06",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {
+        "after": "M02"
+      },
+      "text_lines": [
+        "哟，还真让你把那块会走路的山头砸碎了？啧，这甲片里的晶纹根本不是这一纪的地层，但硬度邪门得要命！",
+        "别光顾着挥刀了——把这套&6一级驱动核心、基础箭塔、计数器跟回收手套&r摸熟，在村口高处架起来。下回菌潮冲进射界，咱们坐墙头听响！"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg06_iff",
+          "label": "“炮塔会误伤村里的火种村民或咱们自己吗？”",
+          "next_node": "DLG-06-R1",
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg06_go",
+          "label": "“明白。这就去布防，顺手把荒漠那头大虫子收拾了。”",
+          "next_node": "DLG-06-R2",
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-06-R1",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "敌我模式和站位你自己盯着点！弹药、维修站和升级台后面也得跟上。去荒漠把那头带电的沙行雷虫宰了，咱们就能把据点火力往上再顶一格！"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg06_r1_end",
+          "label": "接下炮塔器材并追踪 M03",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M03"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-06-R2",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "痛快！对了，要是路过悬崖看见天上盘着大龙，可别傻乎乎拿木剑去捅——先去翻翻古翼观察档案！"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg06_r2_end",
+          "label": "布防并前往荒漠",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M03"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-07",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {
+        "after": "phase1_complete"
+      },
+      "text_lines": [
+        "&b[零号罗盘] 滴——阶段Ⅰ三份荒野样本比对完成。锐爪兽、岩壳巨兽、沙行雷虫所属地质年代相差逾三万载，却共存于距据点不足千格的同一地表层。&r",
+        "听见了吧？炮塔能替我们守住村墙，却挡不住墙外的时间继续发疯。再往远走，山岭、古道、遗迹高台和冰海尽头，还蹲着好几个不肯承认时代已经结束的旧世主子。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg07_pragmatic",
+          "label": "“行，反正留着他们堵矿路和海路，据点也扩不出去。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "open_stage:2"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg07_bold",
+          "label": "“我倒想看看，几千年前的旧王见了现代炮塔和共生体会是什么表情。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "open_stage:2"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-08",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {
+        "act": "stage_2"
+      },
+      "text_lines": [
+        "&b滴——已检索到四处高能孤岛信号：山岭矿霸（M04）、异族封边执战者（M05）、旧文明高台构造体（M06）、以及铭牌风化的遗迹重卫（M07）。&r",
+        "&b另：测绘仪边缘偶发捕获到一处未粘合主世界的游离裂隙（二轮天空／S01）。该区域非主线必经，但藏有独立异域资源，可自行决定是否远征。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg08_main",
+          "label": "“先集中火力打通主大陆这四处断层。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M04,M05,M06,M07"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg08_s01",
+          "label": "“二轮天空听着挺有意思，给我留个支线标记。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M04,M05,M06,M07",
+            "pin_side:S01"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-09",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {
+        "after": "M06"
+      },
+      "text_lines": [
+        "哈！你真把云筑魔像给拆回来了！看看这内部传动结构——当年造出它的工坊怕不是比咱们这儿先进整整两个纪元！",
+        "不过我先丑话说在前头：拿回来的高阶核心金贵得很。你是打算直接投进防线升级炮塔核心，还是先拍出一座&6研究台&r打开更深一层的军工图纸？一块料可没法同时当两块花！"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg09_def",
+          "label": "“先稳住防线，能打赢下一轮围城最实在。”",
+          "next_node": null,
+          "set_flags": {
+            "svs_golem_choice": "defense"
+          },
+          "actions": [
+            "grant_core_tip:defense"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg09_res",
+          "label": "“直接开研究台，我要看看旧文明到底藏了什么重火力。”",
+          "next_node": null,
+          "set_flags": {
+            "svs_golem_choice": "research"
+          },
+          "actions": [
+            "grant_core_tip:research"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-10",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {
+        "after": "M08"
+      },
+      "text_lines": [
+        "&b[零号罗盘] 滴——冰海沉船航志解析完毕：该舰队向四个方向连续航行一百四十日，每次都在浓雾尽头撞回同一座冰峡。结论：当前大陆确认为【归档挂起态 · 折叠残界】。&r",
+        "&7&o（沈默手中油灯的火苗剧烈晃动了一下）&r 折叠残界……难怪。他们不是在等我们去打，他们是被困在了早该翻篇的旧页里。而真菌，就是书页受潮后长出来的霉斑。",
+        "&5[异物] 终于猜到一半了。可这还不是最怪的——一块早就该烂透归零的废界，到底是什么东西像钉子一样把它硬生生卡到了今天？&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg10_why",
+          "label": "“如果整片世界都在发霉，我们守住火种还有什么意义？”",
+          "next_node": "DLG-10-R1",
+          "set_flags": {},
+          "actions": [
+            "open_stage:3",
+            "spawn_npc:svs:npc_faceless"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg10_rewrite",
+          "label": "“既然旧页早就过期了，那就把赖着不走的旧神全清干净，换我们写新页。”",
+          "next_node": "DLG-10-R2",
+          "set_flags": {},
+          "actions": [
+            "open_stage:3",
+            "spawn_npc:svs:npc_faceless"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-10-R1",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "因为只要这盏火还亮着，村里人的明天就还连着今天。顺便，村外路碑旁刚刚站了个戴白面具的怪人，他说他在等你。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg10_r1_end",
+          "label": "前往外围路碑见无面抄录者",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-10-R2",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "好一股不认命的狠劲。去村外见见那位新来的【无面抄录者】吧——还有，小心林子里刚刚盯上你的猎人。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg10_r2_end",
+          "label": "迎向阶段 Ⅲ",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-11",
+      "speaker_id": "svs:npc_faceless",
+      "ui_style": "standard",
+      "conditions": {
+        "act": "stage_3"
+      },
+      "text_lines": [
+        "别紧张，名册外之人。我不拔剑，也不效忠任何死去的王朝。我只负责抄录这片残界里“本不该留存下来的名字”。",
+        "冰海的雾散了，意味着更深褶皱里的眼睛也睁开了。第一个找上门的是赤色猎手布莱德；在他身后，还横着焚世的余烬、拒归的三座王座……以及一道比所有王朝都古老的&6白色目光&r。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg11_who",
+          "label": "“‘白色目光’指的是谁？”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M09"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg11_note",
+          "label": "“你只管抄录。管他是猎人还是旧神，挡路我就记他一笔。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M09"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-12",
+      "speaker_id": "svs:boss_speaker",
+      "ui_style": "standard",
+      "conditions": {
+        "before": "M09"
+      },
+      "text_lines": [
+        "[赤色猎手·布莱德] 停步。别把刀藏在身后——隔着五十步，我就能听见你肋骨底下那玩意儿磨牙的声音。每一个不在名册上的异物，都在把裂口撕得更大！",
+        "&5[异物] 听见没？他连我名字都叫不出来，就急着替死掉的世界当清道夫。别讲道理了，他的刀已经出鞘三寸。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg12_fight1",
+          "label": "“按你们旧名册的规矩，这片大陆早就烂成菌泥了。滚开，或者拔刀。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "open_stage3_dual_branches"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg12_fight2",
+          "label": "“你猎杀怪物，我也猎杀真菌。真要动手，先掂量自己留不留得住我。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "open_stage3_dual_branches"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-13",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {
+        "after": "M12"
+      },
+      "text_lines": [
+        "哎哟喂——拿远点！你把那团差点烧穿整个第三残页的邪火真拎回来了？！我的铁砧隔着三格都在冒火星子！",
+        "&5[异物] 离我远点，烫得要命。……但确实能把那些发馊的菌丝烧得连灰都不剩。用好它，别烧到自己手。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg13_burn",
+          "label": "“前人想用这团火烧光世界，我只拿它烧烂泥。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg13_turret",
+          "label": "“有没有办法把它也焊进炮塔里？”",
+          "next_node": "DLG-13-R2",
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-13-R2",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "&7&o（挠头咧嘴一笑）&r 想得美！现成的炮管扛不住这玩意儿的温度，先归你亲手抡着烧个痛快——炮塔那边老老实实用升级核心和实弹替你架火力网！"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg13_r2_end",
+          "label": "收好劫火武装，前往汇合线",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-14",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {
+        "before": "M17"
+      },
+      "text_lines": [
+        "骸骨的王朝倒了，拒绝日落的羽翼收拢了，连试图抹去时间的疯王也已停手。可远方冰牢里汇集着旧时代最后的怨念——&6咒翼灵骸&r。",
+        "&5[异物] 一口憋了几千年的闷气罢了。砍碎它——然后做好准备，我闻到天上有股比这些旧王加起来还冷的雷味。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg14_go",
+          "label": "“走吧，把旧时代最后这笔账彻底结清。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M17"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-15",
+      "speaker_id": "svs:npc_faceless",
+      "ui_style": "standard",
+      "conditions": {
+        "before": "LB01"
+      },
+      "text_lines": [
+        "抬头看。没有乌云，雷声却已在头顶滚过。那就是我早先提过的&6白瞳君王·Herobrine&r——这片残界最早残存下来的幽灵权限。",
+        "&4切记一事：远离村落火种，选一片空旷之地迎战——他的雷暴与随从绝不会顾惜你的房屋。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg15_go",
+          "label": "“空地迎战，记下了。让他看看名册外的人能不能接住他的剑。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:LB01"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-16",
+      "speaker_id": "svs:boss_speaker",
+      "ui_style": "crimson_glitch",
+      "conditions": {
+        "after": "M20"
+      },
+      "text_lines": [
+        "&b[零号罗盘] 测绘记录更新——湮灭构造体已停机……重火力控制信道正在移交……&r",
+        "&4ERR:// 权限覆写 // 权限覆写 // 拦截源：ENTITY_303 //&r",
+        "&c[实体 303] 干得漂亮，未登记的小虫子。把十几个时代的武器库叠在同一张桌子上，简直是天赐的宝藏。顺便一提，这套火控的第一个试射校准坐标……好像正好落在一个点着火种的小破村子里？&r",
+        "&5[异物] 别被他的假讯息和红字唬住！本体就藏在这条终端信道的另一端——撕碎他，把发射权抢回来！&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg16_trace",
+          "label": "“（对零号罗盘）别管干扰，反向锁死红字信道的源头！”",
+          "next_node": null,
+          "set_flags": {
+            "svs_303_taunt": false
+          },
+          "actions": [
+            "track:LB02_urgent"
+          ],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg16_taunt",
+          "label": "“（冷笑）省得我满世界找你。信道别关，我这就过去拆了你。”",
+          "next_node": null,
+          "set_flags": {
+            "svs_303_taunt": true
+          },
+          "actions": [
+            "track:LB02_urgent"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-17",
+      "speaker_id": "svs:boss_speaker",
+      "ui_style": "standard",
+      "conditions": {
+        "before": "M23"
+      },
+      "text_lines": [
+        "[最后的守望者·亚尔特硫斯] 你身上带着焦土的灰、冰海的寒气，还有白瞳雷霆留下的焦痕。别误会，我早知道属于我的时代早已结束——只是想在交出这片残土之前，亲手试一试后来者的剑，够不够稳。",
+        "&5[异物] 这个不一样。别耍花招，正面对他拔刀。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg17_duel",
+          "label": "“承蒙赐教。我会用这一路磨出来的剑，请前辈过目。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "start_m23_duel"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-18",
+      "speaker_id": "svs:npc_faceless",
+      "ui_style": "standard",
+      "conditions": {
+        "before": "LB03"
+      },
+      "text_lines": [
+        "&4[零号罗盘] 紧急告警！！前方坐标丢失 17%……对象确认：虚无抹消者 Null！&r",
+        "Null 会把你脚下的土地和手里的兵器暂时从现实里擦走，并强行回拨身位；三阶段展开安全圈时，&6倒计时结束前必须逆着本能贴近它&r。",
+        "&4最重要的一条：把身上所有不死图腾全部留在后方箱子里！携带图腾踏入空白，只会引来定身反制与逐枚吞噬；同时背包务必留出空位！&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg18_ready",
+          "label": "“图腾已存后方、背包留空。我要让虚无也记住自己会被砍碎。”",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:LB03"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-19A",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {
+        "before": "M25"
+      },
+      "text_lines": [
+        "[红铁] 炮塔、弹药、维修站、劫火，还有从 303 那混蛋手里抢回来的重火力全齐了！今天全给母巢掀个底朝天！",
+        "执灯人，火种会一直亮着。把这片土地上最深的那块腐烂彻底烧穿——然后，平安走回来。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg19a_go",
+          "label": "总攻启程",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M25"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-19B",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {
+        "after": "M25"
+      },
+      "text_lines": [
+        "&b腐败核心信号归零。……等等——警告！持续百年的归档挂起态已解除！&r",
+        "&6原初造界意志正在重铺第一块草地！最终裁决程序已启动！&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg19b_go",
+          "label": "直面第一块草地上的造界者",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:LB04"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-20A",
+      "speaker_id": "svs:boss_speaker",
+      "ui_style": "golden_finale",
+      "conditions": {
+        "after": "LB04"
+      },
+      "text_lines": [
+        "[造界者·Notch] 我曾以为，一块沾满腐败、缝满过期时代的残界，最仁慈的结局就是彻底擦净。可你用错位的废铁焊出了护住活人的防线……&6我撤回归档令。从今日起，这里不再是“遗失版本”——它是获准存续的正式新纪元。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg20a_ask",
+          "label": "“临走前回答我一件事：当初到底是谁把这世界硬生生卡住的？”",
+          "next_node": "DLG-20A-SAGE",
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        },
+        {
+          "choice_id": "dlg20a_last",
+          "label": "“归档撤回就够了。告诉我这世界尽头还有谁没打过。”",
+          "next_node": "DLG-20A-SAGE",
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-20A-SAGE",
+      "speaker_id": "svs:boss_speaker",
+      "ui_style": "golden_finale",
+      "conditions": {},
+      "text_lines": [
+        "&7&o（造界者望向世界尽头，语气第一次浮现深沉敬意）&r 不是我，也不是白瞳或虚无。在时代刚刚开始折叠时，有一位不属于任何造物名册的界外行者，一棍劈开壁垒路过此地。他的真魂早已远赴更高天地，唯独留下一具不灭战躯镇在界边——正是那具残躯，像一根定海神针般死死卡住了终末之轮。",
+        "如今归档已止，你既已接下此界，理当亲自去见一见那位替众生多撑了一程的前辈。去吧——但别指望他会像我一样讲规矩。"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg20a_sage_go",
+          "label": "前往界边 · 叩问齐天大圣残躯",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:M26"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "DLG-20B",
+      "speaker_id": "svs:sys_symbiote",
+      "ui_style": "golden_finale",
+      "conditions": {
+        "after": "M26"
+      },
+      "text_lines": [
+        "&5……好狠的一棍。换作刚落到陨石坑那会儿，咱俩早被他敲成两滩稀泥了。&r",
+        "&5归档令撤了，前辈也散了。喂，搭档——走完这一整片残界，我还是我，你还是你。接下来打算去哪儿？别告诉我你想回村种田养老。&r",
+        "&6[司灯人·沈默] 今早北边那条石板路，和昨天通向的是同一个地方。接下来的纪元，归你写。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "dlg20b_end",
+          "label": "踏入属于自己的新纪元",
+          "next_node": null,
+          "set_flags": {
+            "svs_finale_cleared": true
+          },
+          "actions": [
+            "milestone:6_new_era"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SQ-S25-ACCEPT",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {
+        "act": "stage_3"
+      },
+      "text_lines": [
+        "&b检测到一座无法识别纪元编号的孤立圣堂断层。内部高能个体【堕落圣骑】持续守卫空门，战利品估值：高阶防护与续航军资。非主线必经，是否接取悬赏？&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "s25_acc",
+          "label": "接取悬赏《遗忘纪元的孤殿》",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:S25"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SQ-S25-DONE",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {
+        "after": "S25"
+      },
+      "text_lines": [
+        "&b孤殿信号静默。经核验，圣堂门后并无被囚之物——该骑士已独自守卫空房间逾数百年。高阶防护赏格已拨付。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "s25_done",
+          "label": "领取赏格",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SQ-S26-ACCEPT",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {
+        "act": "stage_4"
+      },
+      "text_lines": [
+        "喂，有件外快接不接？第四残页里溜出来一台叫【湮灭猎影】的高速杀戮原型机，专挑带能量的活物追着砍。替我把它拆了，火控补给算你的——顺便给后面砸大铁块练练手！"
+      ],
+      "choices": [
+        {
+          "choice_id": "s26_acc",
+          "label": "接取悬赏《越界自律体》",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:S26"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SQ-S26-DONE",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {
+        "after": "S26"
+      },
+      "text_lines": [
+        "漂亮！这台猎犬的索敌芯片居然还没烧焦——拿去换补给吧，下回碰见湮灭构造体你心里肯定更有底！"
+      ],
+      "choices": [
+        {
+          "choice_id": "s26_done",
+          "label": "领取军工补给",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SQ-S27-ACCEPT",
+      "speaker_id": "svs:npc_faceless",
+      "ui_style": "standard",
+      "conditions": {
+        "act": "stage_4"
+      },
+      "text_lines": [
+        "在我的名册里，还有一位极危险的活人——泽尔塔。他也看穿了世界折叠，却要屠尽所有断层强者把废界变成他一个人的斗兽场。他不挡你去母巢的路，但若想试一试顶尖人形强者的斤两，他就在前方等你。"
+      ],
+      "choices": [
+        {
+          "choice_id": "s27_acc",
+          "label": "接取悬赏《名册里的狂王》",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "track:S27"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SQ-S27-DONE",
+      "speaker_id": "svs:npc_faceless",
+      "ui_style": "standard",
+      "conditions": {
+        "after": "S27"
+      },
+      "text_lines": [
+        "狂王落败，名册合上一页。唯有真正克制野心的人，才配在废墟之上点起灯火。"
+      ],
+      "choices": [
+        {
+          "choice_id": "s27_done",
+          "label": "收下赏格",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SPEC-COLLECTOR-START",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "十几个时代都要过去了，唯有刀剑甲胄还记得锻打它们的火光。每鉴定一件旧世名器，这片残界便少遗忘一段过往——鉴定不消耗原物，也不卡主线。"
+      ],
+      "choices": [
+        {
+          "choice_id": "sc_s",
+          "label": "翻开《万纪武库》",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SPEC-COLLECTOR-END",
+      "speaker_id": "svs:npc_shenmo",
+      "ui_style": "golden_finale",
+      "conditions": {},
+      "text_lines": [
+        "从基础铁刃到顶阶王权奇珍，你替十几个消失的时代留住了最后一份名录。这枚&6收藏家之记&r，配得上你的武库。"
+      ],
+      "choices": [
+        {
+          "choice_id": "sc_e",
+          "label": "领取【收藏家之记】与王权兵器抉择",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SPEC-SMITH-START",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "别迷信神兵掉落！只要老娘的炉火没灭，拿不同时代的废铁和兽骨亲手浇出来的家伙，照样能砍穿旧王脑壳！"
+      ],
+      "choices": [
+        {
+          "choice_id": "ss_s",
+          "label": "开炉铸兵",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SPEC-SMITH-END",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "golden_finale",
+      "conditions": {},
+      "text_lines": [
+        "哈哈！从第一块焦黑砖走到顶阶合金，你的手艺已经能出师了！收好这枚&6锻造师之记&r——以后炉子归你说了算！"
+      ],
+      "choices": [
+        {
+          "choice_id": "ss_e",
+          "label": "领取【锻造师之记】",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SPEC-DRAGON-START",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {},
+      "text_lines": [
+        "&b检测到未受腐败污染的古龙生命特征。建议实地观察、尝试驯养或展开高阶狩猎——驯服为平等契约，绝不要求对已认主伙伴挥刀。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "sd_s",
+          "label": "记录古翼契约线索",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SPEC-DRAGON-END",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "golden_finale",
+      "conditions": {},
+      "text_lines": [
+        "&b古翼契约档案已完结。苍穹已记住你的气息，特授【狩龙人之记】以志云端同行。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "sd_e",
+          "label": "领取【狩龙人之记】",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SPEC-SYMBIOTE-START",
+      "speaker_id": "svs:sys_symbiote",
+      "ui_style": "symbiote_crack",
+      "conditions": {},
+      "text_lines": [
+        "&5想真正借我的力，就别把我当一把不会饿的铁剑。喂饱我、压住我、别在围城发红眼时让我替你踩油门。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "sy_s",
+          "label": "共鸣开始",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "SPEC-SYMBIOTE-END",
+      "speaker_id": "svs:sys_symbiote",
+      "ui_style": "golden_finale",
+      "conditions": {},
+      "text_lines": [
+        "&5主导？哈哈，走到这一步我算是服了。你没被我吃掉，我也没被你拴成狗——这枚&6共生使之记&5，算咱俩的合契凭证。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "sy_e",
+          "label": "领取【共生使之记】",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "BOUNTY-DUAL-POOL",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {},
+      "text_lines": [
+        "&b嘀——日课池与悬赏池两池独立运作：每队每池每滚动 24 小时首胜可赢取 1 张魂系随机召唤券，用以开启 S20–S24 回响切磋。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "bdp_ok",
+          "label": "了解双池规则",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "BOUNTY-SPORE-CLEANUP",
+      "speaker_id": "svs:npc_hongtie",
+      "ui_style": "standard",
+      "conditions": {},
+      "text_lines": [
+        "出村顺手削薄菌潮？行啊，按你亲自砍死的数算——炮塔打死的不算你的猎物，但也替村里省心！"
+      ],
+      "choices": [
+        {
+          "choice_id": "bsc_ok",
+          "label": "接下清剿悬赏",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [],
+          "never_locks_mainline": true
+        }
+      ]
+    },
+    {
+      "node_id": "BOUNTY-ARENA-REMATCH",
+      "speaker_id": "svs:npc_compass0",
+      "ui_style": "telegraph_cyan",
+      "conditions": {},
+      "text_lines": [
+        "&b嘀——船长科妮莉亚、Melkor 与暗夜领主指定场地开放后，输入 `/svs arena list` 获取主世界磁石坐标，主手空手右击即可无限重复挑战。&r"
+      ],
+      "choices": [
+        {
+          "choice_id": "bar_ok",
+          "label": "查阅场地列表",
+          "next_node": null,
+          "set_flags": {},
+          "actions": [
+            "run_info:/svs arena list"
+          ],
+          "never_locks_mainline": true
+        }
+      ]
+    }
+  ]
+}

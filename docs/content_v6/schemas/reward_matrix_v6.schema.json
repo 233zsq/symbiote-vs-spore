@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://svs.local/schemas/reward_matrix_v6.schema.json",
+  "title": "SvS v6 Reward Matrix",
+  "type": "object",
+  "required": ["schema_version", "principles", "reward_tables", "quest_reward_entries", "native_and_pool_channels"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "principles": { "type": "object" },
+    "reward_tables": { "type": "object" },
+    "quest_reward_entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["v6_quest_id", "ftb_key", "recipient_scope", "repeatability", "personal_items", "choice_tables", "xp", "gamestages", "anti_arbitrage_rule"]
+      }
+    },
+    "native_and_pool_channels": { "type": "array" }
+  }
+}

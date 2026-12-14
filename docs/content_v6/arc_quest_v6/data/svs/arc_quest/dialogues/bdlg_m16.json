@@ -1,0 +1,82 @@
+{
+  "id": "svs:bdlg_m16",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "Melkor"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "Melkor"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "……你终将倒下——不，你尚未踏入此地。只要将‘明天’从日历上整页裁去，归档便永远追不上我们……把你的钟表交出来！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§4嘀——警告！本机内部时间戳出现负值跳变！请速战速决！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5切掉明天就能躲过腐烂？这帮旧神躲灾难的法子，一个比一个可笑。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_2_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m16"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:bounty_dual_pool",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "bounty_dual_pool",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "bounty_dual_pool",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——日课池与悬赏池两池独立运作：每队每池每滚动 24 小时首胜可赢取 1 张魂系随机召唤券，用以开启 S20–S24 回响切磋。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "bdp_ok",
+          "text": {
+            "mode": "literal",
+            "value": "了解双池规则"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bounty_dual_pool"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

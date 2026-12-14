@@ -1,0 +1,77 @@
+{
+  "id": "svs:dlg_12",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_12_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_12_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "[赤色猎手·布莱德] 停步。别把刀藏在身后——隔着五十步，我就能听见你肋骨底下那玩意儿磨牙的声音。每一个不在名册上的异物，都在把裂口撕得更大！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_12_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_12_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_12_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:boss_speaker"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5[异物] 听见没？他连我名字都叫不出来，就急着替死掉的世界当清道夫。别讲道理了，他的刀已经出鞘三寸。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg12_fight1",
+          "text": {
+            "mode": "literal",
+            "value": "“按你们旧名册的规矩，这片大陆早就烂成菌泥了。滚开，或者拔刀。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_12"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg12_fight2",
+          "text": {
+            "mode": "literal",
+            "value": "“你猎杀怪物，我也猎杀真菌。真要动手，先掂量自己留不留得住我。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_12"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "svs:dlg_07",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "dlg_07_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_07_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b[零号罗盘] 滴——阶段Ⅰ三份荒野样本比对完成。锐爪兽、岩壳巨兽、沙行雷虫所属地质年代相差逾三万载，却共存于距据点不足千格的同一地表层。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_07_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_07_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_07_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "听见了吧？炮塔能替我们守住村墙，却挡不住墙外的时间继续发疯。再往远走，山岭、古道、遗迹高台和冰海尽头，还蹲着好几个不肯承认时代已经结束的旧世主子。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg07_pragmatic",
+          "text": {
+            "mode": "literal",
+            "value": "“行，反正留着他们堵矿路和海路，据点也扩不出去。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_07"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg07_bold",
+          "text": {
+            "mode": "literal",
+            "value": "“我倒想看看，几千年前的旧王见了现代炮塔和共生体会是什么表情。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_07"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

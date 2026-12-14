@@ -1,0 +1,40 @@
+{
+  "id": "svs:spec_symbiote_end",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "spec_symbiote_end",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "spec_symbiote_end",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5主导？哈哈，走到这一步我算是服了。你没被我吃掉，我也没被你拴成狗——这枚§6共生使之记§5，算咱俩的合契凭证。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "sy_e",
+          "text": {
+            "mode": "literal",
+            "value": "领取【共生使之记】"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_spec_symbiote_end"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:spec_smith_end",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "spec_smith_end",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "spec_smith_end",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "哈哈！从第一块焦黑砖走到顶阶合金，你的手艺已经能出师了！收好这枚§6锻造师之记§r——以后炉子归你说了算！"
+      },
+      "choices": [
+        {
+          "choiceId": "ss_e",
+          "text": {
+            "mode": "literal",
+            "value": "领取【锻造师之记】"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_spec_smith_end"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

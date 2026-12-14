@@ -1,0 +1,45 @@
+{
+  "id": "svs:bounty_s25",
+  "category": "arc_quest:adventure",
+  "mode": "PROGRESSION",
+  "sortOrder": 30,
+  "displayName": {
+    "mode": "literal",
+    "value": "S25 · 堕落圣骑"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "一座连纪元编号都被彻底磨灭的折叠古圣堂，里面的圣骑死死守着空无一物的殿门。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "S25 · 堕落圣骑"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_s25",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 堕落圣骑"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

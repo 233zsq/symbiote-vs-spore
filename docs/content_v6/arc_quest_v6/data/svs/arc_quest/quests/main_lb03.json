@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_lb03",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 26,
+  "displayName": {
+    "mode": "literal",
+    "value": "LB03 · 虚无抹消者·Null"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "应对位置撤销、地面抹除与三阶段安全圈，打散世界边缘渗入的绝对空白，把母巢战场抢回现实。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "LB03 · 虚无抹消者·Null"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "无结构（原生仪式方块召唤）"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_lb03",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 虚无抹消者·Null"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

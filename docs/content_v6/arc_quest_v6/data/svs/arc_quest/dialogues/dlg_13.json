@@ -1,0 +1,98 @@
+{
+  "id": "svs:dlg_13",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "dlg_13_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_13_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "哎哟喂——拿远点！你把那团差点烧穿整个第三残页的邪火真拎回来了？！我的铁砧隔着三格都在冒火星子！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_13_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_13_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_13_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5[异物] 离我远点，烫得要命。……但确实能把那些发馊的菌丝烧得连灰都不剩。用好它，别烧到自己手。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg13_burn",
+          "text": {
+            "mode": "literal",
+            "value": "“前人想用这团火烧光世界，我只拿它烧烂泥。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_13"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg13_turret",
+          "text": {
+            "mode": "literal",
+            "value": "“有没有办法把它也焊进炮塔里？”"
+          },
+          "nextNodeId": "dlg_13_r2"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_13_r2",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（挠头咧嘴一笑）§r 想得美！现成的炮管扛不住这玩意儿的温度，先归你亲手抡着烧个痛快——炮塔那边老老实实用升级核心和实弹替你架火力网！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg13_r2_end",
+          "text": {
+            "mode": "literal",
+            "value": "收好劫火武装，前往汇合线"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_13"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

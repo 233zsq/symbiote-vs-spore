@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_symbiote_cooperative",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "异物"
+  },
+  "startNodeId": "main",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "main",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5[异物]§r 嘿，问你句正经的。外面那群猎人和旧王全都恨不得把咱俩一起烧成灰，村里人要是哪天看清你皮底下住着什么，搞不好也会翻脸。……那你还拼了命替他们架炮塔？"
+      },
+      "choices": [
+        {
+          "choiceId": "ack",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_symbiote_cooperative"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

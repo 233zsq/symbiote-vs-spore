@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m09",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 11,
+  "displayName": {
+    "mode": "literal",
+    "value": "M09 · 赤色猎手·布莱德"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "猎杀一切“不在名册上之物”的旧世王牌猎人找上了门；赢下这场高规格人形拼刀，证明你与异物有资格改变残界。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M09 · 赤色猎手·布莱德"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m09",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 赤色猎手·布莱德"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "svs:sys_03",
+  "category": "arc_quest:basics",
+  "title": {
+    "mode": "literal",
+    "value": "系统指南 03 · 共生体克制真菌与压力博弈"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "SvS v6 核心机制与防踩坑玩家指南"
+  },
+  "sortOrder": 103,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": false,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "体内那位名册外的“异物”，是你对抗腐败菌潮最锋利的底牌，也是随时可能反噬的双刃剑：\n\n· §5[天敌克制]§r 随四阶演进（附着→整合→合作→主导），你对真菌造成的伤害从 ×1.1 提升至 ×1.5，受真菌伤害减免从 10% 提升至 30%。\n· §5[狩猎红利]§r 在狩猎状态下击杀真菌，会提供远超普通生物的饥饿、耐力与信赖度回报（精英与 Boss 更甚）。\n· §4[对称风险]§r 真菌会优先仇恨共生体宿主；围城日压力上涨更快，失控惩罚依然致命——学会用持续狩猎泄压，别等到失控才想起喂它。"
+      }
+    }
+  ]
+}

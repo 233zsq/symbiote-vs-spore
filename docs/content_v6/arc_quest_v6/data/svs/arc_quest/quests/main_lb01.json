@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_lb01",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 19,
+  "displayName": {
+    "mode": "literal",
+    "value": "LB01 · 白瞳君王·Herobrine"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "跨过瞬身反击、66% 符文形态与 33% 狂暴雷暴，通过白瞳君王的底层初审。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "LB01 · 白瞳君王·Herobrine"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "无结构（原生仪式方块召唤）"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_lb01",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 白瞳君王·Herobrine"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

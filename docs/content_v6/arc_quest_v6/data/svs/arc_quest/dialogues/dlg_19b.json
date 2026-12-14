@@ -1,0 +1,61 @@
+{
+  "id": "svs:dlg_19b",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "dlg_19b_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_19b_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b腐败核心信号归零。……等等——警告！持续百年的归档挂起态已解除！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_19b_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_19b_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_19b_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§6原初造界意志正在重铺第一块草地！最终裁决程序已启动！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg19b_go",
+          "text": {
+            "mode": "literal",
+            "value": "直面第一块草地上的造界者"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_19b"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

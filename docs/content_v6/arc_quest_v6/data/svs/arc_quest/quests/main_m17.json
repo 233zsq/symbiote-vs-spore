@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m17",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 18,
+  "displayName": {
+    "mode": "literal",
+    "value": "M17 · 咒翼灵骸"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "圣堂、死亡、永昼与时间已经次第失守。咒翼灵骸汇聚的旧日战魂，是共生体迈向主导前最后一场重考。 无数旧日战魂汇成一具巨君。正面击溃它，共生体便能向更高的战甲形态迈进。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M17 · 咒翼灵骸"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m17",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 咒翼灵骸"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

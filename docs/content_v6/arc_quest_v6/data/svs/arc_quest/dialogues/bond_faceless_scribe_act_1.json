@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_faceless_scribe_act_1",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "无面抄录者"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "无面抄录者"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（手指轻轻拂过光滑冰冷的纯白面具）§r\n你真把那片空白砍碎了……还把所有带进去的兵器都原封不动带了回来。\n实话告诉你吧。百年前我也曾走到那条边界前，以为凭一支笔和几枚图腾就能把真相带回人间。结果如你所见——我保住了这支笔，却把自己的脸和名字都抵给了虚无。\n如今你替所有被抹去过的人出了一口恶气。前面的腐败母巢与第一块草地，我会一直站在这里，替你写下每一个字。"
+      },
+      "choices": [
+        {
+          "choiceId": "line_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_faceless_scribe_act_1"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

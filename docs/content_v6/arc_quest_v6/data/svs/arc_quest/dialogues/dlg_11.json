@@ -1,0 +1,77 @@
+{
+  "id": "svs:dlg_11",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_11_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_11_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:npc_faceless"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "别紧张，名册外之人。我不拔剑，也不效忠任何死去的王朝。我只负责抄录这片残界里“本不该留存下来的名字”。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_11_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_11_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_11_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:npc_faceless"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "冰海的雾散了，意味着更深褶皱里的眼睛也睁开了。第一个找上门的是赤色猎手布莱德；在他身后，还横着焚世的余烬、拒归的三座王座……以及一道比所有王朝都古老的§6白色目光§r。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg11_who",
+          "text": {
+            "mode": "literal",
+            "value": "“‘白色目光’指的是谁？”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_11"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg11_note",
+          "text": {
+            "mode": "literal",
+            "value": "“你只管抄录。管他是猎人还是旧神，挡路我就记他一笔。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_11"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

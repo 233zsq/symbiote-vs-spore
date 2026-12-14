@@ -1,0 +1,82 @@
+{
+  "id": "svs:dlg_18",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_18_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_18_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:npc_faceless"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§4[零号罗盘] 紧急告警！！前方坐标丢失 17%……对象确认：虚无抹消者 Null！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_18_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_18_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_18_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:npc_faceless"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "Null 会把你脚下的土地和手里的兵器暂时从现实里擦走，并强行回拨身位；三阶段展开安全圈时，§6倒计时结束前必须逆着本能贴近它§r。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_18_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_18_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_18_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:npc_faceless"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§4最重要的一条：把身上所有不死图腾全部留在后方箱子里！携带图腾踏入空白，只会引来定身反制与逐枚吞噬；同时背包务必留出空位！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg18_ready",
+          "text": {
+            "mode": "literal",
+            "value": "“图腾已存后方、背包留空。我要让虚无也记住自己会被砍碎。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_18"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

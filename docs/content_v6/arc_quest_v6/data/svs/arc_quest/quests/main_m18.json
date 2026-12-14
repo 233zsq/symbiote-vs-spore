@@ -1,0 +1,48 @@
+{
+  "id": "svs:main_m18",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 20,
+  "displayName": {
+    "mode": "literal",
+    "value": "M18 · MechX-12"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "击败 MechX-12，打通通往旧文明自律主脑湮灭构造体的接入信道。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M18 · MechX-12"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m18",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 MechX-12"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_07"
+      ]
+    }
+  ],
+  "completionRewards": []
+}

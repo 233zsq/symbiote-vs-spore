@@ -1,0 +1,86 @@
+{
+  "id": "svs:dlg_20b",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_20b_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_20b_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5……好狠的一棍。换作刚落到陨石坑那会儿，咱俩早被他敲成两滩稀泥了。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_20b_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_20b_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_20b_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5归档令撤了，前辈也散了。喂，搭档——走完这一整片残界，我还是我，你还是你。接下来打算去哪儿？别告诉我你想回村种田养老。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_20b_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_20b_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_20b_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:sys_symbiote"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§6[司灯人·沈默] 今早北边那条石板路，和昨天通向的是同一个地方。接下来的纪元，归你写。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg20b_end",
+          "text": {
+            "mode": "literal",
+            "value": "踏入属于自己的新纪元"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_finale_cleared"
+            },
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_20b"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "svs:dlg_09",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "dlg_09_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_09_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "哈！你真把云筑魔像给拆回来了！看看这内部传动结构——当年造出它的工坊怕不是比咱们这儿先进整整两个纪元！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_09_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_09_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_09_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "不过我先丑话说在前头：拿回来的高阶核心金贵得很。你是打算直接投进防线升级炮塔核心，还是先拍出一座§6研究台§r打开更深一层的军工图纸？一块料可没法同时当两块花！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg09_def",
+          "text": {
+            "mode": "literal",
+            "value": "“先稳住防线，能打赢下一轮围城最实在。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_golem_choice_defense"
+            },
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_09"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg09_res",
+          "text": {
+            "mode": "literal",
+            "value": "“直接开研究台，我要看看旧文明到底藏了什么重火力。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_golem_choice_research"
+            },
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_09"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

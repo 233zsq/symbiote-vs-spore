@@ -1,0 +1,60 @@
+{
+  "id": "svs:main_m03",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 3,
+  "displayName": {
+    "mode": "literal",
+    "value": "M03 · 沙行雷虫"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "重装底盘已经到手，下一步让远征越过荒漠。雷虫盘踞的沙路将成为要塞的外延运输线。 沙下的雷暴截断远征路线。把荒漠重新交给车队与猎人，新领地便能向外延伸。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M03 · 沙行雷虫"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "/svs arena list 查询主世界指定磁石场地（同时保留原生途径）"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m03",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 沙行雷虫"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_01"
+      ],
+      "trackingMarks": [
+        {
+          "id": "m03_site",
+          "target": {
+            "type": "custom",
+            "resolverId": "svs:duneshockler_site"
+          },
+          "markerType": "QUEST_OBJECTIVE",
+          "refreshTicks": 40,
+          "maxDistance": 30000
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

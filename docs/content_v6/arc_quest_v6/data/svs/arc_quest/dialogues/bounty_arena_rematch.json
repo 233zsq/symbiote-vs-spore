@@ -1,0 +1,40 @@
+{
+  "id": "svs:bounty_arena_rematch",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "bounty_arena_rematch",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "bounty_arena_rematch",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——船长科妮莉亚、Melkor 与暗夜领主指定场地开放后，输入 `/svs arena list` 获取主世界磁石坐标，主手空手右击即可无限重复挑战。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "bar_ok",
+          "text": {
+            "mode": "literal",
+            "value": "查阅场地列表"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bounty_arena_rematch"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

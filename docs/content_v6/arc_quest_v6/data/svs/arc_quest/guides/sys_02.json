@@ -1,0 +1,27 @@
+{
+  "id": "svs:sys_02",
+  "category": "arc_quest:basics",
+  "title": {
+    "mode": "literal",
+    "value": "系统指南 02 · 远程方向结算与近战铁律"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "SvS v6 核心机制与防踩坑玩家指南"
+  },
+  "sortOrder": 102,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": false,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "残界里的弓箭与弹射物遵循明确的方向法则：\n\n· 敌人向你射出的弹射物伤害减半（×0.5），鼓励你大胆突进近身。\n· 你用远程攻击§6飞行中或水中的怪物§r时，伤害翻倍（×2）且不受免疫限制——空战与水战别硬扛，善用远程压制。\n· 你用远程攻击普通地面怪物时伤害减半（×0.5）；面对指定的§4大型地面 Boss§r 时，远程弹射物伤害归零——想放倒站在大地上的旧王，请提着近战武器走上前去！"
+      }
+    }
+  ]
+}

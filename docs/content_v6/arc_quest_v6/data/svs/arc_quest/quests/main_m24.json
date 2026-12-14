@@ -1,0 +1,48 @@
+{
+  "id": "svs:main_m24",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 25,
+  "displayName": {
+    "mode": "literal",
+    "value": "M24 · 界域戍卫"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "最后一道界域封锁横在军团与母巢之间。砸碎戍卫，让火力阵地和后勤线路真正到达总攻出发线。 戍卫横在界域边界，你的军团在它身后就能直面母巢。击溃它，把火力与补给推进核心腹地。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M24 · 界域戍卫"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m24",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 界域戍卫"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_08"
+      ]
+    }
+  ],
+  "completionRewards": []
+}

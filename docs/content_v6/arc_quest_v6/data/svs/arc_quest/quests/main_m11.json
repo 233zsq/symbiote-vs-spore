@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m11",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 13,
+  "displayName": {
+    "mode": "literal",
+    "value": "M11 · 炼狱飞龙·阿什洛德"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "骑士之后，是失控的炼狱飞龙。它堵住了最后一段夺火道路，只有击落它，才能直面控火半神。 失控的飞龙把焦土当作自己的猎场。夺下龙心，原初火种就不再有屏障。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M11 · 炼狱飞龙·阿什洛德"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m11",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 炼狱飞龙·阿什洛德"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

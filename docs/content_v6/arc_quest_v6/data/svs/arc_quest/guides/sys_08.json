@@ -1,0 +1,27 @@
+{
+  "id": "svs:sys_08",
+  "category": "arc_quest:basics",
+  "title": {
+    "mode": "literal",
+    "value": "系统指南 08 · 竞技场磨刀与魂系随机券双池"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "SvS v6 核心机制与防踩坑玩家指南"
+  },
+  "sortOrder": 108,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": false,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "想保持刀锋不锈，或请回无法完整折叠进主世界的魂系英魂？\n\n· 地面竞技场（DailyBoss）主打单体 Boss 切磋，产出技能书与饰品；天空竞技场（Sky Arena）主打对群波次历练，稳定补充残魂与匠魂材料。\n· §6[双池随机券]§r 混乱的旧封印石已彻底禁用；现改为§b日课池与悬赏池两池独立，每队每池每滚动 24 小时首胜各奖 1 张随机召唤券§r，用于开启独立魂系回响切磋。"
+      }
+    }
+  ]
+}

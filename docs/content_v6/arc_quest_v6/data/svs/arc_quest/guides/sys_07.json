@@ -1,0 +1,27 @@
+{
+  "id": "svs:sys_07",
+  "category": "arc_quest:basics",
+  "title": {
+    "mode": "literal",
+    "value": "系统指南 07 · 残缺法典与法环追忆附魔"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "SvS v6 核心机制与防踩坑玩家指南"
+  },
+  "sortOrder": 107,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": false,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "旧纪元毁天灭地的禁忌大法多已散佚在折叠裂隙中，留存至今的魔法与附魔专为近战武者服务：\n\n· 铁魔法（Iron's Spells）已移除强控制与强回复法术，重点保留§6自我增益（加速/抗性/力量等）与武器附魔注入§r，作为史诗战斗的左膀右臂。\n· 另可研修残存的法环法术与§6卡利亚追忆附魔§r（游戏内按 K 键可查阅百科；部分强力追忆附魔互斥或附带代价，请按自身打法搭配）。"
+      }
+    }
+  ]
+}

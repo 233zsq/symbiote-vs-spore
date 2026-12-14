@@ -1,0 +1,27 @@
+{
+  "id": "svs:doc_07",
+  "category": "arc_quest:quest",
+  "title": {
+    "mode": "literal",
+    "value": "DOC-07 · 铁穹自律协议 · 红字侵入黑匣子"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "从第四残页失控机甲残骸中导出的受损日志打印条"
+  },
+  "sortOrder": 7,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": true,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "[IRON_DOME_OS // LOG_4491]\n> 状态：主防线人员失联 98.4%。自律协议升级至【碳基全面清扫】。\n> MechX-12 前锋阵列部署完毕；主脑【湮灭构造体】火控锁定完成。\n\n[IRON_DOME_OS // LOG_4492]\n> §4警告：核心终端检测到未授权底层覆写！签名校验失败！§r\n> §4来源标识：ENTITY_303 // 优先级：高于最高统帅部§r\n\n[IRON_DOME_OS // LOG_4493]\n> 覆写内容读取中……\n> §c“真可惜，好好的轨道大炮居然只用来扫地上的烂泥？先留着外壳吧——等哪天有只不长眼的聪明虫子帮我把主脑拆开，我再亲自接管剩下的烟花。”§r\n\n[LOG TERMINATED // 校验和损坏]"
+      }
+    }
+  ]
+}

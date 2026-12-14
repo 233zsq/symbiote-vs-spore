@@ -1,0 +1,27 @@
+{
+  "id": "svs:doc_06",
+  "category": "arc_quest:quest",
+  "title": {
+    "mode": "literal",
+    "value": "DOC-06 · 无面抄录者私笺 · 拒归三王评注"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "无面抄录者交给执灯人的折叠麻纸"
+  },
+  "sortOrder": 6,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": true,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "【抄录札记 · 拒归断层三王】\n\n世人总以为亡灵、烈阳与时间是三种截然不同的伟力；但在我的名册上，他们只写着同一个词——§6怯懦§r。\n\n· 冥骸之主卡玛斯怕血肉腐烂，便把整个王国剥成不会发霉的白骨；\n· 永昼之翼苏蕾娅怕黄昏降临，便强行把太阳钉在最辉煌的正午，咒骂一切沾着尘土的后来者；\n· 抹消时间者 Melkor 更彻底——他索性拿起利刃去割裂钟表，以为只要明天永远不到，归档便永远追不上门。\n\n他们各自筑起了一口华美绝伦的棺材，却要拉着整片大陆替自己陪葬。\n执灯人，去掀开他们的棺材盖吧。唯有承认旧页已终，活人才能写下新页。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:bdlg_m22",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "暗夜领主"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "暗夜领主"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "光会招来腐败，喧嚣会引来虚无。唯有沉入我这片永恒黑夜，无人再看、无人再寻，方能偷得一丝苟活——你为何非要提着灯，把噩梦全引到这里？！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m22"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

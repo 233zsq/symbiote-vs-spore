@@ -1,0 +1,27 @@
+{
+  "id": "svs:doc_05",
+  "category": "arc_quest:quest",
+  "title": {
+    "mode": "literal",
+    "value": "DOC-05 · 第三残页 · 焦土军令残页"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "夹在焦土防线旧铠甲内衬中的焦边密令"
+  },
+  "sortOrder": 5,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": true,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "【焦土防线最高指令 · 第七号补遗】\n\n常规火药已证实对深层菌毯无效。前线每退一里，就有三座城镇化作肉丘温床。\n\n经枢密院与原初受火者共议，即日起撤除“活人甄别条款”。凡处于防线外围十里之内的林木、农庄与滞留流民，一律视同潜在培养基，由下界铁骑与炼狱火幕实施无差别焚净。\n\n§7§o（背面是一行被烟灰熏黑的副官私注：）§r\n“长官说，烧成琉璃的大地永远不会发霉。我今天亲手点着了三座还没来得及熄灯的村子。火光很亮，亮得我不敢抬头看里面跑出来的人。如果这就是拯救——愿后世来砍翻我们的人，下手别留情。”"
+      }
+    }
+  ]
+}

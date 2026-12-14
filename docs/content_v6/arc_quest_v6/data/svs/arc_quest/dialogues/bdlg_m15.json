@@ -1,0 +1,40 @@
+{
+  "id": "svs:bdlg_m15",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "永昼之翼·苏蕾娅"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "永昼之翼·苏蕾娅"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "看一看这永不西沉的灿烂白昼吧。你带着废土的泥垢与体内的污秽闯入我的圣殿——残破的后世，没有资格惊扰盛世的荣光！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m15"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

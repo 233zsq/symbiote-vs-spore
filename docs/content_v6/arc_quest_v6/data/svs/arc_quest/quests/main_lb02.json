@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_lb02",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 22,
+  "displayName": {
+    "mode": "literal",
+    "value": "LB02 · 赤码入侵者·实体 303"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "机械三巨头已经熄火，你的命令却仍被另一个存在篡改。实体303侵占了旧世终端；先斩断这名赤码入侵者，军工系统才只听新王号令。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "LB02 · 赤码入侵者·实体 303"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "无结构（原生仪式方块召唤）"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_lb02",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 赤码入侵者·实体 303"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

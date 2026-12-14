@@ -1,0 +1,40 @@
+{
+  "id": "svs:sq_s26_accept",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "sq_s26_accept",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "sq_s26_accept",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "喂，有件外快接不接？第四残页里溜出来一台叫【湮灭猎影】的高速杀戮原型机，专挑带能量的活物追着砍。替我把它拆了，火控补给算你的——顺便给后面砸大铁块练练手！"
+      },
+      "choices": [
+        {
+          "choiceId": "s26_acc",
+          "text": {
+            "mode": "literal",
+            "value": "接取悬赏《越界自律体》"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_sq_s26_accept"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

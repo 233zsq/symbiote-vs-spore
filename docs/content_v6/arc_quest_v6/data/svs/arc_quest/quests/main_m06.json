@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m06",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 8,
+  "displayName": {
+    "mode": "literal",
+    "value": "M06 · 云筑魔像"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "要塞仍在消耗初级核心，旧文明的魔像却把动力封在高处。拆开云筑魔像，让古老工艺为你服务。 旧文明的巨像仍在云端运转。拆解它，就能把古老动力投入你的军工事业。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M06 · 云筑魔像"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m06",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 云筑魔像"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

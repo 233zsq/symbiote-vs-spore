@@ -1,0 +1,57 @@
+{
+  "id": "svs:main_m22",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 23,
+  "displayName": {
+    "mode": "literal",
+    "value": "M22 · 暗夜领主"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "撕开封死母巢前走廊的永恒暗幕，在指定场地击败暗夜领主，迎向最后清醒的旧世剑圣。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M22 · 暗夜领主"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "/svs arena list 查询主世界绑定磁石坐标（自然生成禁用）"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m22",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 暗夜领主"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "trackingMarks": [
+        {
+          "id": "m22_site",
+          "target": {
+            "type": "custom",
+            "resolverId": "svs:nightlord_site"
+          },
+          "markerType": "QUEST_OBJECTIVE",
+          "refreshTicks": 40,
+          "maxDistance": 30000
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

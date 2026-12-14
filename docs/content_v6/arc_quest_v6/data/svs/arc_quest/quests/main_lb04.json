@@ -1,0 +1,48 @@
+{
+  "id": "svs:main_lb04",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 28,
+  "displayName": {
+    "mode": "literal",
+    "value": "LB04 · 造界者·Notch"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "母巢已经陷落，旧世界却还没有将最高权柄交给你。Notch以创造之镐重构战场；胜过这位本土造界者，你才算真正跨过此界的最终门槛。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "LB04 · 造界者·Notch"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "无结构（原生仪式方块召唤）"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_lb04",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 造界者·Notch"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_10"
+      ]
+    }
+  ],
+  "completionRewards": []
+}

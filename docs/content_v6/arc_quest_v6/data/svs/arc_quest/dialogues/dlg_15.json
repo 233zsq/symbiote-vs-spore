@@ -1,0 +1,61 @@
+{
+  "id": "svs:dlg_15",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "dlg_15_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_15_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:npc_faceless"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "抬头看。没有乌云，雷声却已在头顶滚过。那就是我早先提过的§6白瞳君王·Herobrine§r——这片残界最早残存下来的幽灵权限。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_15_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_15_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_15_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:npc_faceless"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§4切记一事：远离村落火种，选一片空旷之地迎战——他的雷暴与随从绝不会顾惜你的房屋。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg15_go",
+          "text": {
+            "mode": "literal",
+            "value": "“空地迎战，记下了。让他看看名册外的人能不能接住他的剑。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_15"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

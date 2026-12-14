@@ -1,0 +1,40 @@
+{
+  "id": "svs:bdlg_m24",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "界域戍卫"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "界域戍卫"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "越过此门，便无旧律可依，唯有腐烂核心与界外空白。闯入者，以尔之兵刃，证明尔能承受界外之重。"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m24"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

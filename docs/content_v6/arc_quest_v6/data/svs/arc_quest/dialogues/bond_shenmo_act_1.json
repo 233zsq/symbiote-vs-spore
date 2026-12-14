@@ -1,0 +1,102 @@
+{
+  "id": "svs:bond_shenmo_act_1",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（把油灯灯芯挑亮了一寸）§r\n刚才菌潮拍墙的时候，我恍惚听见了钟楼的铜钟声……可这座小村连座二层木楼都没有，哪来的钟楼？\n别笑话老头子糊涂。我在灯座底下藏了七张纸条，记着我脑子里七场对不上年份的大雪。有时候我真怕，等哪天灯油烧干了，我也像外面那些旧王一样，忘了今天是哪一天。"
+      },
+      "choices": [
+        {
+          "choiceId": "bond_shenmo_act_1_choice_1",
+          "text": {
+            "mode": "literal",
+            "value": "只要村里的炮塔还在响、火种还亮着，灯油就不会干。"
+          },
+          "nextNodeId": "reply_1"
+        },
+        {
+          "choiceId": "bond_shenmo_act_1_choice_2",
+          "text": {
+            "mode": "literal",
+            "value": "把那七张纸条借我看看——说不定能帮零号罗盘对上年份。"
+          },
+          "nextNodeId": "reply_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "reply_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "嗯。托你的福，今晚不用只靠一张破木门去赌天亮了。"
+      },
+      "choices": [
+        {
+          "choiceId": "reply_1_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_shenmo_act_1"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "reply_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "拿去吧。若你在外头撞见纸条上写的地方，回来告诉我一声，也算替我证实那些雪不是梦。"
+      },
+      "choices": [
+        {
+          "choiceId": "reply_2_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_shenmo_act_1"
+            },
+            {
+              "type": "set_flag",
+              "flagName": "svs_unlock_doc_09"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

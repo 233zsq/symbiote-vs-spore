@@ -1,0 +1,82 @@
+{
+  "id": "svs:bdlg_lb03",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "Null"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "Null"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o[ 坐标无效 · 对象待擦除 ]§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5……刚才那一瞬，我差点连自己还存在于你血管里都快忘了。快检查背包和落在地上的家伙什！把东西捡齐，咱们这就去把母巢轰成焦炭！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——边界缺失率回落至 0%。腐败母巢总攻出发线已确认畅通！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_2_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_lb03"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

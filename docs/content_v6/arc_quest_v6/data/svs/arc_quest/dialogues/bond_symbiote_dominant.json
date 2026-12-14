@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_symbiote_dominant",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "异物"
+  },
+  "startNodeId": "main",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "main",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5[异物]§r ……我原本打算等你哪天撑不住压力、意志散架的时候，直接接管这具身子。可一路走到这儿，你一次也没跪过。行吧，主导权归你——但我可不是你的宠物，咱俩算平起平坐的合伙人。"
+      },
+      "choices": [
+        {
+          "choiceId": "ack",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_symbiote_dominant"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

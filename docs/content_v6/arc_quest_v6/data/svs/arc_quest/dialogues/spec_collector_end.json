@@ -1,0 +1,40 @@
+{
+  "id": "svs:spec_collector_end",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "spec_collector_end",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "spec_collector_end",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "从基础铁刃到顶阶王权奇珍，你替十几个消失的时代留住了最后一份名录。这枚§6收藏家之记§r，配得上你的武库。"
+      },
+      "choices": [
+        {
+          "choiceId": "sc_e",
+          "text": {
+            "mode": "literal",
+            "value": "领取【收藏家之记】与王权兵器抉择"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_spec_collector_end"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

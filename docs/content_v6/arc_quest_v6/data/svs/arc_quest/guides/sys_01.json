@@ -1,0 +1,27 @@
+{
+  "id": "svs:sys_01",
+  "category": "arc_quest:basics",
+  "title": {
+    "mode": "literal",
+    "value": "系统指南 01 · 史诗战斗、技能树与剑术耗蓝"
+  },
+  "summary": {
+    "mode": "literal",
+    "value": "SvS v6 核心机制与防踩坑玩家指南"
+  },
+  "sortOrder": 101,
+  "hidden": false,
+  "repeatablePopup": false,
+  "showUnlockPopup": false,
+  "pages": [
+    {
+      "media": {
+        "type": "none"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "在这片残界，站桩互砍是最快的死法。\n\n· 按键切换【战斗姿态】后方可使用武器连段、闪避与格挡；体力条见底时切忌贪刀。\n· 通过 Epic Fight 技能树与赏格技能书习得身法、格挡与被动技艺；若同技能已学齐，部分任务赏格可改领真菌残魂。\n· §b[剑术法度]§r 强力武器剑技已接入魔力消耗且带有加长冷却（EFS-ISS），请把平 A 立回与关键战技拆开节奏使用。"
+      }
+    }
+  ]
+}

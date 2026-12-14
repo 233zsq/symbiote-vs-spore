@@ -1,0 +1,77 @@
+{
+  "id": "svs:dlg_08",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "dlg_08_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_08_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b滴——已检索到四处高能孤岛信号：山岭矿霸（M04）、异族封边执战者（M05）、旧文明高台构造体（M06）、以及铭牌风化的遗迹重卫（M07）。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_08_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_08_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_08_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b另：测绘仪边缘偶发捕获到一处未粘合主世界的游离裂隙（二轮天空／S01）。该区域非主线必经，但藏有独立异域资源，可自行决定是否远征。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg08_main",
+          "text": {
+            "mode": "literal",
+            "value": "“先集中火力打通主大陆这四处断层。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_08"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "dlg08_s01",
+          "text": {
+            "mode": "literal",
+            "value": "“二轮天空听着挺有意思，给我留个支线标记。”"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_08"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_hongtie_act_2",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（盯着你带回来的机甲残片，罕见地收起了大嗓门）§r\n……`IRON_DOME_04`。我认得这个钢印。\n那是我师傅当年所在的第四军工厂编号。那群坐在塔楼里的蠢货，以为把防御交给冰冷主脑就能一劳永逸——到头来，连机器都被赤码疯子钻了空子。\n搭档，去把那台最大的【湮灭构造体】彻底砸烂。替我看看，师傅当年没拔下来的那块核心，到底烂成什么样了。"
+      },
+      "choices": [
+        {
+          "choiceId": "line_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_hongtie_act_2"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_symbiote_integrated",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "异物"
+  },
+  "startNodeId": "main",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "main",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5[异物]§r 你的握剑姿势比第一天稳多了。顺便一提，刚才差点被菌丝蹭到脖子的时候，是我替你偏了半寸肩——别道谢，你死了我找下一具好皮囊挺费劲的。"
+      },
+      "choices": [
+        {
+          "choiceId": "ack",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_symbiote_integrated"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_hongtie_act_1",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "红铁"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "红铁"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（把扳手往铁砧上一拍）§r\n有没有嫌我这套炮塔麻烦？又要自己搓核心、自己架炮位、自己背维修站，搬家还得戴那双土里土气的回收手套？\n听我一句劝：永远别把命交给一套“你拔不掉插头”的完美机器。这世界以前有人造过那种玩意儿——结果呢？现在那些大铁块还蹲在第四残页里，见着活人就开火。\n咱们拼出来的破烂虽然口径对不上，可它的开关，牢牢捏在活人自己手里！"
+      },
+      "choices": [
+        {
+          "choiceId": "line_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_hongtie_act_1"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

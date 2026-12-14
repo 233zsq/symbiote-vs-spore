@@ -1,0 +1,203 @@
+{
+  "id": "svs:bond_symbiote_hive_call",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "体内异物"
+  },
+  "startNodeId": "r1_0",
+  "repeatable": false,
+  "nodes": [
+    {
+      "nodeId": "r1_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "母巢共振"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o踏入母巢出发线的瞬间，空气中不再只有刺鼻的腥臭——一道低沉、黏稠、仿佛由千万人齐声呢喃构成的生物质脉冲，直接越过耳膜震进你的脊椎。你胸口底下骤然一紧，平日里嚣张毒舌的“异物”，竟然死死僵住了整整三息。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "r1_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "r1_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "r1_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "腐败母巢（复数回响，诡异而近乎温柔）"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§4……终于回来了，流落在外的那一缕活肉。§r\n§4你为什么还要缩在一具会流血、会衰老、会发抖的脆弱单骨皮囊里？它连多挥十刀都会气喘，连被划破喉咙都会死去。§r\n§4松开那只紧握铁块的手吧。回到我们之中——这里没有饥饿，没有孤单，没有名册，也没有归档。成为千万张口与永不干涸的血肉之海。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "r1_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "r1_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "r1_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物（罕见地声音发哑，带着本能深处的剧烈震颤）"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5……滚出我的脑子……可恶……这股频率……好暖，好胀……好像真的再也不用挨饿了……§r\n§5喂……搭档……你听见它们说什么了吗？它们说……只要我把你从里面吃空，就能直接接管整片菌海……§r"
+      },
+      "choices": [
+        {
+          "choiceId": "r1_2_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "r2_fork"
+        }
+      ]
+    },
+    {
+      "nodeId": "r2_reply_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（猛地一滞，僵硬的脉动突然爆出一声干涩到极点的嗤笑）§r\n§5……几万堆烂肉挤一个胃？连挑块硬骨头都要跟那群软脚虾平分？！呕——你这么一说，我瞬间倒胃口了！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "r2_reply_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "r3_final"
+        }
+      ]
+    },
+    {
+      "nodeId": "r2_reply_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（暗紫电光骤然盖过暗红脉纹，发出一声近乎狂喜的嘶吼）§r\n§5哈哈哈哈！对！就是这股狠劲！差点就被这锅发馊的肉汤把脑子熏迷糊了——我要的从来不是当一滩烂泥里的盐粒！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "r2_reply_2_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "r3_final"
+        }
+      ]
+    },
+    {
+      "nodeId": "r2_reply_3",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（暗红脉冲瞬间被一道冰冷锋利的紫纹利落斩断）§r\n§5……啧，最烦你们人类突然讲这种让人鸡皮疙瘩掉一地的话。谁要跟那群没有名字的霉菌凑一桌？老子只认你这一个合伙人！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "r2_reply_3_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "r3_final"
+        }
+      ]
+    },
+    {
+      "nodeId": "r2_fork",
+      "speaker": {
+        "mode": "literal",
+        "value": "体内异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "喂……搭档……你听见它们说什么了吗？"
+      },
+      "choices": [
+        {
+          "choiceId": "bond_symbiote_climax_r2_choice_1",
+          "text": {
+            "mode": "literal",
+            "value": "（把刀插进焦土，冷静开口）那你吃啊。吃了我，你以后就得和几万堆没脑子的烂肉挤在一个胃里，连今天想啃哪头巨兽都得听大锅饭安排。"
+          },
+          "nextNodeId": "r2_reply_1"
+        },
+        {
+          "choiceId": "bond_symbiote_climax_r2_choice_2",
+          "text": {
+            "mode": "literal",
+            "value": "（按住剧烈跳动的胸口，声音冷硬）别忘了在陨石坑里咱俩说好的。想换合伙人可以——先问问我手里的劫火和这把刀答不答应！"
+          },
+          "nextNodeId": "r2_reply_2"
+        },
+        {
+          "choiceId": "bond_symbiote_climax_r2_choice_3",
+          "text": {
+            "mode": "literal",
+            "value": "（沉默半秒，轻轻拍了拍护甲）我从没把你当过奴隶。你要走，现在松手就行；你要留，就一起把前面那堆恶心玩意儿烧成灰。"
+          },
+          "nextNodeId": "r2_reply_3"
+        }
+      ]
+    },
+    {
+      "nodeId": "r3_final",
+      "speaker": {
+        "mode": "literal",
+        "value": "体内异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o暗红色的共振频率彻底崩碎，体内那股令人窒息的压力骤然化作一股滚烫而无比清明的锐利战意！§r\n§5听见没有，前面那坨自以为是的腐肉山？！§r\n§5你们靠抹掉名字活着，老子靠把名字刻在强者的骨头上活着——别拿“同类”这两个字往我脸上贴金！§r\n§5架炮塔、点劫火、拉满重火力！搭档——今天咱俩一起，把这片废界最臭的一块霉斑连根烧穿！§r"
+      },
+      "choices": [
+        {
+          "choiceId": "hive_reject_start",
+          "text": {
+            "mode": "literal",
+            "value": "架起炮塔、点燃劫火——开始 M25 总攻"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_hive_rejected"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

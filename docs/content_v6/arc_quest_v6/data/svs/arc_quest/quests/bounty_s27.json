@@ -1,0 +1,45 @@
+{
+  "id": "svs:bounty_s27",
+  "category": "arc_quest:adventure",
+  "mode": "PROGRESSION",
+  "sortOrder": 32,
+  "displayName": {
+    "mode": "literal",
+    "value": "S27 · 泽尔塔"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "同样察觉到世界折叠、却企图屠尽其他断层来独霸废界的顶尖人形狂徒。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "S27 · 泽尔塔"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_s27",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 泽尔塔"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

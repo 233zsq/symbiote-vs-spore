@@ -1,0 +1,60 @@
+{
+  "id": "svs:main_m16",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 17,
+  "displayName": {
+    "mode": "literal",
+    "value": "M16 · Melkor·抹消时间者"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "击败切碎时间线以逃避归档的古老存在 Melkor（名号合一仅计一场），打碎时空狭缝。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M16 · Melkor·抹消时间者"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "/svs arena list 查询主世界绑定磁石坐标（自然生成禁用）"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m16",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 Melkor·抹消时间者"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_06"
+      ],
+      "trackingMarks": [
+        {
+          "id": "m16_site",
+          "target": {
+            "type": "custom",
+            "resolverId": "svs:melkor_site"
+          },
+          "markerType": "QUEST_OBJECTIVE",
+          "refreshTicks": 40,
+          "maxDistance": 30000
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

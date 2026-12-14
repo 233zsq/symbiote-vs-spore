@@ -1,0 +1,45 @@
+{
+  "id": "svs:main_m25",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 27,
+  "displayName": {
+    "mode": "literal",
+    "value": "M25 · 真菌母巢总攻战役"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "在炮塔防线、劫火武装、重火力与共生体巅峰配合下，于受控攻坚事件中彻底焚毁腐败母巢。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M25 · 真菌母巢总攻战役"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "待正式受控事件/工程实装"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m25",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 真菌母巢总攻战役"
+          },
+          "requiredCount": 1
+        }
+      ]
+    }
+  ],
+  "completionRewards": []
+}

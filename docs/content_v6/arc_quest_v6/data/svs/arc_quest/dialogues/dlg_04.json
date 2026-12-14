@@ -1,0 +1,119 @@
+{
+  "id": "svs:dlg_04",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "dlg_04_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_04_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——检索个体档案……检索失败。未登记生命体（附带未知高活性异质寄生物）。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_04_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_04_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_04_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b警告：本大陆地表存在多处严重年代重叠。常规星图已作废，正在移交便携呼叫终端【测绘敕牌】概念协议——无论身处哪处断层，呼叫本机即可校准路线与悬赏档案。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg04_target",
+          "text": {
+            "mode": "literal",
+            "value": "“你能定位荒野里那些最危险的目标？”"
+          },
+          "nextNodeId": "dlg_04_r1"
+        },
+        {
+          "choiceId": "dlg04_siege",
+          "text": {
+            "mode": "literal",
+            "value": "“顺便告诉我，村里说的七日菌潮到底是什么规律？”"
+          },
+          "nextNodeId": "dlg_04_r2"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_04_r1",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b肯定。首条异常生物信号已锁定于村外林线——编号 M01，锐爪兽。建议备妥补给后前往清理。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg04_r1_end",
+          "text": {
+            "mode": "literal",
+            "value": "开启阶段 Ⅰ · 错位生态"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_04"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_04_r2",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b驻留据点期间，腐败菌潮按活跃周期冲击火种锚点；离村远征时计时暂缓。请务必留意界面倒计时，并尽快协助红铁架设自动炮塔。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg04_r2_end",
+          "text": {
+            "mode": "literal",
+            "value": "记下规则，进入阶段 Ⅰ"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_04"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

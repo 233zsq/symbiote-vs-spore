@@ -1,0 +1,61 @@
+{
+  "id": "svs:dlg_19a",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "dlg_19a_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "dlg_19a_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "[红铁] 炮塔、弹药、维修站、劫火，还有从 303 那混蛋手里抢回来的重火力全齐了！今天全给母巢掀个底朝天！"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg_19a_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "dlg_19a_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "dlg_19a_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "执灯人，火种会一直亮着。把这片土地上最深的那块腐烂彻底烧穿——然后，平安走回来。"
+      },
+      "choices": [
+        {
+          "choiceId": "dlg19a_go",
+          "text": {
+            "mode": "literal",
+            "value": "总攻启程"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_dlg_19a"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "svs:bond_compass0_act_1",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "零号罗盘"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——……第 04 号边境驿站，今日晴，南风二级，请回复……嘀——抱歉，底层缓存再次溢出。§r\n§b说明：该指令写入于本机首次通电当日。因始终未收到“安全抵达”回执，系统拒绝清空该条待办。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "bond_compass0_act_1_choice_1",
+          "text": {
+            "mode": "literal",
+            "value": "04 号驿站早就没了，你不用再一遍遍呼叫空频率了。"
+          },
+          "nextNodeId": "reply_1"
+        },
+        {
+          "choiceId": "bond_compass0_act_1_choice_2",
+          "text": {
+            "mode": "literal",
+            "value": "把频率留着吧。等我们把路真正打通了，我替他们给你签收。"
+          },
+          "nextNodeId": "reply_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "reply_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——逻辑校验冲突。若无人签收，任务状态将永久保持【进行中】。……但感谢未登记个体的关心。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "reply_1_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_compass0_act_1"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "reply_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（铜壳上的星盘指针微微停顿了一拍）§r\n§b嘀——备注已记录。等待正式签收信号。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "reply_2_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_compass0_act_1"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

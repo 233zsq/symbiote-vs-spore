@@ -1,0 +1,40 @@
+{
+  "id": "svs:bond_faceless_scribe_act_2",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "无面抄录者"
+  },
+  "startNodeId": "line_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "line_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "无面抄录者"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（合上厚重的旧漆黑史册，翻开一本簇新的白纸册子）§r\n七层残页的旧史，今日正式封笔。\n我在新册第一页写下了你的来路，也写下了那具替苍生卡住百年终末之轮的界外金身。\n至于我自己……面具底下的旧名既已找不回，那从今日起，便叫我**【纪初】**吧——新纪元之初的记录者。后会有期，执灯人。"
+      },
+      "choices": [
+        {
+          "choiceId": "line_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "结束对话"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bond_faceless_scribe_act_2"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

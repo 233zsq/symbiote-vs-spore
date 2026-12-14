@@ -1,0 +1,40 @@
+{
+  "id": "svs:sq_s27_done",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "未名记录"
+  },
+  "startNodeId": "sq_s27_done",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "sq_s27_done",
+      "speaker": {
+        "mode": "literal",
+        "value": "svs:npc_faceless"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "狂王落败，名册合上一页。唯有真正克制野心的人，才配在废墟之上点起灯火。"
+      },
+      "choices": [
+        {
+          "choiceId": "s27_done",
+          "text": {
+            "mode": "literal",
+            "value": "收下赏格"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_sq_s27_done"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "svs:bdlg_m08",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "船长科妮莉亚"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "船长科妮莉亚"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "满帆……转向东南！只要穿出这片冰雾，就能看见本土的灯塔……不，你是谁？也是来阻挠我返航的冰鬼吗？！"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "异物"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§5别跟死人解释方向了。拿走她怀里那本航志——我敢打赌，里面记着这片海为什么绕不出去。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_m08"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

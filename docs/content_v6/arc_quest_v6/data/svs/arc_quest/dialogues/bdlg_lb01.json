@@ -1,0 +1,82 @@
+{
+  "id": "svs:bdlg_lb01",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "白瞳君王·Herobrine"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "白瞳君王·Herobrine"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（没有多余情绪，纯白双瞳静静锁定你）§r\n你砸碎了焦土的火、拆散了拒归的骨与光、连汇集旧怨的灵骸也已伏诛。\n我不为死去的王朝复仇。我只问一句：把这么多过期时代的锋芒全攥进手里的异数——若连最初的幽灵都接不住，你拿什么保证自己不会变成下一场更糟的灾祸？\n拔剑吧。"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_1"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_1",
+      "speaker": {
+        "mode": "literal",
+        "value": "白瞳君王·Herobrine"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "……够稳。记住，我只是旧账的第一道门。往第四残页的钢铁深处去吧——有些窃贼，比腐败更迫不及待地想吞掉这块残界。"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_1_next",
+          "text": {
+            "mode": "literal",
+            "value": "继续"
+          },
+          "nextNodeId": "seg_2"
+        }
+      ]
+    },
+    {
+      "nodeId": "seg_2",
+      "speaker": {
+        "mode": "literal",
+        "value": "零号罗盘"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§b嘀——幽灵权限波动退散。阶段Ⅲ终审通过，正在开放第四残页自律机甲坐标。§r"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_2_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_lb01"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

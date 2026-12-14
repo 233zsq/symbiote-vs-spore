@@ -1,0 +1,48 @@
+{
+  "id": "svs:main_m07",
+  "category": "arc_quest:archon",
+  "mode": "PROGRESSION",
+  "sortOrder": 9,
+  "displayName": {
+    "mode": "literal",
+    "value": "M07 · 无名守卫者"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "动力只是要塞的骨架，守军也需要更可靠的武装。无名守卫者仍在替一个死去的时代把门。 沉默重卫守着一扇早已失去主人的门。门后的武装与遗产，不该继续埋在尘土里。"
+  },
+  "repeatable": false,
+  "abandonable": false,
+  "canBeAutoTrack": true,
+  "initialPhaseId": "hunt",
+  "phases": [
+    {
+      "phaseId": "hunt",
+      "displayName": {
+        "mode": "literal",
+        "value": "M07 · 无名守卫者"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "探险家指南针（制图师 15 残魂）或沿路网探索对应结构"
+      },
+      "autoAdvanceOnComplete": true,
+      "objectives": [
+        {
+          "id": "ftb_sync",
+          "type": "arc_quest:custom",
+          "targetId": "svs:ftb_m07",
+          "displayText": {
+            "mode": "literal",
+            "value": "击败 无名守卫者"
+          },
+          "requiredCount": 1
+        }
+      ],
+      "guidesToGrantOnComplete": [
+        "svs:doc_04"
+      ]
+    }
+  ],
+  "completionRewards": []
+}

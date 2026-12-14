@@ -1,0 +1,40 @@
+{
+  "id": "svs:bdlg_lb04",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "造界者·Notch"
+  },
+  "startNodeId": "seg_0",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "seg_0",
+      "speaker": {
+        "mode": "literal",
+        "value": "造界者·Notch"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "§7§o（声音平静、宏大，不含丝毫私怨）§r\n腐烂停止了。于是悬在头顶百年的归档之轮，终于得以重新转动。\n看着这片土地吧：十几个残破时代强行拼凑，伤痕遍布地层，连你体内都寄宿着不在造物名册上的异质生命。\n放手吧，执灯人。让我收回这块遗失版本，替所有幸存者重新铺开一片从未受过伤的第一块草地——还是说，你真有底气向我证明，这片满是伤疤的世界也配拥有明天？"
+      },
+      "choices": [
+        {
+          "choiceId": "seg_0_done",
+          "text": {
+            "mode": "literal",
+            "value": "继续征途"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_bdlg_lb04"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

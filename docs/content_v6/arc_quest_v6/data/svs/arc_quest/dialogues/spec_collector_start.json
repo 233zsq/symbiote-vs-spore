@@ -1,0 +1,40 @@
+{
+  "id": "svs:spec_collector_start",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "司灯人·沈默"
+  },
+  "startNodeId": "spec_collector_start",
+  "repeatable": true,
+  "nodes": [
+    {
+      "nodeId": "spec_collector_start",
+      "speaker": {
+        "mode": "literal",
+        "value": "司灯人·沈默"
+      },
+      "text": {
+        "mode": "literal",
+        "value": "十几个时代都要过去了，唯有刀剑甲胄还记得锻打它们的火光。每鉴定一件旧世名器，这片残界便少遗忘一段过往——鉴定不消耗原物，也不卡主线。"
+      },
+      "choices": [
+        {
+          "choiceId": "sc_s",
+          "text": {
+            "mode": "literal",
+            "value": "翻开《万纪武库》"
+          },
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "svs_spec_collector_start"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
