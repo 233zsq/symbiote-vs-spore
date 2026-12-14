@@ -35,4 +35,10 @@ p.completed.add('c');p.allowed=false;tick();assert.equal(p.progress,0,'locked re
 p.allowed=true;tick();assert.equal(p.progress,3);assert.equal(task.button,false,'custom progress is never a checkmark button');
 const other=player();players=[p,other];tick();assert.equal(other.progress,0,'another team cannot inherit collection count');
 const mate=player();mate.team=p.team;players=[mate];tick();assert.equal(p.progress,3,'completed team ledger supports a teammate');
+// FTB can expose the quest graph before it has all ledger entries. Closed
+// milestones must not need any ledger data, including after completion.
+const locked=player();locked.allowed=false;
+file.getQuest=()=>{throw Error('unavailable acquisition ledger')};
+players=[locked,p];tick();
+assert.equal(locked.progress,0);
 assert.deepEqual(logs,[]);console.log('PASS: distinct records, item removal, locked milestone, bounded reward, team isolation/sharing; production bridge, API doubles only');

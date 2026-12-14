@@ -48,13 +48,17 @@ function qv2Task(binding) {
   task.setMaxProgress(binding.count || 1)
   return task
 }
+function qv2ActiveTask(team, binding) {
+  const task = qv2Task(binding)
+  if (!team || !task || !team.canStartTasks(task.getQuest()) || team.isCompleted(task)) return null
+  return task
+}
 function qv2Progress(player, binding, amount) {
   let team = null, task = null
   try {
     team = QV2_TeamData.get(player)
-    task = qv2Task(binding)
-    if (!team || !task || !team.canStartTasks(task.getQuest()) || team.isCompleted(task)) return
-    team.addProgress(task, amount)
+    task = qv2ActiveTask(team, binding)
+    if (task) team.addProgress(task, amount)
   } catch (e) { qv2Warn('progress/' + binding.key, e) }
 }
 function qv2Rank(player) {
@@ -80,18 +84,18 @@ function qv2Count(player, items) {
   for (let i = 0; i < items.length; i++) total += player.inventory.count(items[i])
   return total
 }
-function qv2CatalogCount(player, binding, cache) {
+function qv2CatalogCount(team, binding, cache) {
   const ids = binding.quest_ids || []
   if (!ids.length) return 0
   // Several milestones share one ledger. Count each distinct acquisition once.
-  const key = ids[0] + '/' + ids.length
+  // Only identical ledgers may share a count. Two professions can start with the same item.
+  const key = ids.join('/')
   if (cache[key] !== undefined) return cache[key]
-  const team = QV2_TeamData.get(player)
   const file = QV2_ServerQuestFile.INSTANCE
   if (!team || !file) return 0
-  let count = 0
+  let count = 0, quest = null
   for (let i = 0; i < ids.length; i++) {
-    const quest = file.getQuest(file.getID(ids[i]))
+    quest = file.getQuest(file.getID(ids[i]))
     if (quest && team.isCompleted(quest)) count++
   }
   cache[key] = count
@@ -169,11 +173,14 @@ ServerEvents.tick(event => {
   const bindings = global.svsQuestV2Bindings || []
   const players = event.server.getPlayers()
   let player = null, binding = null, eligible = false, rank = 0, village = false
+  let catalogCounts = null, team = null, task = null
   for (let pi = 0; pi < players.size(); pi++) {
     player = players.get(pi)
     if (!player || !player.level) continue
+    try { team = QV2_TeamData.get(player) } catch (e) { qv2Warn('team', e); continue }
+    if (!team) continue
     rank = qv2Rank(player)
-    const catalogCounts = {}
+    catalogCounts = {} // Rhino needs a function-scoped declaration, but each player gets a fresh ledger.
     qv2Stages(player)
     village = false
     for (let bi = 0; bi < bindings.length; bi++) {
@@ -181,7 +188,10 @@ ServerEvents.tick(event => {
       if (binding.kind !== 'bridge') continue // pending goals deliberately have no completion path
       eligible = false
       try {
-        if (binding.target === 'milestone') eligible = true // qv2Progress enforces all quest dependencies
+        // Do not scan villages, inventories or hundreds of FTB records for locked/finished goals.
+        task = qv2ActiveTask(team, binding)
+        if (!task) continue
+        if (binding.target === 'milestone') eligible = true
         else if (binding.target === 'bond') eligible = rank >= QV2_RANK[binding.stage]
         else if (binding.target === 'fireseed') eligible = qv2Fireseed(player)
         else if (binding.target === 'fireseed_ready') eligible = player.inventory.count('kubejs:fireseed_token') > 0 || qv2Fireseed(player)
@@ -191,14 +201,13 @@ ServerEvents.tick(event => {
         } else if (binding.target === 'dimension') eligible = qv2Dim(player.level) === binding.dimension
         else if (binding.target === 'armor_count') eligible = qv2Count(player, QV2_Armor) >= binding.count
         else if (binding.target === 'tag_count') eligible = player.inventory.count(Ingredient.of('#' + binding.tag)) >= binding.count
-        else if (binding.target === 'catalog_count') eligible = qv2CatalogCount(player, binding, catalogCounts) >= binding.count
+        else if (binding.target === 'catalog_count') eligible = qv2CatalogCount(team, binding, catalogCounts) >= binding.count
         else if (binding.target === 'dragon_egg') {
           for (let ei = 0; ei < QV2_Eggs.length; ei++) {
             if (player.inventory.count('saintsdragons:' + QV2_Eggs[ei] + '_egg') > 0) eligible = true
           }
         }
-        if (eligible) qv2Progress(player, binding, binding.count || 1)
-        else qv2Task(binding) // synchronize counters before GUI display / first death
+        if (eligible) team.addProgress(task, binding.count || 1)
       } catch (e) { qv2Warn('poll/' + binding.key, e) }
     }
   }
